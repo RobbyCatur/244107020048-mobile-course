@@ -292,3 +292,28 @@ Aplikasi ditutup total dan dibuka kembali selagi offline. Seluruh catatan tetap 
 Koneksi dinyalakan, `syncNotes` dijalankan dari tombol cloud: badge kembali ke 0, "Catatan offline" kini "tersinkron":
 
 <img src="../screenshots/praktikum3/online_after_sync.png" width="280">
+
+# AI Challenge: Perbandingan Storage Lokal
+
+Prompt codelab dikirim ke AI coding assistant (Qoder CLI) untuk membandingkan SharedPreferences, Hive, sqflite, dan Drift atas enam kriteria: kompleksitas query, relasi, reaktivitas (stream), type-safety, boilerplate, dan kemudahan testing. Output awal AI, tabel perbandingan lengkap, dan seluruh hasil verifikasi didokumentasikan di `docs/ai-challenge-week5.md`; bukti instalasinya di `docs/evidence/`.
+
+## Hasil checklist verifikasi
+
+Rekomendasi AI tidak diterima begitu saja; setiap klaim dicek, termasuk menginstal paketnya sungguhan di scratch project:
+
+| Butir checklist | Temuan |
+|---|---|
+| AI menaruh daftar catatan di SharedPreferences? | Tidak. Koleksi di SQLite, hanya preferensi di SharedPreferences |
+| Skema mendukung antrean sync? | Ya, kolom `dirty` + `updated_at`; last-write-wins dievaluasi dari `updated_at` |
+| Klaim stream terbukti? | Drift: `select(notes).watch()` lolos `flutter analyze` (bukti di `docs/evidence/`). sqflite tidak punya stream bawaan, diganti `ref.invalidate(notesProvider)` |
+| Estimasi boilerplate AI? | Perlu dikoreksi. Drift nyata berat: resolve gagal pada versi terbaru (konflik `meta 1.17.0` milik Flutter), harus pin `^2.34.0`, 64 paket, 22 baris kode tulis tangan menjadi 550 baris `.g.dart` (±47 detik). Hive justru lebih buruk dari perkiraan AI: `hive_generator` gagal resolve dengan build_runner terbaru dan build script-nya tidak jalan di Dart 3.11 |
+
+## Keputusan final
+
+| Kebutuhan | Pilihan | Alasan |
+|---|---|---|
+| Preferensi (tema, terakhir dibuka) | SharedPreferences | Nilai primitif kecil tanpa query; `setMockInitialValues` memudahkan testing |
+| Koleksi catatan | sqflite | Butuh urutan `updated_at DESC`, filter `dirty`, tanpa codegen; `openDb` injektabel untuk repository palsu |
+| Cache artikel API | sqflite (tabel `cached_posts`) | Satu database untuk semua data terstruktur |
+| Drift | Ditunda | Reaktivitasnya nyata, tetapi 64 paket + codegen + pin versi belum terbayar untuk aplikasi sekecil ini |
+| Hive | Ditolak | Tidak ada keunggulan dibanding SQLite untuk catatan; toolchain codegen-nya terbukti gagal di Dart 3.11 |

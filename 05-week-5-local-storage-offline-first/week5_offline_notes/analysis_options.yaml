@@ -9,6 +9,12 @@
 # packages, and plugins designed to encourage good coding practices.
 include: package:flutter_lints/flutter.yaml
 
+# File bukti di docs/ adalah kode scratch project Drift (dependensi tidak ada
+# di package ini) sehingga tidak bisa dianalisis; simpan sebagai dokumen, bukan kode.
+analyzer:
+  exclude:
+    - docs/**
+
 linter:
   # The lint rules applied to this project can be customized in the
   # section below to disable rules from the `package:flutter_lints/flutter.yaml`

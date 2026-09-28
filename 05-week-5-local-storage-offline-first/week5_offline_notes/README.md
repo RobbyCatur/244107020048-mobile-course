@@ -317,3 +317,19 @@ Rekomendasi AI tidak diterima begitu saja; setiap klaim dicek, termasuk menginst
 | Cache artikel API | sqflite (tabel `cached_posts`) | Satu database untuk semua data terstruktur |
 | Drift | Ditunda | Reaktivitasnya nyata, tetapi 64 paket + codegen + pin versi belum terbayar untuk aplikasi sekecil ini |
 | Hive | Ditolak | Tidak ada keunggulan dibanding SQLite untuk catatan; toolchain codegen-nya terbukti gagal di Dart 3.11 |
+
+# Tugas
+
+Checklist mini project dan bukti pemenuhannya:
+
+| Ketentuan tugas | Status | Bukti |
+|---|---|---|
+| Preferensi: toggle tema gelap/terang + waktu terakhir dibuka via SharedPreferences | ✅ | `lib/data/prefs.dart` + `lib/pages/settings_page.dart`; screenshot `screenshots/praktikum1/` |
+| CRUD catatan persisten via SQLite melalui repository lokal + Riverpod, daftar terurut `updated_at` terbaru | ✅ | `lib/data/local/db.dart`, `lib/data/repositories/note_repository.dart`; catatan bertahan setelah aplikasi ditutup total (`persist_after_restart.png`) |
+| Offline-first: cache-first bacaan, dirty flag + `syncNotes`, aturan konflik eksplisit | ✅ | `lib/data/sync.dart`; aturan konflik: **last-write-wins berdasarkan `updated_at`** (baris dengan `updated_at` lebih baru menang saat sync dua arah; simulasi minggu ini belum mengirim tulis ke server, aturannya disiapkan dan didokumentasikan di `docs/ai-challenge-week5.md` §3.2) |
+| Buktikan mode pesawat: screenshot daftar offline + badge dirty sebelum/sesudah sync | ✅ | `offline_dirty_badge.png`, `offline_after_restart.png`, `online_after_sync.png` |
+| Minimal 2 test lulus (1 unit test model + 1 test provider dengan repository palsu) | ✅ | `test/note_test.dart` (6 test, termasuk `FakeNoteRepository`) + `test/prefs_test.dart` (2 test) → 8/8 lulus |
+| AI Challenge terdokumentasi di `docs/` | ✅ | `docs/ai-challenge-week5.md` (prompt, output awal AI, checklist verifikasi dengan angka terukur, keputusan final) + `docs/evidence/` (pubspec, tabel Drift 22 baris, `.g.dart` 550 baris) |
+| UI tidak memanggil SQLite/SharedPreferences langsung | ✅ | Semua akses lewat `PrefsRepository` / `NoteRepository` + provider; test men override `noteRepositoryProvider` dengan fake, UI tetap jalan |
+
+Verifikasi: `flutter analyze` → `No issues found!` (`docs/**` dikecualikan karena file bukti `.dart` mengimpor `drift` yang bukan dependensi project ini); `flutter test` → 8/8 lulus.

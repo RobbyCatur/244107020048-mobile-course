@@ -557,3 +557,10 @@ Dua tap saya juga sempat jatuh di luar aplikasi karena saya memakai koordinat ta
 | Aplikasi berjalan identik sebelum dan sesudah refactor, terbukti screenshot | tercapai, sepuluh pasang before/after pada perangkat dan data yang sama |
 | `flutter analyze` bersih dan semua test lulus | `No issues found!` dan 27/27 lulus |
 
+# AI Challenge
+
+Sesuai permintaan AI Challenge, saya kirim satu prompt ke AI coding assistant untuk mengusulkan reorganisasi folder, lalu saya bandingkan usulannya dengan keputusan saya sendiri.
+Prompt, output awal AI, checklist verifikasi, dan tabel usulan versus keputusan final saya catat di [`docs/ai-challenge-week7.md`](docs/ai-challenge-week7.md).
+Empat usulan AI saya buang: `injectable` beserta codegen, `fpdart Either`, dua belas use case yang saya pangkas menjadi lima, dan provider `Dio` serta `openDatabase` yang AI taruh di `lib/core/`.
+Provider itu saya pindah ke `lib/app/` karena ia membuat grep sterilitas domain saya selalu merah.
+

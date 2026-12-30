@@ -1,0 +1,11 @@
+{
+  "project": "week9_search_notes",
+  "format.txt": 0,
+  "analyze.txt": 0,
+  "tests.txt": 0,
+  "passed_tests": 37,
+  "coverage": {
+    "hit": 160,
+    "found": 215
+  }
+}

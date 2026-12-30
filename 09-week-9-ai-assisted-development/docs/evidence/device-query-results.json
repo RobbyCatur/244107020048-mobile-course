@@ -1,0 +1,10 @@
+{
+  "avd": "10inch",
+  "device": "emulator-5554",
+  "checks": [
+    "query kosong: dua catatan tampil",
+    "query BELANJA: hanya judul Belanja tampil",
+    "query tidak cocok: empty state tampil",
+    "clear: seluruh daftar kembali"
+  ]
+}

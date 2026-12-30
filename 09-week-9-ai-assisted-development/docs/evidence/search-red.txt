@@ -1,0 +1,32 @@
+00:00 +0: loading D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/09-week-9-ai-assisted-development/week9_search_notes/test/search_filter_test.dart
+00:00 +0: filter abaikan huruf besar/kecil
+00:00 +1: query tak cocok kembalikan kosong
+00:00 +2: query kosong mempertahankan semua catatan dan urutannya
+00:00 +3: spasi di tepi query diabaikan
+00:00 +3 -1: spasi di tepi query diabaikan [E]
+  Expected: an object with length of <2>
+    Actual: []
+     Which: has length of <0>
+  
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test\search_filter_test.dart 32:5                   main.<fn>
+  
+00:00 +3 -1: query hanya spasi mengembalikan semua catatan
+00:00 +3 -2: query hanya spasi mengembalikan semua catatan [E]
+  Expected: equals [Instance of 'Note', Instance of 'Note', Instance of 'Note'] ordered
+    Actual: []
+     Which: at location [0] is [] which shorter than expected
+  
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test\search_filter_test.dart 36:5                   main.<fn>
+  
+00:00 +3 -2: hanya judul dicari, sumber tidak dimutasi
+00:00 +4 -2: Some tests failed.
+
+Failing tests:
+  D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/09-week-9-ai-assisted-development/week9_search_notes/test/search_filter_test.dart: query hanya spasi mengembalikan semua catatan
+  D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/09-week-9-ai-assisted-development/week9_search_notes/test/search_filter_test.dart: spasi di tepi query diabaikan
+
+EXIT_CODE=1

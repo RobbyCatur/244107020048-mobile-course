@@ -1,0 +1,2 @@
+Line coverage: 160/215 (74.42%)
+Scope: unit/widget tests, one opt-in capture test skipped by default; no device integration coverage.

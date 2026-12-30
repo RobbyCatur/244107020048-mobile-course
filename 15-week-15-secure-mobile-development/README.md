@@ -56,3 +56,9 @@ Review AI memetakan source ke OWASP Mobile Top 10 (2024). Temuan backup, excepti
 Perbaikan backup, pesan error, validasi input, dan permission ditelusuri melalui [`docs/evidence/hardening-diff.txt`](docs/evidence/hardening-diff.txt). Hasil pengujian tetap mencakup regresi fitur catatan.
 
 Usulan menguji refresh JWT ditolak karena alur autentikasi tersebut belum ada. Pinning domain pihak ketiga juga tidak diterapkan karena rotasi sertifikatnya berada di luar kendali proyek.
+
+# Tugas
+
+- [`docs/threat-model.md`](docs/threat-model.md): inventaris aset, ancaman, dan kontrol.
+- [`docs/security-review.md`](docs/security-review.md): temuan, dampak, perbaikan, serta verifikasi.
+- [`docs/risk-register.md`](docs/risk-register.md): risiko sisa, keputusan teknis, dan rencana satu sprint.

@@ -18,3 +18,9 @@ Repo berisi beberapa proyek Flutter, sehingga workflow memakai matrix P13-P15 da
 Setelah test lulus, workflow membangun APK dan AAB release, lalu menyimpannya dengan retensi tujuh hari. Nama dan lokasi artefak dibedakan per proyek. Build P15 memakai obfuscation dan menyimpan simbol secara terpisah.
 
 Script [`tool/check-local.ps1`](tool/check-local.ps1) menjalankan urutan lokal dan berhenti saat sebuah perintah gagal. Untuk lingkungan Windows ini, script memakai lokasi socket sementara Java serta batas dua worker Gradle yang sudah diuji pada P9-P12.
+
+# Praktikum 3: Versioning dan konfigurasi
+
+Versi kandidat P13 adalah `1.1.0+13`. Token privat, password, dan keystore tidak dimasukkan ke workflow. Nama model merupakan konfigurasi publik, sedangkan nilai `--dart-define` tetap ikut terkompilasi ke aplikasi.
+
+Kandidat memakai debug signing untuk pengujian lokal. Riwayat Git folder P13 mencatat perubahan source; tag rilis serta artefak GitHub Actions belum dibuat.

@@ -1,0 +1,7 @@
+{
+  "url": "https://jti-polinema.github.io/flutter-codelab/13-minggu-13-ci-cd-automation/index.html",
+  "blocks": [
+    "name: Flutter CI\n\non:\n  push:\n    branches: [main]\n  pull_request:\n    branches: [main]\n  workflow_dispatch:\n\npermissions:\n  contents: read\n\nconcurrency:\n  group: ${{ github.workflow }}-${{ github.ref }}\n  cancel-in-progress: true\n\njobs:\n  test-and-build:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: subosito/flutter-action@v2\n        with:\n          channel: stable\n      - run: flutter pub get\n      - run: dart format --output=none --set-exit-if-changed .\n      - run: flutter analyze --fatal-infos\n      - run: flutter test --coverage\n",
+    "      - run: flutter build apk --release\n      - run: flutter build appbundle --release\n      - uses: actions/upload-artifact@v4\n        with:\n          name: android-builds\n          path: |\n            build/app/outputs/flutter-apk/app-release.apk\n            build/app/outputs/bundle/release/app-release.aab\n          if-no-files-found: error\n          retention-days: 7\n"
+  ]
+}

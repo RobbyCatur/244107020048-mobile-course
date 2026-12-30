@@ -605,3 +605,71 @@ Provider itu saya pindah ke `lib/app/` karena ia membuat grep sterilitas domain 
 | AI Challenge didokumentasikan di `docs/` | Terpenuhi | `docs/ai-challenge-week7.md` |
 | Struktur `lib/`, `test/`, `docs/`, `README.md`, `screenshots/` di folder minggu | Terpenuhi | folder `week7_clean_notes/` dan `screenshots/` di level minggu |
 
+# Refleksi
+
+## 1. Mengapa interface repository harus tinggal di domain, bukan di data? Apa yang rusak bila dibalik?
+
+Interface menyatakan kebutuhan bisnis saya, yaitu daftar catatan terbaru, sementara `db.query('notes', orderBy: ...)` menyatakan cara menyimpan.
+Kalau interface saya taruh di `data`, domain harus meng-import data untuk menyebut tipe parameternya, dan panah dependensi berbalik: layer terdalam bergantung pada layer terluar.
+Kerusakan itu saya temui langsung saat menulis test, karena use case tidak bisa saya uji tanpa sqflite atau Dio sementara tipe yang mau saya fake berada di paket yang menarik native plugin.
+Kalau nanti saya mengganti SQLite dengan Drift atau Hive, seluruh use case ikut berubah walaupun aturannya tidak berubah.
+Grep sterilitas domain juga tidak akan pernah nol, sehingga bukti utama refactor saya hilang.
+
+## 2. Kapan use case benar-benar dibutuhkan, dan kapan repository langsung ke notifier sudah cukup?
+
+Use case saya butuhkan ketika ada keputusan yang harus diambil sebelum atau di antara panggilan data.
+Contoh saya ada empat: validasi judul di `AddNote`, orkestrasi hitung lalu upload lalu tandai di `SyncNotes`, kebijakan throttle 30 detik plus lepas kunci saat gagal di `RefreshPosts`, dan penggabungan cache dengan remote di `GetCachedPosts`.
+Repository langsung ke notifier sudah cukup ketika isinya penerusan satu baris seperti `deleteNote(id)`, `setDarkMode(bool)`, dan `markOpenedNow()`.
+Menambah use case di tempat seperti itu tidak menambah aturan, hanya menambah satu file dan satu lapis yang harus dibaca orang berikutnya.
+Pembeda yang saya pakai: kalau sebuah use case bisa saya tulis sebagai `_repository.x(args)` tanpa `if` kedua atau `await` kedua, ia tidak perlu ada.
+
+## 3. Apa biaya over-engineering bagi tim kecil, dan kapan biayanya sepadan?
+
+Dua belas file use case berarti dua belas tempat mencari saat menelusuri bug dan dua belas provider tambahan di titik wiring.
+Setiap field baru harus saya sinkronkan pada empat tempat sekaligus, yaitu entity, model, use case, dan notifier.
+Untuk project kuliah satu orang seperti ini, biaya itu berupa jarak tambahan antara ide dan kode, dan bagian yang paling dulu saya korbankan biasanya test, karena harus membuat tiga lapis lebih dulu.
+Biayanya sepadan ketika beberapa orang menyentuh fitur yang sama dan domain harus bisa diuji tanpa menyalakan Flutter, atau ketika aturan bisnis bercabang menjadi validasi, retry, kompensasi, dan flag.
+Ia juga terbayar ketika sumber data bertambah dari SQLite ke REST lalu ke Firebase sehingga Open/Closed benar-benar terpakai.
+Aturan yang saya pakai: mulai dari repository plus notifier, lalu naikkan sepotong logika menjadi use case pada saat ia punya `if` kedua atau dipakai dua tempat.
+
+## 4. Bagian mana dari usulan AI yang Anda tolak atau sederhanakan, dan mengapa?
+
+Empat bagian saya tolak.
+Pertama, `injectable` dengan `build_runner`, karena Riverpod `Provider` sudah berfungsi sebagai container injeksi dan codegen menambah satu build step untuk mengganti tiga baris.
+Kedua, `Either<Failure, T>` dari fpdart saya ganti Dart records yang sama eksplisitnya, nol dependensi, dan lebih pendek daripada `fold(onLeft:, onRight:)`.
+Ketiga, use case untuk setiap operasi saya pangkas dari dua belas menjadi lima dengan kriteria pada refleksi nomor 2.
+Keempat, AI menaruh `database_provider.dart` dan `dio_provider.dart` di `lib/core/`, dan saya tolak karena `lib/core/` saya jadi tidak lagi pure Dart.
+Grep verifikasi yang memindai `domain` serta `core` akan selalu merah, dan hasil yang selalu merah berhenti dipercaya orang.
+Keputusan atas usulan AI didasarkan pada aturan dependensi, kebutuhan proyek, dan hasil pemeriksaan.
+
+# Cara menjalankan
+
+```bash
+cd 07-week-7-clean-architecture/week7_clean_notes
+flutter pub get
+flutter analyze          # → No issues found!
+flutter test
+flutter run              # emulator atau HP, cek daftar perangkat dengan adb devices
+```
+
+Build dan pasang ke perangkat fisik tanpa menghapus data lama, karena `applicationId` saya samakan dengan project Minggu 5.
+
+```bash
+flutter build apk --debug
+adb install -r build/app/outputs/flutter-apk/app-debug.apk
+```
+
+Untuk membandingkan sebelum dan sesudah, saya pasang APK Minggu 5 dari `05-week-5-local-storage-offline-first/week5_offline_notes` lebih dulu dan membuat beberapa catatan.
+Setelah itu saya timpa dengan APK Minggu 7, dan daftar yang sama muncul dari tabel `notes` yang sama.
+Perhatikan bahwa kedua APK memakai `applicationId` yang sama, jadi menimpanya akan menghentikan aplikasi Minggu 5 di HP Anda.
+
+# Referensi
+
+- Slide Week 7: Clean Architecture
+- [Flutter App architecture guide](https://docs.flutter.dev/app-architecture)
+- [Robert C. Martin, The Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012-08-13/the-clean-architecture.html)
+- [Riverpod Providers dan dependency injection](https://riverpod.dev/docs/concepts/providers)
+- [Dart Records](https://dart.dev/language/records)
+- [fpdart, alternatif Either](https://pub.dev/packages/fpdart)
+- [sqflite](https://pub.dev/packages/sqflite), [dio](https://pub.dev/packages/dio), [shared_preferences](https://pub.dev/packages/shared_preferences)
+- Codelab `#07 Clean Architecture`, Praktikum 1 sampai 3, Definisi selesai, AI Challenge, Refactoring testing dan error umum, Tugas refleksi referensi

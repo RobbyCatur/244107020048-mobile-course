@@ -33,3 +33,9 @@ bool isValidTaskTitle(String value) {
 `FakeNoteRepository` menggantikan SQLite pada pengujian domain dan UI. Test baru menemukan kelemahan pada fake lama: penambahan pertama dapat mengabaikan data awal, sedangkan penghapusan terakhir dapat membuat data awal muncul kembali. Fake sekarang memakai satu daftar internal dan mengembalikan salinannya.
 
 Test regresi menambahkan catatan di atas daftar awal, menghapus catatan baru, lalu menghapus catatan terakhir. Hasil akhirnya harus benar-benar kosong. Perubahan ini memperbaiki alat uji; tidak diklaim sebagai perbaikan database aplikasi.
+
+# Praktikum 3: Widget dan integration test
+
+Widget test memeriksa hasil yang terlihat pengguna: hasil query, input kosong, pesan error, tombol clear, dan kegagalan hapus. `integration_test/app_test.dart` menjalankan entry point aplikasi, menambah catatan uji, mencarinya, lalu menghapusnya. Data uji diberi judul unik agar tidak menyentuh catatan pengguna lain.
+
+Integration test berhasil dijalankan pada emulator `10inch` (Pixel Tablet, Android 15, API 35). Test menambah catatan berjudul unik, memeriksa satu baris tersimpan di SQLite, mencari judul tersebut, lalu menghapusnya dan memastikan baris database sudah tidak ada. Hasilnya 1 integration test lulus. Bukti lengkap tersimpan di [`docs/evidence/integration-10inch.txt`](docs/evidence/integration-10inch.txt).

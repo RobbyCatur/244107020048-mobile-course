@@ -1,0 +1,55 @@
+{
+  "type": "VM",
+  "name": "vm",
+  "architectureBits": 64,
+  "hostCPU": "Android virtual processor",
+  "operatingSystem": "android",
+  "targetCPU": "x64",
+  "version": "3.13.2 (stable) (Tue Aug 25 01:01:12 2026 -0700) on \"android_x64\"",
+  "_features": "release no-asan no-msan no-tsan no-shared_data no-code_comments no-dwarf_stack_traces x64 android compressed-pointers",
+  "_profilerMode": "VM",
+  "pid": 8177,
+  "startTime": 1798618738508,
+  "_embedder": "Flutter",
+  "_maxRSS": 232636416,
+  "_currentRSS": 225808384,
+  "isolates": [
+    {
+      "type": "@Isolate",
+      "id": "isolates/6465192586311667",
+      "name": "main",
+      "number": "6465192586311667",
+      "isSystemIsolate": false,
+      "isolateGroupId": "isolateGroups/1374386031366654"
+    }
+  ],
+  "systemIsolates": [
+    {
+      "type": "@Isolate",
+      "id": "isolates/4263002403708771",
+      "name": "vm-service",
+      "number": "4263002403708771",
+      "isSystemIsolate": true,
+      "isolateGroupId": "isolateGroups/3418055313017618"
+    }
+  ],
+  "isolateGroups": [
+    {
+      "type": "@IsolateGroup",
+      "id": "isolateGroups/1374386031366654",
+      "name": "main.dart",
+      "number": "1374386031366654",
+      "isSystemIsolateGroup": false
+    }
+  ],
+  "systemIsolateGroups": [
+    {
+      "type": "@IsolateGroup",
+      "id": "isolateGroups/3418055313017618",
+      "name": "vm-service",
+      "number": "3418055313017618",
+      "isSystemIsolateGroup": true
+    }
+  ],
+  "_currentMemory": 42508288
+}

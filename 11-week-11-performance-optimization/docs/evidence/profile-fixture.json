@@ -1,0 +1,9 @@
+{
+  "profile_fixture_rows": 2000,
+  "total_rows": 2002,
+  "prefix": "AUDIT_PROFILE_",
+  "avd": "10inch",
+  "api": 35,
+  "resolution": "1080x1920",
+  "density": 240
+}

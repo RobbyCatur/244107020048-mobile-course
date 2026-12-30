@@ -113,3 +113,18 @@ flutter run --dart-define=AI_MODEL=gemini-3.5-flash-lite
 ```
 
 Isi key melalui ikon kunci di layar Asisten Belajar. Jangan menaruh key pada `--dart-define`. Konfigurasi model adalah nama publik; key merupakan kredensial.
+
+# Refleksi
+
+Chat dipilih karena dapat membantu pertanyaan singkat tentang materi Flutter tanpa meminta akses kamera atau mikrofon. Pemisahan repository membuat alur stream dan kegagalan layanan dapat diuji tanpa mengirim permintaan berbayar.
+
+Persetujuan pengguna, key tersembunyi, dan tidak adanya pengiriman catatan otomatis mengurangi pengiriman yang tidak disengaja. Untuk distribusi nyata, backend tetap diperlukan agar kredensial penyedia layanan tidak bergantung pada perlindungan aplikasi klien.
+
+Indikator loading dan pesan konfigurasi kosong diperlukan supaya pengguna memahami perbedaan antara fitur yang belum diatur dengan aplikasi yang rusak. Fallback yang tersedia adalah fitur catatan dan search offline.
+
+Prompt, output awal, serta keputusan tercatat pada [`docs/ai-log.md`](docs/ai-log.md).
+
+# Referensi
+
+- [Codelab pertemuan](https://jti-polinema.github.io/flutter-codelab/10-minggu-10-ai-feature-integration/index.html)
+- [Flutter: Pengujian aplikasi](https://docs.flutter.dev/testing/overview)

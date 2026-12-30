@@ -55,3 +55,37 @@ Draft pertama memakai `query.toLowerCase()` tanpa `trim()`. Query `  belanja  ` 
 | Formatter | Tidak ada perubahan tersisa pada pemeriksaan tercatat | [`docs/evidence/format-emulator-retry.txt`](docs/evidence/format-emulator-retry.txt) |
 
 Dua contoh test dari [codelab P9](https://jti-polinema.github.io/flutter-codelab/09-minggu-9-ai-assisted-development-vibe-coding/index.html) disalin utuh ke `test/search_filter_test.dart`. Bukti pencocokan terdapat pada [`codelab-exactness.txt`](docs/evidence/codelab-exactness.txt).
+
+# AI Challenge
+
+Review memeriksa normalisasi query, penghitungan badge dirty, dan lokasi filter. Bug spasi diterima karena dibuktikan test merah. Usulan memindahkan setiap pencarian ke SQL ditolak untuk daftar kecil yang sudah dimuat. Badge dirty tetap dihitung dari daftar penuh, sehingga catatan yang disembunyikan search tetap terhitung.
+
+Filter dipisahkan menjadi fungsi domain, query menjadi state provider, dan controller menjadi tanggung jawab `NotesSearchField`. Pemeriksaan import tidak menemukan akses framework di domain/core atau akses database langsung pada presentation. Lihat [`architecture.txt`](docs/evidence/architecture.txt).
+
+## Pengujian pada emulator
+
+Pengujian dijalankan pada emulator `10inch` (Pixel Tablet, Android 15, API 35). Dua catatan sintetis dipakai untuk memeriksa pencarian tanpa mengubah data pengguna.
+
+| Skenario | Hasil |
+|---|---|
+| Query kosong | Kedua catatan tampil |
+| Query `BELANJA` | Hanya judul Belanja tampil |
+| Query `zzz-tak-ada` | Pesan `Tidak ada catatan yang cocok.` tampil |
+| Tombol hapus pencarian | Seluruh daftar kembali |
+
+<img src="screenshots/04-query-kosong-emulator.png" width="280"> <img src="screenshots/05-query-cocok-emulator.png" width="280"> <img src="screenshots/06-query-tidak-cocok-emulator.png" width="280">
+
+Bukti build terdapat pada [log Android](docs/evidence/android-10inch.txt), sedangkan hasil interaksi tersimpan pada [hasil pencarian perangkat](docs/evidence/device-query-results.json). Lokasi socket Java diarahkan ke `D:/new` selama proses build melalui script `08-week-8-mid-project-review/tool/run-android.ps1`.
+
+## Cara menjalankan
+
+```bash
+cd 09-week-9-ai-assisted-development/week9_search_notes
+flutter pub get
+flutter analyze
+dart format --set-exit-if-changed .
+flutter test
+flutter run
+```
+
+Stack: Flutter, Dart, Riverpod 3, sqflite, shared_preferences, dan Dio. Tidak ada dependency baru untuk search. Data disimpan dalam SQLite; sinkronisasi catatan masih simulasi seperti pada P7.

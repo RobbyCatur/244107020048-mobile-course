@@ -32,6 +32,19 @@ Repository ini berisi rencana dan dokumentasi pembelajaran **Pemrograman Mobile*
 
 ## Struktur Repository
 
+Laporan praktikum yang tersedia mencakup P1-P5 dan P7-P12. P8 mereview aplikasi P7; review sejawat dan PR remote belum dilaksanakan. P6 dan P16 belum dikerjakan dalam sesi lanjutan ini. P9-P12 dilengkapi implementasi, laporan, dan bukti pengujian.
+
+| Pertemuan | Laporan | Isi utama |
+|---|---|---|
+| P7 | [Clean Architecture](07-week-7-clean-architecture/week7_clean_notes/README.md) | Refactor aplikasi catatan; penulisan laporan diperbarui |
+| P8 | [Mid Project Review](08-week-8-mid-project-review/README.md) | Audit Git, review AI terverifikasi, perbaikan alur hapus dan fake, draf issue/PR |
+| P9 | [AI-Assisted Development](09-week-9-ai-assisted-development/README.md) | Search judul, empty state, log AI dan bukti test |
+| P10 | [Integrasi Fitur AI](10-week-10-ai-feature-integration/README.md) | Chat stream, secure storage, fallback, pengujian mock |
+| P11 | [Optimasi Performa](11-week-11-performance-optimization/README.md) | Indeks pencarian, select provider, microbenchmark dan profiling emulator |
+| P12 | [Testing dan QA](12-week-12-testing-quality-assurance/README.md) | Unit/widget test, coverage, integration test |
+
+Uji Gemini P10 berhasil pada emulator `10inch` menggunakan `gemini-3.5-flash-lite`. Uji Firebase dan distribusi belum dilakukan karena konfigurasi layanan tersebut belum tersedia. Pengujian ulang P7/P8 pada HP berhasil setelah lokasi socket sementara Java disesuaikan untuk proses build. P9 berhasil dibangun dan dijalankan pada emulator `10inch`; P10 dan P11 juga berhasil dijalankan dalam mode profile dengan penyesuaian proses yang sama. Integration test P12 lulus pada emulator tersebut. Setiap laporan membedakan pemeriksaan yang berhasil, bukti render widget, dan pekerjaan perangkat/layanan yang masih terbuka.
+
 ```
 .
 ├── 01-week-1-.../          # Praktikum & catatan tiap minggu

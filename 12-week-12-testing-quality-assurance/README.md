@@ -63,3 +63,14 @@ flutter test integration_test/app_test.dart -d emulator-5554
 ```
 
 Pilih ID perangkat yang benar melalui `flutter devices`. Stack mengikuti P11 dengan tambahan `integration_test` dari Flutter SDK.
+
+# Refleksi
+
+Kasus spasi pada query dan kegagalan hapus mudah terlewat jika pengujian hanya memeriksa layar sukses. Fake membantu mengendalikan error, tetapi fake sendiri harus mempertahankan perilaku data yang dijanjikan kontrak.
+
+Widget test memeriksa interaksi tanpa biaya build Android. Integration test diperlukan untuk memastikan plugin SQLite, preferensi, navigasi, dan aplikasi yang dipasang bekerja bersama. Lulus widget test tidak menggantikan pemeriksaan tersebut.
+
+# Referensi
+
+- [Codelab pertemuan](https://jti-polinema.github.io/flutter-codelab/12-minggu-12-testing-quality-assurance/index.html)
+- [Flutter: Pengujian aplikasi](https://docs.flutter.dev/testing/overview)

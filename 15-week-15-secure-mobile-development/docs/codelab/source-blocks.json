@@ -1,0 +1,23 @@
+{
+  "url": "https://jti-polinema.github.io/flutter-codelab/15-minggu-15-secure-mobile-development/index.html",
+  "blocks": [
+    "import 'package:flutter_secure_storage/flutter_secure_storage.dart';\n\nclass TokenStore {\n  TokenStore(this._storage);\n\n  final FlutterSecureStorage _storage;\n\n  static const _accessKey = 'access_token';\n  static const _refreshKey = 'refresh_token';\n\n  Future<void> save(String access, String refresh) async {\n    await _storage.write(key: _accessKey, value: access);\n    await _storage.write(key: _refreshKey, value: refresh);\n  }\n\n  Future<String?> readAccess() => _storage.read(key: _accessKey);\n\n  Future<void> clear() async {\n    await _storage.delete(key: _accessKey);\n    await _storage.delete(key: _refreshKey);\n  }\n}",
+    "const storage = FlutterSecureStorage(\n  aOptions: AndroidOptions(encryptedSharedPreferences: true),\n);",
+    "# Daftar file preferensi milik aplikasi debug Anda\nadb shell run-as com.example.app ls shared_prefs\n\n# Tampilkan isi file untuk membuktikan bahwa nilainya terbaca\nadb shell run-as com.example.app cat shared_prefs/FlutterSharedPreferences.xml",
+    "Login → access token (pendek) + refresh token (terlindungi)\n     → panggilan API dengan access token\n     → 401 → refresh → token baru\n     → logout / ganti perangkat → revoke & hapus lokal",
+    "const apiBaseUrl = String.fromEnvironment(\n  'API_BASE_URL',\n  defaultValue: 'https://staging.example.ac.id',\n);",
+    "flutter run --dart-define=API_BASE_URL=https://staging.example.ac.id\nflutter build appbundle --release \\\n  --dart-define=API_BASE_URL=https://api.example.ac.id",
+    "<application\n    android:allowBackup=\"false\"\n    android:usesCleartextTraffic=\"false\"\n    android:networkSecurityConfig=\"@xml/network_security_config\">\n</application>",
+    "import 'dart:io';\nimport 'package:dio/dio.dart';\nimport 'package:dio/io.dart';\n\nDio buildPinnedDio(List<int> pinnedCaBytes) {\n  final context = SecurityContext(withTrustedRoots: false)\n    ..setTrustedCertificatesBytes(pinnedCaBytes);\n\n  return Dio()\n    ..httpClientAdapter = IOHttpClientAdapter(\n      createHttpClient: () {\n        final client = HttpClient(context: context);\n        client.badCertificateCallback = (_, __, ___) => false;\n        return client;\n      },\n    );\n}",
+    "final pinnedCaBytes =\n    (await rootBundle.load('assets/certs/api_ca.pem'))\n        .buffer\n        .asUint8List();\n\nfinal dio = buildPinnedDio(pinnedCaBytes);",
+    "flutter build appbundle --release \\\n  --obfuscate \\\n  --split-debug-info=build/symbols\n\nflutter build apk --release \\\n  --obfuscate \\\n  --split-debug-info=build/symbols",
+    "flutter pub outdated\nflutter pub deps --style=compact",
+    "import 'dart:developer' as developer;\nimport 'package:flutter/foundation.dart';\n\nvoid logEvent(String event) {\n  if (kDebugMode) {\n    developer.log(event, name: 'app.debug');\n  }\n}",
+    "flutter analyze --fatal-infos\nflutter test\n\n# Cari indikasi nilai sensitif di kode (tinjau hasil secara manual)\ngrep -RIn --exclude-dir=build --exclude-dir=.dart_tool \\\n  -E \"(api[_-]?key|secret|password|token)\" lib\n\n# Periksa isi APK release milik sendiri\nunzip -l build/app/outputs/flutter-apk/app-release.apk",
+    "15-week-15-secure-mobile-development/\n├── README.md\n├── docs/\n│   ├── threat-model.md\n│   ├── security-review.md\n│   └── risk-register.md\n└── screenshots/",
+    "Peran: reviewer keamanan aplikasi mobile.\nKonteks: aplikasi Flutter, autentikasi JWT, Dio, penyimpanan lokal.\nTugas: petakan potongan kode berikut ke OWASP Mobile Top 10 (2024).\nUntuk setiap temuan, berikan: kategori, alasan, dampak, bukti yang perlu diperiksa,\ndan langkah verifikasi. Tandai ketidakpastian. Jangan mengarang API atau perilaku paket.\n\nKode (sudah disamarkan):\n[DAPATKAN_POTONGAN_KODE_RELEVAN]",
+    "abstract interface class TokenStore {\n  Future<void> save(String access, String refresh);\n  Future<String?> readAccess();\n  Future<void> clear();\n}",
+    "class FakeTokenStore implements TokenStore {\n  String? _access;\n\n  @override\n  Future<void> save(String access, String refresh) async {\n    _access = access;\n  }\n\n  @override\n  Future<String?> readAccess() async => _access;\n\n  @override\n  Future<void> clear() async {\n    _access = null;\n  }\n}",
+    "test('logout menghapus token', () async {\n  final store = FakeTokenStore();\n  await store.save('access', 'refresh');\n  await store.clear();\n  expect(await store.readAccess(), isNull);\n});"
+  ]
+}

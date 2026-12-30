@@ -1,0 +1,21 @@
+{
+  "device": "2409BRN2CY",
+  "android": "15 API 35",
+  "build_debug": "passed",
+  "install": "passed",
+  "existing_notes_retained": true,
+  "empty_title_rejected": true,
+  "add_note": "passed",
+  "sqlite_persistence_after_force_stop": "passed",
+  "sync_local": "passed",
+  "theme_persistence": "passed",
+  "theme_restored": "light",
+  "articles_visible": true,
+  "simulated_offline_cache_visible": true,
+  "delete_test_note": "passed",
+  "existing_notes_retained_after_delete": true,
+  "delete_failure_on_device": "not injected; widget test only",
+  "real_network_offline": "not tested",
+  "p8_peer_review": "pending",
+  "scope": "P7 source including local P8 fixes"
+}

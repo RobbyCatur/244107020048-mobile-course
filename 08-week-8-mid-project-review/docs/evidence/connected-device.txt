@@ -1,0 +1,3 @@
+List of devices attached
+LBBQON7XK79XS8NJ       device product:lake_id model:2409BRN2CY device:lake transport_id:2
+

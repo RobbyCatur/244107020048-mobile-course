@@ -1,0 +1,27 @@
+{
+  "presentation_infrastructure": {
+    "pattern": "Dio\\(|openDatabase|getDatabasesPath|FlutterSecureStorage|SharedPreferences\\.getInstance|jsonDecode",
+    "files_scanned": 8,
+    "matches": []
+  },
+  "presentation_parsing": {
+    "pattern": "DateFormat|jsonDecode|toIso8601String|DateTime\\.parse|\\.toLocal\\(\\)",
+    "files_scanned": 8,
+    "matches": []
+  },
+  "presentation_repository_construction": {
+    "pattern": "Repository\\(",
+    "files_scanned": 8,
+    "matches": []
+  },
+  "domain_core_framework_imports": {
+    "pattern": "import 'package:(flutter|dio|sqflite|firebase)",
+    "files_scanned": 12,
+    "matches": []
+  },
+  "presentation_storage_imports": {
+    "pattern": "import 'package:(sqflite|dio|shared_preferences)",
+    "files_scanned": 8,
+    "matches": []
+  }
+}

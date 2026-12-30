@@ -1,0 +1,3 @@
+00:00 +0: loading D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/07-week-7-clean-architecture/week7_clean_notes/test/p8_evidence_capture_test.dart
+00:00 +0: capture actual widgets with synthetic fixtures
+00:02 +1: All tests passed!

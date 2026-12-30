@@ -94,3 +94,62 @@ Future<({Failure? failure})> deleteNote(int id) async {
 
 Tes memeriksa retensi catatan awal, ID setelah penghapusan, salinan hasil baca, kegagalan hapus, serta perubahan jumlah catatan dirty setelah tambah, sinkronisasi, dan hapus.
 
+# Praktikum 3: Static analysis, formatter, dan pengujian
+
+## 1. Menjalankan pemeriksaan proyek
+
+Dari folder `07-week-7-clean-architecture/week7_clean_notes`:
+
+```bash
+flutter analyze --no-pub --fatal-infos
+dart format --output=none --set-exit-if-changed lib test
+flutter test --no-pub --coverage
+```
+
+| Pemeriksaan | Hasil |
+|---|---|
+| Static analysis | `No issues found!` |
+| Formatter | 46 file diperiksa, 0 perubahan |
+| Unit dan widget test | 35 test lulus |
+| Pemeriksaan batas layer | Lima kelompok pola menghasilkan 0 kecocokan |
+
+Output lengkap tersimpan pada [hasil verifikasi](docs/evidence/verification-after-device.txt).
+
+## 2. Menyiapkan CI
+
+Workflow `.github/workflows/ci.yml` memeriksa aplikasi P7 pada event Pull Request. Langkah verifikasinya:
+
+```yaml
+- run: flutter pub get
+- run: dart format --output=none --set-exit-if-changed lib test
+- run: flutter analyze --fatal-infos
+- run: flutter test
+```
+
+`working-directory` diarahkan ke `07-week-7-clean-architecture/week7_clean_notes`. Workflow sudah disiapkan secara lokal.
+
+## 3. Hasil pengujian pada HP
+
+APK debug berhasil dibangun dan dipasang pada 2409BRN2CY dengan Android 15. Pengujian memakai source aplikasi P7 yang telah memuat perbaikan P8.
+
+| Skenario | Hasil |
+|---|---|
+| Membuka aplikasi setelah pembaruan | Dua catatan lama tetap terbaca. |
+| Menyimpan judul kosong | Muncul pesan `Judul tidak boleh kosong`. |
+| Menambah catatan uji | Catatan baru tampil bersama data sebelumnya. |
+| Menghentikan lalu membuka ulang aplikasi | Catatan uji tetap tersimpan. |
+| Menjalankan sinkronisasi simulasi | Status catatan uji menjadi tersinkron. |
+| Mengaktifkan tema gelap dan membuka ulang aplikasi | Tema tetap tersimpan. |
+| Mengaktifkan `forceOffline` | Artikel tetap tampil pada mode offline simulasi. |
+| Menghapus catatan uji | Catatan uji hilang; dua catatan awal tetap ada. |
+
+<img src="../07-week-7-clean-architecture/screenshots/pengujian-ulang-p7-p8/02-validasi-judul-kosong.png" width="280"> <img src="../07-week-7-clean-architecture/screenshots/pengujian-ulang-p7-p8/04-catatan-tetap-ada-setelah-restart.png" width="280">
+
+<img src="../07-week-7-clean-architecture/screenshots/pengujian-ulang-p7-p8/06-pengaturan-mode-gelap.png" width="280"> <img src="../07-week-7-clean-architecture/screenshots/pengujian-ulang-p7-p8/09-hapus-catatan-uji-berhasil.png" width="280">
+
+## 4. Hasil widget test untuk penghapusan
+
+Widget test memakai repository tiruan untuk memeriksa pesan kegagalan dan empty state setelah catatan terakhir dihapus.
+
+<img src="screenshots/02-gagal-hapus-widget.png" width="280"> <img src="screenshots/03-hapus-berhasil-widget.png" width="280">
+

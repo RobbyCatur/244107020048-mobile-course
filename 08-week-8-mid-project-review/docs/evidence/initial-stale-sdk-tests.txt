@@ -1,0 +1,64 @@
+00:00 +0: loading D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/07-week-7-clean-architecture/week7_clean_notes/test/features/notes/presentation/notes_review_test.dart
+/D:/new/flutter/packages/flutter/lib/src/rendering/paragraph.dart:3568:25: Error: This requires the experimental 'dot-shorthands' language feature to be enabled.
+Try passing the '--enable-experiment=dot-shorthands' command line option.
+        boxHeightStyle: .max,
+                        ^
+/D:/new/flutter/packages/flutter/lib/src/rendering/paragraph.dart:3593:25: Error: This requires the experimental 'dot-shorthands' language feature to be enabled.
+Try passing the '--enable-experiment=dot-shorthands' command line option.
+        boxHeightStyle: .max,
+                        ^
+/D:/new/flutter/packages/flutter/lib/src/services/platform_views.dart:260:60: Error: This requires the experimental 'dot-shorthands' language feature to be enabled.
+Try passing the '--enable-experiment=dot-shorthands' command line option.
+    UiKitViewGestureBlockingPolicy gestureBlockingPolicy = .fallbackToPluginDefault,
+                                                           ^
+/D:/new/flutter/packages/flutter/lib/src/animation/animation_controller.dart:425:9: Error: This requires the experimental 'dot-shorthands' language feature to be enabled.
+Try passing the '--enable-experiment=dot-shorthands' command line option.
+        .forward => AnimationStatus.forward,
+        ^
+/D:/new/flutter/packages/flutter/lib/src/animation/animation_controller.dart:426:9: Error: This requires the experimental 'dot-shorthands' language feature to be enabled.
+Try passing the '--enable-experiment=dot-shorthands' command line option.
+        .reverse => AnimationStatus.reverse,
+        ^
+/D:/new/flutter/packages/flutter/lib/src/animation/animation_controller.dart:451:36: Error: This requires the experimental 'dot-shorthands' language feature to be enabled.
+Try passing the '--enable-experiment=dot-shorthands' command line option.
+  _AnimationDirection _direction = .forward;
+                                   ^
+/D:/new/flutter/packages/flutter/lib/src/painting/text_painter.dart:1506:23: Error: This requires the experimental 'dot-shorthands' language feature to be enabled.
+Try passing the '--enable-experiment=dot-shorthands' command line option.
+      boxHeightStyle: .strut,
+                      ^
+00:00 +0 -1: loading D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/07-week-7-clean-architecture/week7_clean_notes/test/features/notes/presentation/notes_review_test.dart [E]
+  Failed to load "D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/07-week-7-clean-architecture/week7_clean_notes/test/features/notes/presentation/notes_review_test.dart":
+  Compilation failed for testPath=D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/07-week-7-clean-architecture/week7_clean_notes/test/features/notes/presentation/notes_review_test.dart: /D:/new/flutter/packages/flutter/lib/src/rendering/paragraph.dart:3568:25: Error: This requires the experimental 'dot-shorthands' language feature to be enabled.
+  Try passing the '--enable-experiment=dot-shorthands' command line option.
+          boxHeightStyle: .max,
+                          ^
+  /D:/new/flutter/packages/flutter/lib/src/rendering/paragraph.dart:3593:25: Error: This requires the experimental 'dot-shorthands' language feature to be enabled.
+  Try passing the '--enable-experiment=dot-shorthands' command line option.
+          boxHeightStyle: .max,
+                          ^
+  /D:/new/flutter/packages/flutter/lib/src/services/platform_views.dart:260:60: Error: This requires the experimental 'dot-shorthands' language feature to be enabled.
+  Try passing the '--enable-experiment=dot-shorthands' command line option.
+      UiKitViewGestureBlockingPolicy gestureBlockingPolicy = .fallbackToPluginDefault,
+                                                             ^
+  /D:/new/flutter/packages/flutter/lib/src/animation/animation_controller.dart:425:9: Error: This requires the experimental 'dot-shorthands' language feature to be enabled.
+  Try passing the '--enable-experiment=dot-shorthands' command line option.
+          .forward => AnimationStatus.forward,
+          ^
+  /D:/new/flutter/packages/flutter/lib/src/animation/animation_controller.dart:426:9: Error: This requires the experimental 'dot-shorthands' language feature to be enabled.
+  Try passing the '--enable-experiment=dot-shorthands' command line option.
+          .reverse => AnimationStatus.reverse,
+          ^
+  /D:/new/flutter/packages/flutter/lib/src/animation/animation_controller.dart:451:36: Error: This requires the experimental 'dot-shorthands' language feature to be enabled.
+  Try passing the '--enable-experiment=dot-shorthands' command line option.
+    _AnimationDirection _direction = .forward;
+                                     ^
+  /D:/new/flutter/packages/flutter/lib/src/painting/text_painter.dart:1506:23: Error: This requires the experimental 'dot-shorthands' language feature to be enabled.
+  Try passing the '--enable-experiment=dot-shorthands' command line option.
+        boxHeightStyle: .strut,
+                        ^
+  .
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/07-week-7-clean-architecture/week7_clean_notes/test/features/notes/presentation/notes_review_test.dart: loading D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/07-week-7-clean-architecture/week7_clean_notes/test/features/notes/presentation/notes_review_test.dart

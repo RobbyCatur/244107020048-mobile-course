@@ -91,3 +91,25 @@ Satu test sempat menemukan `FormatException` dari stream yang lolos pemetaan err
 Pengujian pada emulator `10inch` dalam mode profile memeriksa tombol kirim sebelum persetujuan, pesan konfigurasi AI kosong, dan navigasi kembali ke daftar catatan. Ketiganya berhasil. Bukti tersimpan pada [hasil uji chat](docs/evidence/device-chat-results.json) dan [log build profile](docs/evidence/android-profile-10inch.txt). Uji Gemini nyata juga berhasil pada emulator tersebut dengan model `gemini-3.5-flash-lite`. Pertanyaan “Apa itu widget Flutter? Jawab satu kalimat.” menghasilkan jawaban yang tampil di layar chat. API key disimpan melalui dialog aplikasi ke secure storage. Bukti permintaan layanan ada pada [hasil API](docs/evidence/gemini-live-service.json), sedangkan hasil aplikasi tersimpan pada [hasil chat nyata](docs/evidence/device-chat-live-results.json).
 
 <img src="screenshots/06-chat-gemini-emulator.png" width="280">
+
+# Tugas: Risiko dan mitigasi
+
+| Risiko | Kontrol yang diterapkan | Batas yang masih ada |
+|------|-----------------------|---|
+| Key terbaca dari source/log | Secure storage, input tersembunyi, header HTTPS, tanpa log payload | Key masih digunakan pada klien; produksi memerlukan backend dan pembatasan key |
+| Pengiriman data pribadi | Persetujuan eksplisit; catatan tidak dikirim otomatis | Pengguna masih dapat mengetik data sensitif; peringatan bukan jaminan |
+| Biaya berulang | Cache memori dan batas 10 request per sesi | Batas sesi dapat diulang dengan restart; kuota server tetap diperlukan |
+| Jawaban keliru | System prompt singkat dan peringatan pemeriksaan jawaban | Kebenaran keluaran model tidak dapat dijamin |
+| Layanan gagal | Timeout, pesan ramah, penggunaan catatan offline | Tidak ada jawaban AI baru tanpa jaringan dan layanan aktif |
+
+## Cara menjalankan
+
+```bash
+cd 10-week-10-ai-feature-integration
+flutter pub get
+flutter analyze
+flutter test
+flutter run --dart-define=AI_MODEL=gemini-3.5-flash-lite
+```
+
+Isi key melalui ikon kunci di layar Asisten Belajar. Jangan menaruh key pada `--dart-define`. Konfigurasi model adalah nama publik; key merupakan kredensial.

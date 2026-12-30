@@ -1,0 +1,8 @@
+{
+  "avd": "10inch",
+  "mode": "profile",
+  "consent_required": true,
+  "missing_configuration_message": true,
+  "returned_to_notes": true,
+  "real_ai_request": false
+}

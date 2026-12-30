@@ -1,0 +1,50 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "models_list_http_status": 200,
+  "real_request": true,
+  "api_key_logged": false,
+  "http_status": 200,
+  "event_types": [
+    {
+      "event_type": "interaction.created",
+      "delta_type": null
+    },
+    {
+      "event_type": "interaction.status_update",
+      "delta_type": null
+    },
+    {
+      "event_type": "step.start",
+      "delta_type": null
+    },
+    {
+      "event_type": "step.delta",
+      "delta_type": "thought_signature"
+    },
+    {
+      "event_type": "step.stop",
+      "delta_type": null
+    },
+    {
+      "event_type": "step.start",
+      "delta_type": null
+    },
+    {
+      "event_type": "step.delta",
+      "delta_type": "text"
+    },
+    {
+      "event_type": "step.delta",
+      "delta_type": "text"
+    },
+    {
+      "event_type": "step.stop",
+      "delta_type": null
+    },
+    {
+      "event_type": "interaction.completed",
+      "delta_type": null
+    }
+  ],
+  "answer": "Widget Flutter adalah komponen dasar antarmuka pengguna (UI) yang digunakan untuk membangun dan mengatur tampilan aplikasi."
+}

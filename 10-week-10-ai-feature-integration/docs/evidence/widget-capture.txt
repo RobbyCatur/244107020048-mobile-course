@@ -1,0 +1,5 @@
+00:00 +0: loading D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/10-week-10-ai-feature-integration/test/evidence_capture_test.dart
+00:00 +0: capture actual widgets with synthetic fixtures
+00:02 +1: All tests passed!
+
+EXIT_CODE=0

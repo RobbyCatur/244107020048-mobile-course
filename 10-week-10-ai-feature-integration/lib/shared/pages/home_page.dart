@@ -53,6 +53,11 @@ class HomePage extends ConsumerWidget {
         appBar: AppBar(
           title: const Text('Offline Notes'),
           actions: [
+            IconButton(
+              tooltip: 'Asisten belajar',
+              icon: const Icon(Icons.auto_awesome_outlined),
+              onPressed: () => Navigator.pushNamed(context, AppRoutes.chat),
+            ),
             if (dirty > 0)
               Chip(
                 label: Text('$dirty belum tersinkron'),

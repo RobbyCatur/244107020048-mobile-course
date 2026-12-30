@@ -67,3 +67,27 @@ class AiService {
 Model dipilih melalui konfigurasi publik `AI_MODEL`; tidak ada model yang diasumsikan tersedia pada akun. Key dimasukkan melalui dialog tersembunyi dan disimpan oleh secure storage. Menghapus key juga membersihkan cache jawaban.
 
 Adapter memakai pola Interactions API dari [dokumentasi Gemini](https://ai.google.dev/gemini-api/docs/text-generation). Model dan hak akses harus diperiksa kembali pada akun sebelum uji layanan. Pada adapter chat yang digunakan layar aplikasi, API key dibaca dari secure storage dan dikirim melalui header HTTPS. Cuplikan `AiService` sumber tetap memakai parameter URL sesuai codelab dan tidak dipanggil oleh layar chat.
+
+# Praktikum 3: Chat dan fallback
+
+Tombol kirim baru aktif setelah pengguna menyatakan pertanyaannya tidak memuat data pribadi. Indikator proses terlihat saat permintaan berjalan. Jawaban diperbarui saat chunk diterima, dan tombol kirim dinonaktifkan selama proses agar permintaan tidak bertumpuk.
+
+Pesan berbeda tersedia untuk konfigurasi kosong, akses ditolak, model tidak tersedia, rate limit, timeout, dan gangguan layanan. Respons error server tidak ditampilkan mentah. Daftar catatan dan pencarian tidak bergantung pada layanan AI.
+
+OCR dan speech-to-text tidak ditambahkan karena tugas mini project meminta satu fitur AI. Method ilustrasi `recognizeText` dan `speechToText` pada halaman tidak dianggap tersedia pada `AiService` sumber.
+
+## Pengujian
+
+Analisis tercatat bersih dan 58 unit/widget test lulus. Tambahan test memeriksa SSE, header key, system prompt, konfigurasi kosong, HTTP 401/403/404/429/500, respons rusak, cache, batas sesi, persetujuan pengguna, dan tampilan jawaban. Semua respons AI dalam test berasal dari fake atau HTTP mock; bukan keluaran model sungguhan.
+
+- [`docs/evidence/analyze-emulator-retry.txt`](docs/evidence/analyze-emulator-retry.txt)
+- [`docs/evidence/tests-emulator-retry.txt`](docs/evidence/tests-emulator-retry.txt)
+- [`docs/evidence/format-emulator-retry.txt`](docs/evidence/format-emulator-retry.txt)
+
+Satu test sempat menemukan `FormatException` dari stream yang lolos pemetaan error. Delegasi `yield*` diganti iterasi `await for` di dalam batas `try/catch`; test yang sama kemudian lulus.
+
+<img src="screenshots/05-chat-tanpa-key-emulator.png" width="280">
+
+Pengujian pada emulator `10inch` dalam mode profile memeriksa tombol kirim sebelum persetujuan, pesan konfigurasi AI kosong, dan navigasi kembali ke daftar catatan. Ketiganya berhasil. Bukti tersimpan pada [hasil uji chat](docs/evidence/device-chat-results.json) dan [log build profile](docs/evidence/android-profile-10inch.txt). Uji Gemini nyata juga berhasil pada emulator tersebut dengan model `gemini-3.5-flash-lite`. Pertanyaan “Apa itu widget Flutter? Jawab satu kalimat.” menghasilkan jawaban yang tampil di layar chat. API key disimpan melalui dialog aplikasi ke secure storage. Bukti permintaan layanan ada pada [hasil API](docs/evidence/gemini-live-service.json), sedangkan hasil aplikasi tersimpan pada [hasil chat nyata](docs/evidence/device-chat-live-results.json).
+
+<img src="screenshots/06-chat-gemini-emulator.png" width="280">

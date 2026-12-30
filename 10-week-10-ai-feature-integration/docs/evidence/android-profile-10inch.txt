@@ -1,0 +1,909 @@
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 93.0.0 (112.0.0 available)
+  analyzer 10.0.1 (14.8.0 available)
+  clock 1.1.2 (1.1.3 available)
+  coverage 1.15.1 (1.16.2 available)
+  crypto 3.0.7 (3.0.8 available)
+  cupertino_icons 1.0.9 (2.0.0 available)
+  dio 5.11.1 (5.12.0 available)
+  dio_web_adapter 2.2.2 (2.2.3 available)
+  flutter_riverpod 3.3.2 (3.5.0 available)
+  flutter_secure_storage 9.2.4 (11.2.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.1 available)
+  flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+  frontend_server_client 4.0.0 (4.2.0 available)
+  http_multi_server 3.2.2 (3.2.3 available)
+  http_parser 4.1.2 (4.1.3 available)
+  js 0.6.7 (0.7.2 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  package_config 2.2.0 (3.0.0 available)
+  path_provider_linux 2.2.2 (2.2.3 available)
+  path_provider_windows 2.3.0 (2.3.1 available)
+  platform 3.1.6 (3.2.0 available)
+  riverpod 3.3.2 (3.5.0 available)
+  shared_preferences 2.5.5 (2.5.6 available)
+  shared_preferences_android 2.4.23 (2.5.5 available)
+  shared_preferences_foundation 2.5.7 (2.6.2 available)
+  shelf 1.4.2 (1.4.3 available)
+  shelf_packages_handler 3.0.2 (3.0.3 available)
+  shelf_static 1.1.3 (1.2.1 available)
+  sqflite 2.4.2+1 (2.4.8 available)
+  sqflite_android 2.4.2+3 (2.4.8 available)
+  sqflite_common 2.5.8 (2.5.19 available)
+  sqflite_darwin 2.4.2 (2.4.6 available)
+  sqflite_platform_interface 2.4.0 (2.4.4+1 available)
+  stack_trace 1.12.1 (1.12.2 available)
+  synchronized 3.4.0+1 (3.6.1+3 available)
+  test 1.31.1 (1.34.0 available)
+  test_api 0.7.12 (0.7.16 available)
+  test_core 0.6.18 (0.6.22 available)
+  uuid 4.6.0 (4.7.0 available)
+  vm_service 15.3.0 (15.4.0 available)
+  web 1.1.1 (1.1.2 available)
+  win32 5.15.0 (6.4.0 available)
+Got dependencies!
+45 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Launching lib\main.dart on Pixel Tablet in profile mode...
+Upgrading gradle.properties
+Upgrading gradle.properties
+Running Gradle task 'assembleProfile'...                        
+Picked up JAVA_TOOL_OPTIONS: -Djdk.net.unixdomain.tmpdir="D:/new"
+Warning: Flutter support for your project's Gradle version (8.14.0) will soon be dropped. Please upgrade your Gradle version to a version of at least 9.1.0 soon.
+Alternatively, use the flag "--android-skip-build-dependency-validation" to bypass this check.
+
+Potential fix: Your project's gradle version is typically defined in the gradle wrapper file. By default, this can be found at D:\Kuliah\Semester 5\Project\Pemrograman Mobile\244107020048-mobile-course\10-week-10-ai-feature-integration\android/gradle/wrapper/gradle-wrapper.properties. 
+For more information, see https://docs.gradle.org/current/userguide/gradle_wrapper.html.
+
+Warning: Flutter support for your project's Android Gradle Plugin version (Android Gradle Plugin version 8.11.1) will soon be dropped. Please upgrade your Android Gradle Plugin version to a version of at least Android Gradle Plugin version 9.0.1 soon.
+Alternatively, use the flag "--android-skip-build-dependency-validation" to bypass this check.
+
+Potential fix: Your project's AGP version is typically defined in the plugins block of the `settings.gradle` file (D:\Kuliah\Semester 5\Project\Pemrograman Mobile\244107020048-mobile-course\10-week-10-ai-feature-integration\android/settings.gradle), by a plugin with the id of com.android.application. 
+If you don't see a plugins block, your project was likely created with an older template version. In this case it is most likely defined in the top-level build.gradle file (D:\Kuliah\Semester 5\Project\Pemrograman Mobile\244107020048-mobile-course\10-week-10-ai-feature-integration\android/build.gradle) by the following line in the dependencies block of the buildscript: "classpath 'com.android.tools.build:gradle:<version>'".
+
+Warning: Flutter support for your project's Kotlin version (2.2.20) will soon be dropped. Please upgrade your Kotlin version to a version of at least 2.3.20 soon.
+Alternatively, use the flag "--android-skip-build-dependency-validation" to bypass this check.
+
+Potential fix: Your project's KGP version is typically defined in the plugins block of the `settings.gradle` file (D:\Kuliah\Semester 5\Project\Pemrograman Mobile\244107020048-mobile-course\10-week-10-ai-feature-integration\android/settings.gradle), by a plugin with the id of org.jetbrains.kotlin.android. 
+If you don't see a plugins block, your project was likely created with an older template version, in which case it is most likely defined in the top-level build.gradle file (D:\Kuliah\Semester 5\Project\Pemrograman Mobile\244107020048-mobile-course\10-week-10-ai-feature-integration\android/build.gradle) by the ext.kotlin_version property.
+
+Checking the license for package Android SDK Platform 34 in D:\new\AndroidSDK\licenses
+License for package Android SDK Platform 34 accepted.
+Preparing "Install Android SDK Platform 34 (revision 3)".
+"Install Android SDK Platform 34 (revision 3)" ready.
+Installing Android SDK Platform 34 in D:\new\AndroidSDK\platforms\android-34
+"Install Android SDK Platform 34 (revision 3)" complete.
+"Install Android SDK Platform 34 (revision 3)" finished.
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+Picked up JAVA_TOOL_OPTIONS: -Djdk.net.unixdomain.tmpdir="D:/new"
+
+Picked up JAVA_TOOL_OPTIONS: -Djdk.net.unixdomain.tmpdir="D:/new"
+
+Picked up JAVA_TOOL_OPTIONS: -Djdk.net.unixdomain.tmpdir="D:/new"
+
+Running Gradle task 'assembleProfile'...                          545.6s
+√ Built build\app\outputs\flutter-apk\app-profile.apk (29.8MB)
+Installing build\app\outputs\flutter-apk\app-profile.apk...      1,995ms
+I/flutter ( 6055): [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(104)] Using the Impeller rendering backend (OpenGLES).
+
+Flutter run key commands.
+h List all available interactive commands.
+c Clear the screen
+q Quit (terminate the application on the device).
+
+A Dart VM Service on Pixel Tablet is available at: http://127.0.0.1:50048/itvK1EE-JXg=/
+The Flutter DevTools debugger and profiler on Pixel Tablet is available at: http://127.0.0.1:50048/itvK1EE-JXg=/devtools/?uri=ws://127.0.0.1:50048/itvK1EE-JXg=/ws
+D/ProfileInstaller( 6055): Installing profile for com.example.week5_offline_notes
+W/5_offline_notes( 6055): ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/talkback/talkback.apk' with 1 weak references
+W/5_offline_notes( 6055): ApkAssets: Deleting an ApkAssets object '/vendor/overlay/EmulatorTalkBackOverlay/EmulatorTalkBackOverlay.apk' with 1 weak references
+D/EGL_emulation( 6055): app_time_stats: avg=1679.16ms min=5.26ms max=37860.22ms count=23
+D/EGL_emulation( 6055): app_time_stats: avg=9.70ms min=5.49ms max=26.48ms count=59
+D/EGL_emulation( 6055): app_time_stats: avg=10.72ms min=5.44ms max=45.18ms count=53
+D/EGL_emulation( 6055): app_time_stats: avg=8.27ms min=5.19ms max=26.35ms count=60
+D/EGL_emulation( 6055): app_time_stats: avg=7.48ms min=4.87ms max=16.84ms count=60
+I/ImeTracker( 6055): com.example.week5_offline_notes:3b83e2cf: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager( 6055): showSoftInput() view=io.flutter.embedding.android.FlutterView{bd8cebb VFE...... .F....ID 0,0-1080,1920 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/AssistStructure( 6055): Flattened final assist data: 444 bytes, containing 1 windows, 3 views
+I/HWUI    ( 6055): Davey! duration=811ms; Flags=0, FrameTimelineVsyncId=46464, IntendedVsync=1773152970402, Vsync=1773236303732, InputEventId=-635566924, HandleInputStart=1773250280300, AnimationStart=1773250336800, PerformTraversalsStart=1773250383200, DrawStart=1773251114700, FrameDeadline=1773169637068, FrameInterval=1773250245300, FrameStartTime=16666666, SyncQueued=1773251278400, SyncStart=1773251663500, IssueDrawCommandsStart=1773251751400, SwapBuffers=1773262956500, FrameCompleted=1773965267700, DequeueBufferDuration=354826900, QueueBufferDuration=342700, GpuCompleted=1773903403000, SwapBuffersCompleted=1773965267700, DisplayPresentTime=144115222452437076, CommandSubmissionCompleted=1773262956500, 
+D/EGL_emulation( 6055): app_time_stats: avg=58.83ms min=4.93ms max=580.10ms count=16
+D/InsetsController( 6055): show(ime(), fromIme=true)
+W/InteractionJankMonitor( 6055): Initializing without READ_DEVICE_CONFIG permission. enabled=true, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.example.week5_offline_notes
+I/ImeTracker( 6055): com.example.week5_offline_notes:3b83e2cf: onShown
+D/EGL_emulation( 6055): app_time_stats: avg=4394.83ms min=1.90ms max=43290.96ms count=10
+D/EGL_emulation( 6055): app_time_stats: avg=90.20ms min=44.31ms max=207.63ms count=11
+D/InsetsController( 6055): hide(ime(), fromIme=true)
+I/ImeTracker( 6055): com.example.week5_offline_notes:4d3a0477: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+I/ImeTracker( 6055): com.google.android.inputmethod.latin:9da08da7: onHidden
+I/ImeTracker( 6055): com.example.week5_offline_notes:738b2600: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager( 6055): showSoftInput() view=io.flutter.embedding.android.FlutterView{bd8cebb VFE...... .F...... 0,0-1080,1920 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+D/EGL_emulation( 6055): app_time_stats: avg=53.29ms min=7.61ms max=322.92ms count=18
+D/InsetsController( 6055): show(ime(), fromIme=true)
+D/EGL_emulation( 6055): app_time_stats: avg=59.42ms min=2.20ms max=637.35ms count=21
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47067, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47082, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47101, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47119, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47148, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47156, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47171, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47186, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47201, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47216, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47231, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47246, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47268, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47276, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47291, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47313, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47335, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47350, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47365, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+V/PerfettoTrigger( 6055): Triggering /system/bin/trigger_perfetto com.android.telemetry.interaction-jank-monitor-81
+I/ImeTracker( 6055): com.example.week5_offline_notes:738b2600: onShown
+D/InsetsController( 6055): hide(ime(), fromIme=true)
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47493, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47537, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47553, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47568, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47590, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47605, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47627, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47643, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47651, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47666, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47711, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed App frame:UNKNOWN: 88, 47719, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 88, 47719, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47734, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+V/PerfettoTrigger( 6055): Triggering /system/bin/trigger_perfetto com.android.telemetry.interaction-jank-monitor-80
+I/ImeTracker( 6055): com.example.week5_offline_notes:13ff89ad: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+I/ImeTracker( 6055): com.google.android.inputmethod.latin:d2369448: onHidden
+D/EGL_emulation( 6055): app_time_stats: avg=38.34ms min=8.63ms max=185.43ms count=25
+I/ImeTracker( 6055): com.example.week5_offline_notes:325bdec4: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager( 6055): showSoftInput() view=io.flutter.embedding.android.FlutterView{bd8cebb VFE...... .F...... 0,0-1080,1920 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+D/InsetsController( 6055): show(ime(), fromIme=true)
+D/EGL_emulation( 6055): app_time_stats: avg=32.41ms min=2.45ms max=675.37ms count=36
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47839, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47847, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47869, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47891, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47906, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47914, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47929, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47944, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 47959, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 66, 47989, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48011, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48026, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48034, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48056, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48071, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48079, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48094, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+V/PerfettoTrigger( 6055): Not triggering com.android.telemetry.interaction-jank-monitor-81 - not enough time since last trigger
+I/ImeTracker( 6055): com.example.week5_offline_notes:325bdec4: onShown
+D/EGL_emulation( 6055): app_time_stats: avg=75.49ms min=15.24ms max=297.31ms count=13
+D/InsetsController( 6055): hide(ime(), fromIme=true)
+I/ImeTracker( 6055): com.example.week5_offline_notes:1b67e235: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+I/ImeTracker( 6055): com.google.android.inputmethod.latin:6eeb2a6d: onHidden
+W/WindowOnBackDispatcher( 6055): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6055): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/ImeTracker( 6055): com.example.week5_offline_notes:de3bd4f6: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/EGL_emulation( 6055): app_time_stats: avg=37.85ms min=6.19ms max=267.18ms count=25
+I/ImeTracker( 6055): com.example.week5_offline_notes:210d8419: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager( 6055): showSoftInput() view=io.flutter.embedding.android.FlutterView{bd8cebb VFE...... .F...... 0,0-1080,1920 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+D/EGL_emulation( 6055): app_time_stats: avg=73.42ms min=5.92ms max=291.38ms count=14
+D/InsetsController( 6055): show(ime(), fromIme=true)
+D/EGL_emulation( 6055): app_time_stats: avg=58.84ms min=2.13ms max=1564.70ms count=37
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48623, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48658, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48667, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48688, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48717, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48739, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48747, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48762, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48792, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48807, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48822, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48844, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48859, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48867, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48889, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48911, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48926, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 48941, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+V/PerfettoTrigger( 6055): Not triggering com.android.telemetry.interaction-jank-monitor-81 - not enough time since last trigger
+W/WindowOnBackDispatcher( 6055): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6055): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/ImeTracker( 6055): com.example.week5_offline_notes:7fd68213: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 6055): hide(ime(), fromIme=true)
+I/ImeTracker( 6055): com.example.week5_offline_notes:210d8419: onCancelled at PHASE_CLIENT_ANIMATION_CANCEL
+I/ImeTracker( 6055): com.example.week5_offline_notes:b9996652: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+I/ImeTracker( 6055): com.example.week5_offline_notes:7fd68213: onHidden
+I/ImeTracker( 6055): com.example.week5_offline_notes:8e136dd3: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager( 6055): showSoftInput() view=io.flutter.embedding.android.FlutterView{bd8cebb VFE...... .F...... 0,0-1080,1920 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+D/EGL_emulation( 6055): app_time_stats: avg=33.01ms min=3.94ms max=139.49ms count=26
+D/InsetsController( 6055): show(ime(), fromIme=true)
+D/EGL_emulation( 6055): app_time_stats: avg=28.84ms min=1.52ms max=472.41ms count=29
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 49713, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 66, 49742, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 49765, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 49773, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 49796, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 49804, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 49820, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 49850, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 49873, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 49888, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 49925, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 49940, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 49977, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+V/PerfettoTrigger( 6055): Not triggering com.android.telemetry.interaction-jank-monitor-81 - not enough time since last trigger
+I/ImeTracker( 6055): com.example.week5_offline_notes:8e136dd3: onShown
+W/WindowOnBackDispatcher( 6055): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6055): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/ImeTracker( 6055): com.example.week5_offline_notes:a7e2ff8c: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 6055): hide(ime(), fromIme=true)
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 66, 50226, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50278, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50308, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50323, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50331, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50346, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50354, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50385, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50400, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50408, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50439, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+V/PerfettoTrigger( 6055): Not triggering com.android.telemetry.interaction-jank-monitor-80 - not enough time since last trigger
+I/ImeTracker( 6055): com.example.week5_offline_notes:79cb45de: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+I/ImeTracker( 6055): com.example.week5_offline_notes:a7e2ff8c: onHidden
+D/EGL_emulation( 6055): app_time_stats: avg=28.66ms min=3.39ms max=59.97ms count=30
+I/ImeTracker( 6055): com.example.week5_offline_notes:429bda64: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager( 6055): showSoftInput() view=io.flutter.embedding.android.FlutterView{bd8cebb VFE...... .F...... 0,0-1080,1920 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/5_offline_notes( 6055): Background concurrent mark compact GC freed 2665KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 2732KB/5465KB, paused 10.958ms,4.002ms total 50.699ms
+D/InsetsController( 6055): show(ime(), fromIme=true)
+D/EGL_emulation( 6055): app_time_stats: avg=25.59ms min=2.24ms max=512.62ms count=34
+W/FrameTracker( 6055): Missed SF frame:PREDICTION_ERROR, 50507, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 66, 50522, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50544, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50567, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50597, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50621, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50629, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50644, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50659, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50674, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50689, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 66, 50711, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 66, 50726, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+V/PerfettoTrigger( 6055): Not triggering com.android.telemetry.interaction-jank-monitor-81 - not enough time since last trigger
+I/ImeTracker( 6055): com.example.week5_offline_notes:429bda64: onShown
+W/WindowOnBackDispatcher( 6055): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6055): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/ImeTracker( 6055): com.example.week5_offline_notes:95e4e2ec: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 6055): hide(ime(), fromIme=true)
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50965, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 50987, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed App frame:UNKNOWN: 73, 51023, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 73, 51023, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51077, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51100, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51116, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51124, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51147, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51162, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51170, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+V/PerfettoTrigger( 6055): Not triggering com.android.telemetry.interaction-jank-monitor-80 - not enough time since last trigger
+D/EGL_emulation( 6055): app_time_stats: avg=35.54ms min=4.35ms max=144.96ms count=25
+I/ImeTracker( 6055): com.example.week5_offline_notes:b46189f1: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+I/ImeTracker( 6055): com.example.week5_offline_notes:95e4e2ec: onHidden
+I/ImeTracker( 6055): com.example.week5_offline_notes:7b4279c3: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager( 6055): showSoftInput() view=io.flutter.embedding.android.FlutterView{bd8cebb VFE...... .F...... 0,0-1080,1920 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+D/InsetsController( 6055): show(ime(), fromIme=true)
+D/EGL_emulation( 6055): app_time_stats: avg=30.89ms min=2.36ms max=588.93ms count=34
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51254, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed App frame:UNKNOWN: 74, 51269, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 74, 51269, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:JANK_SURFACEFLINGER_DEADLINE_MISSED, 51325, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed App frame:UNKNOWN: 24, 51351, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 24, 51351, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51359, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51374, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51389, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51404, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51434, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51479, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51501, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51531, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+V/PerfettoTrigger( 6055): Not triggering com.android.telemetry.interaction-jank-monitor-81 - not enough time since last trigger
+D/EGL_emulation( 6055): app_time_stats: avg=28.91ms min=6.46ms max=155.12ms count=30
+I/ImeTracker( 6055): com.example.week5_offline_notes:7b4279c3: onShown
+W/WindowOnBackDispatcher( 6055): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6055): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/ImeTracker( 6055): com.example.week5_offline_notes:b58a810d: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 6055): hide(ime(), fromIme=true)
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51788, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51871, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51880, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51895, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51903, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51926, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51949, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51972, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 51987, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 52003, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 52018, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+V/PerfettoTrigger( 6055): Not triggering com.android.telemetry.interaction-jank-monitor-80 - not enough time since last trigger
+I/ImeTracker( 6055): com.example.week5_offline_notes:65f5a35f: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+I/ImeTracker( 6055): com.example.week5_offline_notes:b58a810d: onHidden
+E/FrameTracker( 6055): force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+I/ImeTracker( 6055): com.example.week5_offline_notes:7265e7b6: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager( 6055): showSoftInput() view=io.flutter.embedding.android.FlutterView{bd8cebb VFE...... .F...... 0,0-1080,1920 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+D/InsetsController( 6055): show(ime(), fromIme=true)
+D/EGL_emulation( 6055): app_time_stats: avg=32.09ms min=9.66ms max=175.00ms count=28
+D/EGL_emulation( 6055): app_time_stats: avg=26.25ms min=2.48ms max=539.52ms count=36
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 52101, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed App frame:UNKNOWN: 88, 52116, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 88, 52116, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 52161, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 52183, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 52191, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 52206, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 66, 52214, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 52229, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 66, 52237, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 52252, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 52290, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 52308, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 52335, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+V/PerfettoTrigger( 6055): Not triggering com.android.telemetry.interaction-jank-monitor-81 - not enough time since last trigger
+I/ImeTracker( 6055): com.example.week5_offline_notes:7265e7b6: onShown
+D/EGL_emulation( 6055): app_time_stats: avg=90.55ms min=7.43ms max=499.32ms count=13
+D/EGL_emulation( 6055): app_time_stats: avg=499.76ms min=498.56ms max=500.44ms count=3
+E/FrameTracker( 6055): force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+D/EGL_emulation( 6055): app_time_stats: avg=500.07ms min=498.06ms max=502.08ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.78ms min=495.47ms max=503.29ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.30ms min=499.02ms max=501.57ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.63ms min=482.56ms max=516.71ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.61ms min=465.71ms max=533.51ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.99ms min=496.25ms max=500.40ms count=3
+E/FrameTracker( 6055): force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 52607, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 52668, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:PREDICTION_ERROR, 52691, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:PREDICTION_ERROR, 52714, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:PREDICTION_ERROR, 52729, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:PREDICTION_ERROR, 52744, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:PREDICTION_ERROR, 52759, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+V/PerfettoTrigger( 6055): Not triggering com.android.telemetry.interaction-jank-monitor-80 - not enough time since last trigger
+D/EGL_emulation( 6055): app_time_stats: avg=499.55ms min=498.89ms max=499.93ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.89ms min=499.30ms max=500.55ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.95ms min=499.19ms max=500.71ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.64ms min=499.01ms max=500.15ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.37ms min=500.23ms max=500.50ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.53ms min=498.63ms max=500.27ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.99ms min=499.81ms max=500.18ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.10ms min=499.99ms max=500.21ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.03ms min=499.64ms max=500.42ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.82ms min=497.39ms max=504.25ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.09ms min=484.14ms max=516.03ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.13ms min=497.18ms max=501.54ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.39ms min=499.11ms max=499.65ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=510.33ms min=502.18ms max=518.49ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=493.06ms min=482.84ms max=511.74ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.23ms min=497.90ms max=500.23ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.45ms min=496.30ms max=504.61ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=506.13ms min=498.93ms max=519.83ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=493.78ms min=481.13ms max=500.19ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.02ms min=498.26ms max=502.19ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.26ms min=497.78ms max=500.84ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.86ms min=499.24ms max=500.35ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.35ms min=498.14ms max=500.96ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.32ms min=500.07ms max=500.56ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=501.56ms min=499.77ms max=503.35ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=507.31ms min=495.05ms max=519.58ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=494.22ms min=482.63ms max=502.62ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.97ms min=498.94ms max=501.01ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=502.43ms min=497.48ms max=507.38ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.38ms min=493.68ms max=507.73ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.27ms min=499.00ms max=501.54ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=497.02ms min=494.41ms max=498.56ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.50ms min=495.08ms max=503.98ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=489.60ms min=472.76ms max=498.80ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.27ms min=486.54ms max=516.00ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.65ms min=498.52ms max=502.79ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.37ms min=497.86ms max=502.12ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.38ms min=497.29ms max=503.46ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=539.73ms min=497.85ms max=581.62ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=472.55ms min=418.68ms max=500.57ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=511.42ms min=505.67ms max=517.16ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=492.97ms min=476.33ms max=503.86ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.16ms min=497.85ms max=501.15ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.59ms min=497.67ms max=501.07ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.64ms min=499.33ms max=499.92ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.33ms min=498.83ms max=501.82ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.67ms min=499.55ms max=499.79ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.11ms min=499.81ms max=500.40ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.14ms min=498.10ms max=499.86ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.13ms min=500.05ms max=500.20ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=535.02ms min=498.84ms max=571.19ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=491.57ms min=430.36ms max=531.27ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=484.24ms min=456.22ms max=498.68ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.83ms min=500.76ms max=500.89ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=501.09ms min=496.69ms max=504.47ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=504.28ms min=495.26ms max=519.62ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=494.03ms min=480.49ms max=501.22ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=529.27ms min=498.08ms max=589.34ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=470.53ms min=434.70ms max=500.67ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.31ms min=497.82ms max=502.92ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=516.98ms min=472.42ms max=561.55ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=487.28ms min=464.08ms max=506.09ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.81ms min=498.96ms max=502.66ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=526.89ms min=463.94ms max=589.84ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=481.37ms min=443.40ms max=500.48ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.33ms min=431.09ms max=568.08ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.97ms min=476.46ms max=527.49ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.05ms min=494.53ms max=500.89ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.02ms min=499.46ms max=501.11ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.05ms min=499.68ms max=500.42ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=502.67ms min=497.99ms max=508.43ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=526.30ms min=490.90ms max=561.70ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=479.73ms min=437.18ms max=560.57ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.58ms min=496.97ms max=500.90ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.32ms min=501.14ms max=501.49ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.88ms min=452.83ms max=546.70ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.94ms min=497.71ms max=501.33ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.42ms min=498.12ms max=502.73ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.43ms min=498.87ms max=500.03ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=512.46ms min=430.69ms max=566.96ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=514.82ms min=440.83ms max=568.09ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=478.79ms min=433.18ms max=503.02ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=581.28ms min=483.53ms max=679.03ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=438.51ms min=318.90ms max=499.33ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.22ms min=498.47ms max=501.98ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.82ms min=498.46ms max=500.55ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.02ms min=500.28ms max=501.75ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=502.89ms min=499.91ms max=505.87ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=519.15ms min=490.80ms max=564.09ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.11ms min=460.38ms max=567.57ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=477.17ms min=430.76ms max=541.70ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.47ms min=494.94ms max=506.00ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=510.48ms min=467.05ms max=535.58ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=488.42ms min=466.35ms max=519.27ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=502.03ms min=480.82ms max=517.45ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=496.90ms min=492.87ms max=501.12ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.12ms min=499.90ms max=500.34ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.76ms min=498.68ms max=500.51ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.21ms min=493.99ms max=504.70ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.94ms min=498.17ms max=501.70ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.45ms min=495.74ms max=505.16ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.60ms min=480.84ms max=514.82ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.13ms min=499.34ms max=502.91ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.34ms min=499.50ms max=501.77ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.14ms min=499.82ms max=500.47ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.38ms min=496.75ms max=499.62ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.07ms min=497.78ms max=503.65ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.54ms min=496.94ms max=500.41ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.46ms min=498.97ms max=503.95ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.54ms min=496.78ms max=499.53ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.20ms min=497.42ms max=502.98ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.28ms min=493.76ms max=504.16ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.18ms min=500.57ms max=501.79ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.77ms min=498.28ms max=501.26ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=505.83ms min=489.89ms max=520.74ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=493.15ms min=483.98ms max=497.82ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.25ms min=497.70ms max=502.79ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.70ms min=498.45ms max=500.64ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=503.20ms min=501.73ms max=504.67ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.17ms min=495.96ms max=499.58ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.09ms min=499.17ms max=501.31ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.98ms min=496.85ms max=503.10ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=507.74ms min=496.29ms max=519.19ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=492.91ms min=481.81ms max=502.65ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.05ms min=481.94ms max=520.16ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.65ms min=479.54ms max=521.77ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.65ms min=496.07ms max=503.13ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.54ms min=497.26ms max=500.47ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.53ms min=498.62ms max=504.44ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.34ms min=498.15ms max=503.59ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.08ms min=494.28ms max=502.74ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.17ms min=497.31ms max=502.99ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.77ms min=498.43ms max=500.88ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.01ms min=498.07ms max=503.94ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=497.76ms min=496.23ms max=500.61ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=503.16ms min=501.21ms max=505.11ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.52ms min=496.05ms max=500.41ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=505.00ms min=499.11ms max=510.90ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=496.73ms min=488.51ms max=502.48ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.72ms min=498.36ms max=498.93ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.55ms min=498.06ms max=501.04ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.40ms min=499.19ms max=501.60ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.91ms min=494.36ms max=503.85ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.46ms min=495.39ms max=504.00ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.25ms min=499.11ms max=501.39ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.62ms min=497.82ms max=502.01ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.95ms min=498.61ms max=499.39ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.01ms min=495.12ms max=504.90ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=501.06ms min=499.08ms max=503.03ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.11ms min=496.76ms max=501.23ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.68ms min=498.25ms max=501.55ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.03ms min=497.75ms max=504.59ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.39ms min=496.76ms max=501.63ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.22ms min=499.16ms max=503.28ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.56ms min=495.73ms max=505.06ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.96ms min=497.23ms max=500.27ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=502.63ms min=498.99ms max=506.28ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.24ms min=495.23ms max=501.01ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.90ms min=501.05ms max=502.75ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.15ms min=496.09ms max=500.55ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.86ms min=498.12ms max=501.59ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.76ms min=491.95ms max=506.36ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.75ms min=500.08ms max=501.42ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=504.81ms min=481.83ms max=516.70ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=497.25ms min=482.09ms max=509.94ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=502.99ms min=492.86ms max=513.12ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=495.05ms min=486.72ms max=500.02ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.09ms min=498.79ms max=499.30ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=505.98ms min=499.73ms max=512.24ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=496.68ms min=490.84ms max=508.17ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.72ms min=495.96ms max=502.11ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.64ms min=498.38ms max=502.42ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.94ms min=496.30ms max=501.86ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=505.29ms min=498.44ms max=512.14ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=495.51ms min=487.79ms max=501.93ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.97ms min=497.52ms max=502.43ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=501.10ms min=499.51ms max=502.69ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.60ms min=496.46ms max=503.51ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.02ms min=498.12ms max=500.08ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=504.98ms min=499.04ms max=510.91ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=502.56ms min=488.51ms max=516.60ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=503.37ms min=484.55ms max=520.59ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=490.00ms min=471.79ms max=504.05ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.11ms min=496.52ms max=503.70ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=519.82ms min=519.49ms max=520.16ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=487.97ms min=480.24ms max=501.35ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.43ms min=500.14ms max=502.72ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.21ms min=493.33ms max=502.67ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.21ms min=482.67ms max=517.76ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.03ms min=496.43ms max=503.63ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.54ms min=407.93ms max=591.10ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.61ms min=496.14ms max=501.01ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.13ms min=498.03ms max=502.23ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.26ms min=498.80ms max=501.73ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.91ms min=497.84ms max=501.99ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.86ms min=499.68ms max=500.03ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=511.34ms min=497.64ms max=525.04ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=491.31ms min=476.17ms max=501.11ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=510.06ms min=505.43ms max=514.69ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=495.27ms min=482.59ms max=504.25ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=503.10ms min=484.46ms max=515.45ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.12ms min=484.96ms max=508.84ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.61ms min=408.96ms max=592.25ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=496.75ms min=487.64ms max=503.64ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.80ms min=495.82ms max=507.78ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=504.40ms min=496.65ms max=519.46ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.46ms min=483.05ms max=515.59ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=492.50ms min=489.96ms max=497.57ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=508.81ms min=496.82ms max=527.98ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=490.86ms min=471.74ms max=503.34ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=502.09ms min=499.62ms max=504.56ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.04ms min=496.74ms max=500.74ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.69ms min=497.31ms max=499.56ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.42ms min=499.37ms max=503.47ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.26ms min=497.66ms max=500.99ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.46ms min=487.90ms max=513.03ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.56ms min=497.56ms max=501.22ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.20ms min=499.65ms max=502.76ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=516.95ms min=501.71ms max=532.19ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=486.86ms min=458.97ms max=504.11ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.05ms min=496.39ms max=502.83ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.34ms min=500.33ms max=500.35ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.00ms min=497.42ms max=503.38ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.89ms min=496.78ms max=502.51ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.71ms min=497.41ms max=501.54ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=505.39ms min=496.82ms max=517.12ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.45ms min=485.64ms max=512.97ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=493.49ms min=475.16ms max=506.02ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.33ms min=498.25ms max=502.41ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.70ms min=499.19ms max=500.35ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=505.77ms min=499.29ms max=512.25ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=504.55ms min=490.72ms max=518.39ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=493.49ms min=479.46ms max=504.14ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.83ms min=480.30ms max=516.44ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=502.02ms min=501.01ms max=503.04ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=519.73ms min=496.46ms max=563.24ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=478.41ms min=439.09ms max=499.43ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.53ms min=499.72ms max=501.34ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=501.42ms min=499.65ms max=503.19ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=540.21ms min=496.58ms max=583.85ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=472.57ms min=414.10ms max=503.80ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=507.64ms min=497.74ms max=525.70ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=490.03ms min=477.30ms max=500.15ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.15ms min=499.05ms max=502.25ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.26ms min=499.77ms max=500.75ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.44ms min=495.76ms max=503.31ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.81ms min=466.10ms max=535.52ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=507.18ms min=495.93ms max=524.57ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=492.77ms min=477.43ms max=500.80ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=536.03ms min=497.77ms max=574.30ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=475.77ms min=422.41ms max=505.41ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.90ms min=500.77ms max=501.04ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=507.76ms min=499.16ms max=516.35ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=492.99ms min=479.58ms max=502.13ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.55ms min=501.28ms max=501.82ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.47ms min=496.89ms max=503.04ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.50ms min=499.22ms max=503.78ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.74ms min=495.02ms max=503.96ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.50ms min=499.95ms max=501.05ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=595.19ms min=497.09ms max=693.28ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=434.89ms min=309.69ms max=497.59ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=509.26ms min=498.80ms max=519.72ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=493.60ms min=480.31ms max=500.35ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.35ms min=496.07ms max=502.82ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.55ms min=498.02ms max=500.38ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=502.27ms min=499.15ms max=505.40ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.68ms min=498.20ms max=501.15ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.06ms min=491.48ms max=503.77ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.79ms min=496.83ms max=502.94ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.37ms min=498.50ms max=500.75ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.19ms min=497.91ms max=500.01ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.04ms min=497.17ms max=502.90ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.67ms min=498.62ms max=503.11ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.13ms min=495.72ms max=501.53ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.02ms min=432.68ms max=566.23ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=506.12ms min=494.36ms max=517.89ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=493.38ms min=483.67ms max=498.36ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.81ms min=481.58ms max=522.04ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.05ms min=497.20ms max=501.93ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.53ms min=497.49ms max=501.43ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.11ms min=499.34ms max=502.87ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.52ms min=498.50ms max=498.56ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.22ms min=501.04ms max=501.40ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.41ms min=496.68ms max=499.37ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.63ms min=499.52ms max=501.74ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.93ms min=499.85ms max=502.02ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.89ms min=481.67ms max=518.11ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.70ms min=498.80ms max=500.72ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=491.67ms min=482.89ms max=504.70ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.87ms min=479.31ms max=517.49ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.83ms min=497.74ms max=505.93ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=497.97ms min=495.58ms max=500.20ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.80ms min=497.42ms max=503.91ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=502.23ms min=500.38ms max=504.09ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=497.50ms min=491.07ms max=502.81ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.07ms min=497.50ms max=502.82ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.12ms min=497.66ms max=501.34ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=510.13ms min=502.06ms max=518.20ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=493.42ms min=478.71ms max=502.65ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.40ms min=499.43ms max=501.36ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.65ms min=496.57ms max=501.72ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.21ms min=477.07ms max=518.29ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=506.15ms min=498.92ms max=513.38ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=495.56ms min=483.44ms max=505.85ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.43ms min=496.50ms max=500.59ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.56ms min=470.96ms max=532.16ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=509.26ms min=499.02ms max=529.35ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=489.88ms min=468.90ms max=501.41ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.37ms min=498.95ms max=503.80ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.70ms min=494.27ms max=502.07ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.97ms min=496.88ms max=502.78ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=673.83ms min=498.41ms max=849.26ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=383.64ms min=154.50ms max=501.73ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=507.99ms min=499.69ms max=516.28ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=496.61ms min=481.25ms max=509.85ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=572.93ms min=497.29ms max=722.68ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=425.67ms min=274.03ms max=512.62ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.88ms min=496.79ms max=502.60ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.63ms min=497.40ms max=503.86ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=503.31ms min=497.25ms max=509.37ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=497.02ms min=490.51ms max=504.92ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.13ms min=499.86ms max=500.41ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.83ms min=495.81ms max=501.09ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=505.32ms min=503.46ms max=507.18ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=497.09ms min=489.90ms max=504.87ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.39ms min=496.46ms max=501.51ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.72ms min=500.32ms max=501.11ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.49ms min=498.18ms max=501.85ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.86ms min=498.70ms max=501.03ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.74ms min=497.52ms max=500.19ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=508.50ms min=480.53ms max=526.21ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=495.85ms min=474.09ms max=509.25ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=496.94ms min=487.22ms max=503.73ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=497.61ms min=493.55ms max=500.31ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.57ms min=500.41ms max=500.74ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.96ms min=497.97ms max=501.96ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=500.04ms min=499.59ms max=500.48ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=505.45ms min=497.65ms max=520.64ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=493.93ms min=478.90ms max=501.75ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.91ms min=478.43ms max=520.64ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.50ms min=499.93ms max=501.06ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.62ms min=497.47ms max=501.00ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=507.52ms min=499.60ms max=515.45ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=494.60ms min=482.08ms max=507.24ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.79ms min=439.14ms max=560.38ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.87ms min=498.02ms max=501.35ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.52ms min=453.54ms max=545.97ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.18ms min=497.80ms max=502.56ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.70ms min=498.67ms max=500.36ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.13ms min=499.06ms max=503.21ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.74ms min=497.52ms max=499.71ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=522.42ms min=503.56ms max=541.29ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=485.64ms min=457.00ms max=499.99ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=533.11ms min=496.51ms max=569.71ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=476.90ms min=456.66ms max=502.53ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.42ms min=485.37ms max=517.46ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=506.42ms min=499.61ms max=513.24ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=494.49ms min=481.60ms max=502.25ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.93ms min=499.41ms max=502.45ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.95ms min=490.00ms max=509.90ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.01ms min=496.47ms max=502.69ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.34ms min=481.19ms max=517.15ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.67ms min=497.51ms max=500.81ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.16ms min=500.08ms max=502.24ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=509.30ms min=503.12ms max=515.48ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=492.96ms min=478.87ms max=504.23ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.73ms min=498.02ms max=501.24ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.55ms min=500.49ms max=500.60ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=507.70ms min=499.28ms max=516.12ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=494.77ms min=483.21ms max=500.95ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=40729.34ms min=4.98ms max=488398.66ms count=12
+D/EGL_emulation( 6055): app_time_stats: avg=507.52ms min=453.99ms max=561.05ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=1209.71ms min=1209.71ms max=1209.71ms count=1
+D/EGL_emulation( 6055): app_time_stats: avg=297.13ms min=109.70ms max=504.55ms count=5
+W/WindowOnBackDispatcher( 6055): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6055): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/ImeTracker( 6055): com.example.week5_offline_notes:799a7625: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 6055): hide(ime(), fromIme=true)
+D/EGL_emulation( 6055): app_time_stats: avg=1207.91ms min=1207.91ms max=1207.91ms count=1
+I/ImeTracker( 6055): com.example.week5_offline_notes:ae4408d1: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+I/ImeTracker( 6055): com.example.week5_offline_notes:799a7625: onHidden
+D/EGL_emulation( 6055): app_time_stats: avg=255.96ms min=85.93ms max=435.79ms count=4
+D/EGL_emulation( 6055): app_time_stats: avg=335.69ms min=16.14ms max=750.04ms count=4
+D/EGL_emulation( 6055): app_time_stats: avg=460.82ms min=12.16ms max=1037.75ms count=4
+D/EGL_emulation( 6055): app_time_stats: avg=1130.52ms min=1130.52ms max=1130.52ms count=1
+E/FrameTracker( 6055): force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed App frame:UNKNOWN: 74, 60934, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 74, 60934, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 60949, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+D/EGL_emulation( 6055): app_time_stats: avg=28149.19ms min=28149.19ms max=28149.19ms count=1
+D/EGL_emulation( 6055): app_time_stats: avg=14096.84ms min=47.11ms max=28146.58ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=1040.40ms min=1040.40ms max=1040.40ms count=1
+D/EGL_emulation( 6055): app_time_stats: avg=1103.78ms min=1103.78ms max=1103.78ms count=1
+D/EGL_emulation( 6055): app_time_stats: avg=1361.84ms min=1361.84ms max=1361.84ms count=1
+D/EGL_emulation( 6055): app_time_stats: avg=717.61ms min=69.66ms max=1365.56ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=1021.38ms min=1021.38ms max=1021.38ms count=1
+D/EGL_emulation( 6055): app_time_stats: avg=1105.24ms min=1105.24ms max=1105.24ms count=1
+D/EGL_emulation( 6055): app_time_stats: avg=583.44ms min=68.72ms max=1098.17ms count=2
+I/ImeTracker( 6055): com.example.week5_offline_notes:27b7b5d2: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager( 6055): showSoftInput() view=io.flutter.embedding.android.FlutterView{bd8cebb VFE...... .F...... 0,0-1080,1920 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/AssistStructure( 6055): Flattened final assist data: 444 bytes, containing 1 windows, 3 views
+D/InsetsController( 6055): show(ime(), fromIme=true)
+D/EGL_emulation( 6055): app_time_stats: avg=1659.18ms min=1659.18ms max=1659.18ms count=1
+I/ImeTracker( 6055): com.example.week5_offline_notes:27b7b5d2: onShown
+D/EGL_emulation( 6055): app_time_stats: avg=52.11ms min=10.33ms max=269.90ms count=21
+W/5_offline_notes( 6055): ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/talkback/talkback.apk' with 1 weak references
+W/5_offline_notes( 6055): ApkAssets: Deleting an ApkAssets object '/vendor/overlay/EmulatorTalkBackOverlay/EmulatorTalkBackOverlay.apk' with 1 weak references
+D/InsetsController( 6055): hide(ime(), fromIme=true)
+D/EGL_emulation( 6055): app_time_stats: avg=78.68ms min=2.18ms max=1370.27ms count=19
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 61581, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 61603, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 61625, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed App frame:UNKNOWN: 88, 61647, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 88, 61647, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 61676, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 61699, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 61714, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 61722, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 61745, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 61760, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 61768, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 61783, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 61813, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 61828, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 61843, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+V/PerfettoTrigger( 6055): Triggering /system/bin/trigger_perfetto com.android.telemetry.interaction-jank-monitor-80
+D/EGL_emulation( 6055): app_time_stats: avg=46.57ms min=18.29ms max=159.75ms count=24
+I/ImeTracker( 6055): com.example.week5_offline_notes:896b7938: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+I/ImeTracker( 6055): com.google.android.inputmethod.latin:3338a893: onHidden
+D/EGL_emulation( 6055): app_time_stats: avg=109.85ms min=24.03ms max=502.23ms count=12
+D/EGL_emulation( 6055): app_time_stats: avg=78.74ms min=3.16ms max=1071.65ms count=21
+D/EGL_emulation( 6055): app_time_stats: avg=300.62ms min=30.33ms max=504.23ms count=5
+D/EGL_emulation( 6055): app_time_stats: avg=2085.73ms min=2085.73ms max=2085.73ms count=1
+D/EGL_emulation( 6055): app_time_stats: avg=23.74ms min=5.92ms max=299.55ms count=35
+D/EGL_emulation( 6055): app_time_stats: avg=1061.94ms min=1061.94ms max=1061.94ms count=1
+D/EGL_emulation( 6055): app_time_stats: avg=343.60ms min=56.84ms max=510.15ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=342.95ms min=93.18ms max=504.06ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=30.67ms min=4.17ms max=502.80ms count=38
+D/EGL_emulation( 6055): app_time_stats: avg=2500.57ms min=2500.57ms max=2500.57ms count=1
+D/EGL_emulation( 6055): app_time_stats: avg=271.08ms min=56.37ms max=498.08ms count=4
+D/EGL_emulation( 6055): app_time_stats: avg=1111.56ms min=1111.56ms max=1111.56ms count=1
+D/EGL_emulation( 6055): app_time_stats: avg=365.20ms min=75.20ms max=549.69ms count=4
+I/ImeTracker( 6055): com.example.week5_offline_notes:d7da36cb: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager( 6055): showSoftInput() view=io.flutter.embedding.android.FlutterView{bd8cebb VFE...... .F...... 0,0-1080,1920 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/AssistStructure( 6055): Flattened final assist data: 452 bytes, containing 1 windows, 3 views
+E/FrameTracker( 6055): force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:PREDICTION_ERROR, 62213, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 62233, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 62248, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 62307, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 62322, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 62345, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 62353, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 62368, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 62391, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 62406, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 62421, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 62429, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 62444, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.example.week5_offline_notes>
+V/PerfettoTrigger( 6055): Triggering /system/bin/trigger_perfetto com.android.telemetry.interaction-jank-monitor-81
+D/EGL_emulation( 6055): app_time_stats: avg=243.80ms min=77.43ms max=497.76ms count=4
+D/InsetsController( 6055): show(ime(), fromIme=true)
+D/EGL_emulation( 6055): app_time_stats: avg=2517.48ms min=2517.48ms max=2517.48ms count=1
+I/ImeTracker( 6055): com.example.week5_offline_notes:d7da36cb: onShown
+D/EGL_emulation( 6055): app_time_stats: avg=76.42ms min=20.14ms max=532.66ms count=13
+D/EGL_emulation( 6055): app_time_stats: avg=53.66ms min=1.47ms max=859.48ms count=18
+D/EGL_emulation( 6055): app_time_stats: avg=327.10ms min=196.29ms max=499.65ms count=4
+D/EGL_emulation( 6055): app_time_stats: avg=1077.98ms min=1077.98ms max=1077.98ms count=1
+D/EGL_emulation( 6055): app_time_stats: avg=288.79ms min=58.02ms max=499.70ms count=4
+D/EGL_emulation( 6055): app_time_stats: avg=500.12ms min=499.98ms max=500.26ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=526.72ms min=503.23ms max=550.22ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=482.59ms min=449.33ms max=500.86ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.04ms min=494.05ms max=506.17ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=498.78ms min=494.09ms max=503.04ms count=3
+E/FrameTracker( 6055): force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 63831, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 63883, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 63899, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 63922, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 63937, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 63945, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 63960, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 63968, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 63983, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 63991, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 64006, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 64014, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+W/FrameTracker( 6055): Missed SF frame:UNKNOWN: 80, 64029, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.example.week5_offline_notes>
+V/PerfettoTrigger( 6055): Not triggering com.android.telemetry.interaction-jank-monitor-80 - not enough time since last trigger
+D/EGL_emulation( 6055): app_time_stats: avg=500.10ms min=499.85ms max=500.36ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.83ms min=498.10ms max=499.64ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.28ms min=498.70ms max=503.86ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.75ms min=492.73ms max=504.48ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.14ms min=496.27ms max=504.02ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=518.00ms min=499.86ms max=536.14ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=488.02ms min=463.37ms max=500.95ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.30ms min=498.61ms max=500.65ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.56ms min=500.27ms max=500.85ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=518.50ms min=513.87ms max=523.13ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=499.24ms min=462.05ms max=530.22ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=488.48ms min=477.57ms max=500.26ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.25ms min=497.81ms max=500.65ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.48ms min=483.96ms max=515.13ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=503.01ms min=502.99ms max=503.02ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=498.66ms min=496.72ms max=502.15ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=504.22ms min=498.85ms max=514.93ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=494.66ms min=482.67ms max=505.63ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.51ms min=498.12ms max=502.89ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=505.97ms min=497.76ms max=514.17ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=495.50ms min=493.37ms max=497.92ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=515.23ms min=501.35ms max=529.11ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=489.15ms min=469.98ms max=504.85ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.18ms min=495.43ms max=503.12ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=528.07ms min=499.76ms max=556.39ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=481.68ms min=443.58ms max=501.45ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=499.86ms min=498.32ms max=501.00ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=500.70ms min=498.93ms max=502.48ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=523.44ms min=499.53ms max=547.35ms count=2
+D/EGL_emulation( 6055): app_time_stats: avg=485.45ms min=452.48ms max=507.68ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=501.50ms min=497.06ms max=508.55ms count=3
+D/EGL_emulation( 6055): app_time_stats: avg=496.45ms min=493.51ms max=498.11ms count=3
+Lost connection to device.

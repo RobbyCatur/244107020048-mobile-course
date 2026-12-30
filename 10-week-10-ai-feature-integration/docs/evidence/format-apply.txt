@@ -1,0 +1,4 @@
+Formatted test\chat_test.dart
+Formatted 55 files (1 changed) in 0.28 seconds.
+
+EXIT_CODE=0

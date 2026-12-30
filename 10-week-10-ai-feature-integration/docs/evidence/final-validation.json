@@ -1,0 +1,11 @@
+{
+  "project": "10-week-10-ai-feature-integration",
+  "format.txt": 0,
+  "analyze.txt": 0,
+  "tests.txt": 0,
+  "passed_tests": 50,
+  "coverage": {
+    "hit": 283,
+    "found": 360
+  }
+}

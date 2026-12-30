@@ -1,0 +1,10 @@
+{
+  "avd": "10inch",
+  "model": "gemini-3.5-flash-lite",
+  "real_ai_request": true,
+  "secure_storage_key": true,
+  "question": "Apa itu widget Flutter? Jawab satu kalimat.",
+  "answer": "Widget Flutter adalah komponen dasar dari antarmuka pengguna yang digunakan untuk membangun tampilan aplikasi secara modular dan reaktif.",
+  "error": "",
+  "passed": true
+}

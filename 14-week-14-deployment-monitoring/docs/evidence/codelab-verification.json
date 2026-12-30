@@ -1,0 +1,14 @@
+{
+  "source_url": "https://jti-polinema.github.io/flutter-codelab/14-minggu-14-deployment-monitoring/index.html",
+  "source_blocks": 4,
+  "checks": [
+    {
+      "item": "beta_feedback_sent with screen_name home",
+      "present": true
+    }
+  ],
+  "adaptations": [
+    "Firebase initialization guarded by ENABLE_FIREBASE; local collector when configuration is absent",
+    "Monitoring interface allows device and widget checks without cloud credentials"
+  ]
+}

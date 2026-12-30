@@ -20,3 +20,13 @@ Kandidat dipasang pada emulator `10inch` untuk memeriksa alur utama. Signing mas
 Adapter mengikuti [codelab P14](https://jti-polinema.github.io/flutter-codelab/14-minggu-14-deployment-monitoring/index.html). Event `beta_feedback_sent` memakai parameter tetap `screen_name: home`, tanpa isi catatan atau pertanyaan chat. Tombol error mencatat error nonfatal buatan.
 
 Firebase diinisialisasi jika build memakai `ENABLE_FIREBASE=true`. Jika konfigurasi platform belum tersedia, aplikasi memakai kolektor lokal. Cuplikan halaman disimpan pada [`docs/codelab/source-blocks.json`](docs/codelab/source-blocks.json).
+
+# Praktikum 3: Pengujian dan tindak lanjut
+
+Unit/widget test memeriksa kolektor, isi event, dan interaksi tombol. Integration test memeriksa tambah-cari-hapus pada SQLite, navigasi ke halaman beta, pencatatan event, serta pencatatan error nonfatal di Android.
+
+Analisis bersih, 65 unit/widget test lulus, dan 1 integration test lulus pada emulator `10inch` (Pixel Tablet, Android 15, API 35). Coverage: 334/412 baris (81,07%). APK dan AAB release berhasil dibuat. Alur tambah-cari-hapus juga lulus pada APK release yang dipasang di emulator.
+
+<img src="screenshots/06-catatan-release-10inch.png" width="240"> <img src="screenshots/07-monitoring-release-10inch.png" width="240">
+
+Bukti berasal dari APK release yang dipasang pada emulator. Halaman beta menunjukkan kolektor lokal.

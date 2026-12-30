@@ -1,0 +1,7 @@
+{
+  "release_notes_add_search_delete": true,
+  "version": "1.1.0",
+  "debuggable": false,
+  "local_monitoring_event_and_error": true,
+  "version_code": 14
+}

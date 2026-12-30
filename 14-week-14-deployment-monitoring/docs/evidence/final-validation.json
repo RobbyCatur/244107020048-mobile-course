@@ -1,0 +1,86 @@
+{
+  "project": "14-week-14-deployment-monitoring",
+  "commands": [
+    {
+      "label": "pub-get",
+      "exit_code": 0,
+      "seconds": 4.48,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "pub",
+        "get"
+      ]
+    },
+    {
+      "label": "format",
+      "exit_code": 0,
+      "seconds": 1.39,
+      "command": [
+        "D:/new/flutter/bin/dart.bat",
+        "format",
+        "--output=none",
+        "--set-exit-if-changed",
+        "."
+      ]
+    },
+    {
+      "label": "analyze",
+      "exit_code": 0,
+      "seconds": 18.47,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "analyze",
+        "--fatal-infos"
+      ]
+    },
+    {
+      "label": "tests",
+      "exit_code": 0,
+      "seconds": 44.05,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "test",
+        "--coverage",
+        "--reporter",
+        "expanded"
+      ]
+    },
+    {
+      "label": "final-format",
+      "exit_code": 0,
+      "command": [
+        "D:/new/flutter/bin/dart.bat",
+        "format",
+        "--output=none",
+        "--set-exit-if-changed",
+        "lib",
+        "test",
+        "integration_test"
+      ]
+    },
+    {
+      "label": "final-analyze",
+      "exit_code": 0,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "analyze",
+        "--fatal-infos"
+      ]
+    }
+  ],
+  "coverage": {
+    "hit": 334,
+    "found": 412,
+    "percent": 81.07
+  },
+  "passed_tests": 65,
+  "integration_passed": 1,
+  "release_device": {
+    "release_notes_add_search_delete": true,
+    "version": "1.1.0",
+    "debuggable": false,
+    "local_monitoring_event_and_error": true,
+    "version_code": 14
+  },
+  "build_results": "android-build-results.json"
+}

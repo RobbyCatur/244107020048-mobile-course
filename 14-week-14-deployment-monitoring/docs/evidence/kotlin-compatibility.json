@@ -1,0 +1,15 @@
+{
+  "failure": "Firebase Analytics play-services-measurement 24.0.0 has Kotlin metadata 2.4.0; project compiler was 2.2.20",
+  "kotlin_before": "2.2.20",
+  "kotlin_after": "2.4.21",
+  "r8_override": "9.1.57",
+  "agp_unchanged": "8.11.1",
+  "gradle_unchanged": "8.14",
+  "references": [
+    "https://kotlinlang.org/docs/gradle-configure-project.html",
+    "https://developer.android.com/build/kotlin-support",
+    "https://r8.googlesource.com/r8/+/refs/heads/main/README.md",
+    "https://kotlinlang.org/docs/gradle-compiler-options.html"
+  ],
+  "jvm_target": "17 via kotlin.compilerOptions"
+}

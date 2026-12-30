@@ -1,0 +1,55 @@
+{
+  "project": "14-week-14-deployment-monitoring",
+  "source_head": "938e9181e73e72b8b271eff85cd7b28ead3f61d7",
+  "source_state": "working tree, not committed",
+  "commands": [
+    {
+      "label": "integration-10inch",
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "test",
+        "integration_test/app_test.dart",
+        "-d",
+        "emulator-5554",
+        "--reporter",
+        "expanded"
+      ],
+      "exit_code": 0,
+      "seconds": 599.46
+    },
+    {
+      "label": "release-apk",
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "build",
+        "apk",
+        "--release"
+      ],
+      "exit_code": 0,
+      "seconds": 605.42
+    },
+    {
+      "label": "release-aab",
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "build",
+        "appbundle",
+        "--release"
+      ],
+      "exit_code": 0,
+      "seconds": 72.73
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "build/app/outputs/flutter-apk/app-release.apk",
+      "bytes": 54635483,
+      "sha256": "1a3ff536de0dd9998c5b208c8b4f1981cfcd823e61170bef0af347c7c1396cc9"
+    },
+    {
+      "path": "build/app/outputs/bundle/release/app-release.aab",
+      "bytes": 54736746,
+      "sha256": "a3f38bc1abb2f0947e9211e49e863272b1d6d6197d40794b4c76c2e4bde07100"
+    }
+  ]
+}

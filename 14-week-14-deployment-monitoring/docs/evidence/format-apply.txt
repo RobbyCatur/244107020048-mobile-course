@@ -1,0 +1,5 @@
+Formatted lib\app\monitoring\firebase_monitoring.dart
+Formatted lib\main.dart
+Formatted lib\shared\pages\beta_page.dart
+Formatted test\monitoring_test.dart
+Formatted 67 files (4 changed) in 0.35 seconds.

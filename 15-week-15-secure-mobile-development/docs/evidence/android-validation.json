@@ -1,0 +1,87 @@
+{
+  "project": "15-week-15-secure-mobile-development",
+  "commands": [
+    {
+      "label": "pub-get",
+      "exit_code": 0,
+      "seconds": 4.59,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "pub",
+        "get"
+      ]
+    },
+    {
+      "label": "format",
+      "exit_code": 0,
+      "seconds": 1.39,
+      "command": [
+        "D:/new/flutter/bin/dart.bat",
+        "format",
+        "--output=none",
+        "--set-exit-if-changed",
+        "."
+      ]
+    },
+    {
+      "label": "analyze",
+      "exit_code": 0,
+      "seconds": 16.94,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "analyze",
+        "--fatal-infos"
+      ]
+    },
+    {
+      "label": "tests",
+      "exit_code": 0,
+      "seconds": 39.6,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "test",
+        "--coverage",
+        "--reporter",
+        "expanded"
+      ]
+    },
+    {
+      "label": "final-format",
+      "exit_code": 0,
+      "command": [
+        "D:/new/flutter/bin/dart.bat",
+        "format",
+        "--output=none",
+        "--set-exit-if-changed",
+        "lib",
+        "test",
+        "integration_test"
+      ]
+    },
+    {
+      "label": "final-analyze",
+      "exit_code": 0,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "analyze",
+        "--fatal-infos"
+      ]
+    },
+    {
+      "label": "security-retest",
+      "exit_code": 0,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "test",
+        "test/security_test.dart",
+        "--reporter",
+        "expanded"
+      ]
+    }
+  ],
+  "coverage": {
+    "hit": 348,
+    "found": 426,
+    "percent": 81.69
+  }
+}

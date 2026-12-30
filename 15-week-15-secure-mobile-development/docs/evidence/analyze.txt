@@ -1,0 +1,4 @@
+Analyzing 15-week-15-secure-mobile-development...               
+No issues found! (ran in 16.7s)
+
+EXIT_CODE=0

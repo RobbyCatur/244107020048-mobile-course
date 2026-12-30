@@ -27,3 +27,22 @@ Aplikasi belum mempunyai backend login atau JWT. Karena itu, otorisasi objek, re
 | Layar Android | Dapat ditangkap seperti activity biasa | `FLAG_SECURE` |
 
 `TokenStore` dan helper `buildPinnedDio` mengikuti [codelab P15](https://jti-polinema.github.io/flutter-codelab/15-minggu-15-secure-mobile-development/index.html). Cuplikan asli dan hasil pencocokan berada pada `docs/codelab/source-blocks.json` dan `docs/evidence/codelab-verification.json`. Helper pinning belum dihubungkan karena belum ada backend/CA milik sendiri.
+
+# Praktikum 3: Pengujian dan build release
+
+Test memeriksa penghapusan token, penolakan input sensitif sebelum I/O, serta regresi fitur catatan. Uji Android memakai token sintetis pada namespace storage terpisah, membandingkan keberadaan nilai uji pada preferensi biasa dan secure storage, lalu menghapus data uji.
+
+Analisis bersih, 69 unit/widget test lulus, dan 2 integration test lulus pada emulator `10inch` (Pixel Tablet, Android 15, API 35). Coverage: 348/426 baris (81,69%). APK dan AAB release berhasil dibuat. Alur tambah-cari-hapus juga lulus pada APK release yang dipasang di emulator. Secure storage native berhasil menyimpan, membaca, dan menghapus token sintetis; nilai uji tidak muncul sebagai teks biasa pada file preferensi. Activity release memiliki `FLAG_SECURE`, dan package release tidak berstatus debuggable.
+
+Build release memakai perintah obfuscation dari halaman:
+
+```bash
+flutter build appbundle --release --obfuscate --split-debug-info=build/symbols
+flutter build apk --release --obfuscate --split-debug-info=build/symbols
+```
+
+APK/AAB dan simbol tersimpan di direktori `build/`; hash serta ukuran tercatat pada `docs/evidence/android-build-results.json`. Signing masih memakai debug key untuk latihan lokal.
+
+<img src="screenshots/03-query-tidak-cocok-widget.png" width="240"> <img src="screenshots/05-monitoring-lokal-widget.png" width="240">
+
+Gambar berasal dari render widget dengan data sintetis. Verifikasi flag layar Android dicatat pada bukti perangkat, tanpa melewati pembatasan screenshot.

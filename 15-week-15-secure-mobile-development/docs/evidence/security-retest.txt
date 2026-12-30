@@ -1,0 +1,6 @@
+00:00 +0: loading D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/15-week-15-secure-mobile-development/test/security_test.dart
+00:00 +0: save dan logout menghapus access serta refresh token melalui secure storage
+00:00 +1: pertanyaan dengan email, nomor identitas, dan bearer ditolak sebelum I/O
+00:00 +2: manifest memblokir backup dan cleartext, memakai system CA
+00:00 +3: error otomatis Firebase direduksi menjadi label tetap
+00:00 +4: All tests passed!

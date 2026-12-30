@@ -1,0 +1,135 @@
+Dart SDK 3.13.2
+Flutter SDK 3.47.2
+week15_secure_notes 1.1.0+15
+
+dependencies:
+- cupertino_icons 1.0.9
+- dio 5.11.1 [async collection http_parser meta mime path dio_web_adapter]
+- firebase_analytics 13.2.0 [firebase_analytics_platform_interface firebase_analytics_web firebase_core firebase_core_platform_interface flutter]
+- firebase_core 5.3.0 [firebase_core_platform_interface firebase_core_web flutter meta]
+- firebase_crashlytics 6.2.0 [firebase_core firebase_core_platform_interface firebase_crashlytics_platform_interface flutter stack_trace]
+- flutter 0.0.0 [characters collection material_color_utilities meta vector_math sky_engine]
+- flutter_riverpod 3.3.2 [collection flutter flutter_test meta riverpod state_notifier]
+- flutter_secure_storage 9.2.4 [flutter flutter_secure_storage_linux flutter_secure_storage_macos flutter_secure_storage_platform_interface flutter_secure_storage_web flutter_secure_storage_windows meta]
+- http 1.7.0 [async http_parser meta web]
+- path 1.9.1
+- shared_preferences 2.5.5 [flutter shared_preferences_android shared_preferences_foundation shared_preferences_linux shared_preferences_platform_interface shared_preferences_web shared_preferences_windows]
+- sqflite 2.4.2+1 [flutter sqflite_android sqflite_darwin sqflite_platform_interface sqflite_common path]
+
+dev dependencies:
+- flutter_lints 6.0.0 [lints]
+- flutter_test 0.0.0 [flutter test_api matcher path fake_async clock stack_trace vector_math leak_tracker_flutter_testing collection meta stream_channel]
+- integration_test 0.0.0 [flutter flutter_driver flutter_test path vm_service]
+
+transitive dependencies:
+- _fe_analyzer_shared 93.0.0 [meta source_span]
+- _flutterfire_internals 1.4.0 [collection firebase_core firebase_core_platform_interface flutter meta]
+- analyzer 10.0.1 [_fe_analyzer_shared collection convert crypto glob meta package_config path pub_semver source_span watcher yaml]
+- args 2.7.0
+- async 2.13.1 [collection meta]
+- boolean_selector 2.1.2 [source_span string_scanner]
+- characters 1.4.1
+- cli_config 0.2.0 [args yaml]
+- cli_util 0.6.2 [ffi meta path]
+- clock 1.1.2
+- code_assets 2.2.0 [collection hooks logging]
+- collection 1.19.1
+- convert 3.1.2 [typed_data]
+- coverage 1.15.1 [args cli_config glob logging meta package_config path source_maps stack_trace vm_service yaml]
+- crypto 3.0.7 [typed_data]
+- dio_web_adapter 2.2.2 [dio http_parser meta web]
+- fake_async 1.3.3 [clock collection]
+- ffi 2.2.0
+- file 7.0.1 [meta path]
+- firebase_analytics_platform_interface 6.1.0 [_flutterfire_internals firebase_core flutter meta plugin_platform_interface]
+- firebase_analytics_web 0.6.4+16 [_flutterfire_internals firebase_analytics_platform_interface firebase_core firebase_core_web flutter flutter_web_plugins]
+- firebase_core_platform_interface 8.2.0 [collection flutter meta plugin_platform_interface]
+- firebase_core_web 4.3.0 [firebase_core_platform_interface meta web]
+- firebase_crashlytics_platform_interface 3.10.0 [_flutterfire_internals collection firebase_core firebase_core_platform_interface flutter meta plugin_platform_interface]
+- fixnum 1.1.1
+- flutter_driver 0.0.0 [file flutter flutter_test fuchsia_remote_debug_protocol path meta vm_service webdriver matcher]
+- flutter_secure_storage_linux 1.2.3 [flutter flutter_secure_storage_platform_interface]
+- flutter_secure_storage_macos 3.1.3 [flutter flutter_secure_storage_platform_interface]
+- flutter_secure_storage_platform_interface 1.1.2 [flutter plugin_platform_interface]
+- flutter_secure_storage_web 1.2.1 [flutter flutter_secure_storage_platform_interface flutter_web_plugins js]
+- flutter_secure_storage_windows 3.1.2 [ffi flutter flutter_secure_storage_platform_interface path path_provider win32]
+- flutter_web_plugins 0.0.0 [flutter]
+- frontend_server_client 4.0.0 [async path]
+- fuchsia_remote_debug_protocol 0.0.0 [process vm_service meta]
+- glob 2.2.0 [async collection file path string_scanner]
+- hooks 2.2.0 [collection crypto logging pub_semver record_use yaml]
+- http_multi_server 3.2.2 [async]
+- http_parser 4.1.2 [collection source_span string_scanner typed_data]
+- io 1.1.0 [meta path string_scanner]
+- jni 1.3.0 [args collection ffi jni_util meta package_config path plugin_platform_interface]
+- jni_flutter 1.1.1 [flutter jni]
+- jni_util 1.0.1 [cli_util path]
+- js 0.6.7 [meta]
+- leak_tracker 11.0.2 [clock collection meta path vm_service]
+- leak_tracker_flutter_testing 3.0.10 [flutter leak_tracker leak_tracker_testing matcher meta]
+- leak_tracker_testing 3.0.2 [leak_tracker matcher meta]
+- lints 6.1.0
+- logging 1.3.0
+- matcher 0.12.20 [async meta stack_trace term_glyph test_api]
+- material_color_utilities 0.13.0 [collection]
+- meta 1.19.0
+- mime 2.1.0
+- node_preamble 2.0.2
+- objective_c 9.6.4 [code_assets collection ffi hooks logging meta pub_semver]
+- package_config 2.2.0 [path]
+- path_provider 2.1.7 [flutter path_provider_android path_provider_foundation path_provider_linux path_provider_platform_interface path_provider_windows]
+- path_provider_android 2.3.2 [flutter jni jni_flutter path_provider_platform_interface]
+- path_provider_foundation 2.6.1 [ffi flutter objective_c path_provider_platform_interface]
+- path_provider_linux 2.2.2 [ffi flutter path path_provider_platform_interface xdg_directories]
+- path_provider_platform_interface 2.1.3 [flutter platform plugin_platform_interface]
+- path_provider_windows 2.3.0 [ffi flutter path path_provider_platform_interface]
+- platform 3.1.6
+- plugin_platform_interface 2.1.8 [meta]
+- pool 1.5.3 [async stack_trace]
+- process 5.0.6 [file path platform]
+- pub_semver 2.2.1 [collection]
+- record_use 1.1.1 [collection meta pub_semver]
+- riverpod 3.3.2 [async clock collection meta stack_trace state_notifier test uuid]
+- shared_preferences_android 2.4.23 [flutter shared_preferences_platform_interface]
+- shared_preferences_foundation 2.5.7 [flutter meta shared_preferences_platform_interface]
+- shared_preferences_linux 2.4.1 [file flutter path path_provider_linux path_provider_platform_interface shared_preferences_platform_interface]
+- shared_preferences_platform_interface 2.4.2 [flutter plugin_platform_interface]
+- shared_preferences_web 2.4.3 [flutter flutter_web_plugins shared_preferences_platform_interface web]
+- shared_preferences_windows 2.4.1 [file flutter path path_provider_platform_interface path_provider_windows shared_preferences_platform_interface]
+- shelf 1.4.2 [async collection http_parser path stack_trace stream_channel]
+- shelf_packages_handler 3.0.2 [path shelf shelf_static]
+- shelf_static 1.1.3 [convert http_parser mime path shelf]
+- shelf_web_socket 3.0.0 [shelf stream_channel web_socket_channel]
+- sky_engine 0.0.0
+- source_map_stack_trace 2.1.2 [path source_maps stack_trace]
+- source_maps 0.10.14 [source_span]
+- source_span 1.10.2 [collection path term_glyph]
+- sqflite_android 2.4.2+3 [flutter sqflite_common path sqflite_platform_interface]
+- sqflite_common 2.5.8 [synchronized path meta]
+- sqflite_darwin 2.4.2 [flutter sqflite_platform_interface meta sqflite_common path]
+- sqflite_platform_interface 2.4.0 [flutter platform sqflite_common plugin_platform_interface meta]
+- stack_trace 1.12.1 [path]
+- state_notifier 1.0.0 [meta]
+- stream_channel 2.1.4 [async]
+- string_scanner 1.4.1 [source_span]
+- sync_http 0.3.2
+- synchronized 3.4.0+1
+- term_glyph 1.2.2
+- test 1.31.1 [analyzer async boolean_selector collection coverage http_multi_server io matcher node_preamble package_config path pool shelf shelf_packages_handler shelf_static shelf_web_socket source_span stack_trace stream_channel test_api test_core typed_data web_socket_channel webkit_inspection_protocol yaml]
+- test_api 0.7.12 [async boolean_selector collection meta source_span stack_trace stream_channel string_scanner term_glyph]
+- test_core 0.6.18 [analyzer args async boolean_selector collection coverage frontend_server_client glob io meta package_config path pool source_map_stack_trace source_maps source_span stack_trace stream_channel test_api vm_service yaml]
+- typed_data 1.4.0 [collection]
+- uuid 4.6.0 [crypto fixnum]
+- vector_math 2.4.4
+- vm_service 15.3.0
+- watcher 1.2.1 [async path]
+- web 1.1.1
+- web_socket 1.0.1 [web]
+- web_socket_channel 3.0.3 [async crypto stream_channel web web_socket]
+- webdriver 3.2.0 [matcher path stack_trace sync_http web]
+- webkit_inspection_protocol 1.2.1 [logging]
+- win32 5.15.0 [ffi]
+- xdg_directories 1.1.0 [meta path]
+- yaml 3.1.4 [collection source_span string_scanner]
+
+EXIT_CODE=0

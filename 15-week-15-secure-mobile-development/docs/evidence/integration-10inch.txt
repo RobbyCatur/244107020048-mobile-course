@@ -1,0 +1,11 @@
+00:00 +0: loading D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/15-week-15-secure-mobile-development/integration_test/app_test.dart
+Running Gradle task 'assembleDebug'...                          
+Picked up JAVA_TOOL_OPTIONS: -Djdk.net.unixdomain.tmpdir=D:/new
+Running Gradle task 'assembleDebug'...                            245.5s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...        2,111ms
+00:00 +0: tambah catatan persisten, cari, lalu hapus data uji
+00:09 +1: secure storage native menyimpan dan menghapus token sintetis
+P15_STORAGE: plain marker visible; secure markers absent; native read passed.
+00:09 +2: (tearDownAll)
+00:10 +2: All tests passed!

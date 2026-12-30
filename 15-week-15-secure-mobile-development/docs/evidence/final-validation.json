@@ -1,0 +1,106 @@
+{
+  "project": "15-week-15-secure-mobile-development",
+  "commands": [
+    {
+      "label": "pub-get",
+      "exit_code": 0,
+      "seconds": 4.59,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "pub",
+        "get"
+      ]
+    },
+    {
+      "label": "format",
+      "exit_code": 0,
+      "seconds": 1.39,
+      "command": [
+        "D:/new/flutter/bin/dart.bat",
+        "format",
+        "--output=none",
+        "--set-exit-if-changed",
+        "."
+      ]
+    },
+    {
+      "label": "analyze",
+      "exit_code": 0,
+      "seconds": 16.94,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "analyze",
+        "--fatal-infos"
+      ]
+    },
+    {
+      "label": "tests",
+      "exit_code": 0,
+      "seconds": 39.6,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "test",
+        "--coverage",
+        "--reporter",
+        "expanded"
+      ]
+    },
+    {
+      "label": "final-format",
+      "exit_code": 0,
+      "command": [
+        "D:/new/flutter/bin/dart.bat",
+        "format",
+        "--output=none",
+        "--set-exit-if-changed",
+        "lib",
+        "test",
+        "integration_test"
+      ]
+    },
+    {
+      "label": "final-analyze",
+      "exit_code": 0,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "analyze",
+        "--fatal-infos"
+      ]
+    },
+    {
+      "label": "security-retest",
+      "exit_code": 0,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "test",
+        "test/security_test.dart",
+        "--reporter",
+        "expanded"
+      ]
+    }
+  ],
+  "coverage": {
+    "hit": 348,
+    "found": 426,
+    "percent": 81.69
+  },
+  "passed_tests": 69,
+  "integration_passed": 2,
+  "release_device": {
+    "release_notes_add_search_delete": true,
+    "version": "1.1.0",
+    "debuggable": false,
+    "local_monitoring_event_and_error": true,
+    "version_code": 15,
+    "window_flags": [
+      "fl=LAYOUT_IN_SCREEN SECURE LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS",
+      "pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED",
+      "fl=NOT_FOCUSABLE NOT_TOUCHABLE LAYOUT_IN_SCREEN LAYOUT_NO_LIMITS SCALED LAYOUT_INSET_DECOR",
+      "pfl=WANTS_OFFSET_NOTIFICATIONS SHOW_FOR_ALL_USERS"
+    ],
+    "flag_secure": true,
+    "release_manifest_backup_disabled": true,
+    "advertising_permissions_removed": true
+  },
+  "build_results": "android-build-results.json"
+}

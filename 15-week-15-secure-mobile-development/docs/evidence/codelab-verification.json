@@ -1,0 +1,20 @@
+{
+  "source_url": "https://jti-polinema.github.io/flutter-codelab/15-minggu-15-secure-mobile-development/index.html",
+  "source_blocks": 18,
+  "checks": [
+    {
+      "file": "lib/app/security/token_store.dart",
+      "block_index": 0,
+      "matches_source_except_trailing_newline_and_lint_directive": true
+    },
+    {
+      "file": "lib/app/security/pinned_dio.dart",
+      "block_index": 7,
+      "matches_source_except_trailing_newline_and_lint_directive": true
+    }
+  ],
+  "adaptations": [
+    "A lint suppression retains the exact callback parameter names of the source",
+    "Security examples are integrated into the existing notes application; no invented authentication backend or third-party certificate pins"
+  ]
+}

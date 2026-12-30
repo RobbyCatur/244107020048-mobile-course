@@ -1,0 +1,74 @@
+{
+  "project": "15-week-15-secure-mobile-development",
+  "source_head": "938e9181e73e72b8b271eff85cd7b28ead3f61d7",
+  "source_state": "working tree, not committed",
+  "commands": [
+    {
+      "label": "integration-10inch",
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "test",
+        "integration_test/app_test.dart",
+        "-d",
+        "emulator-5554",
+        "--reporter",
+        "expanded"
+      ],
+      "exit_code": 0,
+      "seconds": 274.29
+    },
+    {
+      "label": "release-apk",
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "build",
+        "apk",
+        "--release",
+        "--obfuscate",
+        "--split-debug-info=build/symbols"
+      ],
+      "exit_code": 0,
+      "seconds": 392.85
+    },
+    {
+      "label": "release-aab",
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "build",
+        "appbundle",
+        "--release",
+        "--obfuscate",
+        "--split-debug-info=build/symbols"
+      ],
+      "exit_code": 0,
+      "seconds": 58.44
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "build/app/outputs/flutter-apk/app-release.apk",
+      "bytes": 51408675,
+      "sha256": "e145416269eb8f69d022f5f020c281d05ddc48fba05af8e9a69a38176c14d22a"
+    },
+    {
+      "path": "build/app/outputs/bundle/release/app-release.aab",
+      "bytes": 51382248,
+      "sha256": "bc3da136e1edf55106dff401c9bef507c78a5b6ef47acc54940c77d6239a8e30"
+    },
+    {
+      "path": "build/symbols/app.android-arm.symbols",
+      "bytes": 2412308,
+      "sha256": "0d2c1ad81fd66db363a8598794969daa34ba2e76fa1bac46dbb0056443993491"
+    },
+    {
+      "path": "build/symbols/app.android-arm64.symbols",
+      "bytes": 2833656,
+      "sha256": "b5f517a8d4b82bbfa4174404a99438ccbe70644ee0596fd5f08b862e27a7c233"
+    },
+    {
+      "path": "build/symbols/app.android-x64.symbols",
+      "bytes": 2833968,
+      "sha256": "bbf6e8edd2ee2152c838742cf21854e860c7768d487938318cc6a455e771c06a"
+    }
+  ]
+}

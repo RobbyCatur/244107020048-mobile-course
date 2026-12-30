@@ -1,0 +1,7 @@
+Formatted lib\app\monitoring\firebase_monitoring.dart
+Formatted lib\features\chat\domain\ask_ai.dart
+Formatted lib\main.dart
+Formatted lib\shared\pages\beta_page.dart
+Formatted test\monitoring_test.dart
+Formatted test\security_test.dart
+Formatted 71 files (6 changed) in 0.31 seconds.

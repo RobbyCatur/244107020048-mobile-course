@@ -1,0 +1,32 @@
+Launching lib\main.dart on Pixel Tablet in debug mode...
+Running Gradle task 'assembleDebug'...                          
+Picked up JAVA_TOOL_OPTIONS: -Djdk.net.unixdomain.tmpdir=D:/new
+Warning: Flutter support for your project's Gradle version (8.14.0) will soon be dropped. Please upgrade your Gradle version to a version of at least 9.1.0 soon.
+Alternatively, use the flag "--android-skip-build-dependency-validation" to bypass this check.
+
+Potential fix: Your project's gradle version is typically defined in the gradle wrapper file. By default, this can be found at D:\Kuliah\Semester 5\Project\Pemrograman Mobile\244107020048-mobile-course\07-week-7-clean-architecture\week7_clean_notes\android/gradle/wrapper/gradle-wrapper.properties. 
+For more information, see https://docs.gradle.org/current/userguide/gradle_wrapper.html.
+
+Warning: Flutter support for your project's Android Gradle Plugin version (Android Gradle Plugin version 8.11.1) will soon be dropped. Please upgrade your Android Gradle Plugin version to a version of at least Android Gradle Plugin version 9.0.1 soon.
+Alternatively, use the flag "--android-skip-build-dependency-validation" to bypass this check.
+
+Potential fix: Your project's AGP version is typically defined in the plugins block of the `settings.gradle` file (D:\Kuliah\Semester 5\Project\Pemrograman Mobile\244107020048-mobile-course\07-week-7-clean-architecture\week7_clean_notes\android/settings.gradle), by a plugin with the id of com.android.application. 
+If you don't see a plugins block, your project was likely created with an older template version. In this case it is most likely defined in the top-level build.gradle file (D:\Kuliah\Semester 5\Project\Pemrograman Mobile\244107020048-mobile-course\07-week-7-clean-architecture\week7_clean_notes\android/build.gradle) by the following line in the dependencies block of the buildscript: "classpath 'com.android.tools.build:gradle:<version>'".
+
+Warning: Flutter support for your project's Kotlin version (2.2.20) will soon be dropped. Please upgrade your Kotlin version to a version of at least 2.3.20 soon.
+Alternatively, use the flag "--android-skip-build-dependency-validation" to bypass this check.
+
+Potential fix: Your project's KGP version is typically defined in the plugins block of the `settings.gradle` file (D:\Kuliah\Semester 5\Project\Pemrograman Mobile\244107020048-mobile-course\07-week-7-clean-architecture\week7_clean_notes\android/settings.gradle), by a plugin with the id of org.jetbrains.kotlin.android. 
+If you don't see a plugins block, your project was likely created with an older template version, in which case it is most likely defined in the top-level build.gradle file (D:\Kuliah\Semester 5\Project\Pemrograman Mobile\244107020048-mobile-course\07-week-7-clean-architecture\week7_clean_notes\android/build.gradle) by the ext.kotlin_version property.
+
+Running Gradle task 'assembleDebug'...                            353.8s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...        2,253ms
+I/FlutterActivityAndFragmentDelegate( 4391): If you are attempting to set --enable-dart-profiling via Intent extras to launch a Flutter component outside of using the Flutter CLI, note that support for setting engine flags on Android via Intent will soon be dropped; see https://github.com/flutter/flutter/issues/180686 for more information on this breaking change. To migrate, set --enable-dart-profiling or any other flags specified via Intent extras on the command line instead or see https://github.com/flutter/flutter/blob/main/docs/engine/Flutter-Android-Engine-Flags.md for alternative methods.
+D/FlutterJNI( 4391): Beginning load of flutter...
+D/FlutterJNI( 4391): flutter (null) was loaded normally!
+I/flutter ( 4391): [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(104)] Using the Impeller rendering backend (OpenGLES).
+D/FlutterRenderer( 4391): Width is zero. 0,0
+D/FlutterRenderer( 4391): Width is zero. 0,0
+D/FlutterJNI( 4391): Sending viewport metrics to the engine.
+Syncing files to device Pixel Tablet...                          1,617ms

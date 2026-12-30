@@ -1,0 +1,23 @@
+{
+  "avd": "10inch",
+  "device": "emulator-5554",
+  "model": "Pixel Tablet",
+  "android_api": 35,
+  "java_default_selector": "failed: Unable to establish loopback connection",
+  "java_short_socket_directory_selector": "passed: sun.nio.ch.WEPollSelectorImpl",
+  "java_option": "-Djdk.net.unixdomain.tmpdir=D:/new",
+  "option_scope": "child build process only",
+  "p7_build_install_launch": "passed",
+  "p9_build_install_launch": "passed",
+  "gradle_version": "8.14",
+  "agp_version": "8.11.1",
+  "kotlin_version": "2.2.20",
+  "versions_changed": false,
+  "p10_profile_build_install_launch": "passed",
+  "p11_profile_build_install_launch": "passed",
+  "kotlin_incremental": false,
+  "kotlin_execution_strategy": "in-process",
+  "gradle_workers_max": 2,
+  "gradle_heap": "2G",
+  "p12_android_integration_test": "passed: 1 test"
+}

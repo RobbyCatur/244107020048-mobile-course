@@ -1,0 +1,2 @@
+Picked up JAVA_TOOL_OPTIONS: -Djdk.net.unixdomain.tmpdir=D:/new
+SELECTOR_OK sun.nio.ch.WEPollSelectorImpl

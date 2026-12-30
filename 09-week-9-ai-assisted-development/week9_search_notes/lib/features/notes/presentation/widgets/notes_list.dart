@@ -34,6 +34,7 @@ class NotesList extends ConsumerWidget {
           ),
           isThreeLine: note.body.isNotEmpty,
           trailing: IconButton(
+            tooltip: 'Hapus catatan',
             icon: const Icon(Icons.delete_outline),
             onPressed: note.id == null
                 ? null

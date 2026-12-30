@@ -40,3 +40,15 @@ Bukti tampilan berasal dari APK release pada emulator.
 ```powershell
 ./tool/check-local.ps1
 ```
+
+# Refleksi
+
+Formatter, analisis, dan test membantu menemukan perubahan yang bermasalah sebelum build. Untuk menyelidiki kegagalan, diperlukan perintah, versi Flutter/Java/Gradle, source yang digunakan, serta stack trace.
+
+Signing, konfigurasi layanan, dan hasil pengujian perangkat perlu diperiksa sebelum distribusi. Keberhasilan build lokal menjadi bukti build pada lingkungan tersebut; hasil run Actions harus diperiksa tersendiri.
+
+# Referensi
+
+- [Codelab pertemuan](https://jti-polinema.github.io/flutter-codelab/13-minggu-13-ci-cd-automation/index.html)
+- [GitHub Actions](https://docs.github.com/en/actions)
+- [Flutter: Build and release an Android app](https://docs.flutter.dev/deployment/android)

@@ -62,6 +62,9 @@ final notesProvider = AsyncNotifierProvider<NotesNotifier, List<Note>>(
 );
 
 final unsyncedNoteCountProvider = Provider<int>((ref) {
-  final notes = ref.watch(notesProvider).value ?? const <Note>[];
-  return notes.where((note) => note.dirty).length;
+  return ref.watch(
+    notesProvider.select(
+      (state) => state.value?.where((note) => note.dirty).length ?? 0,
+    ),
+  );
 });

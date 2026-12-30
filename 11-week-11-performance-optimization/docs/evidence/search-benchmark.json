@@ -1,0 +1,10 @@
+{
+  "scope": "Dart VM microbenchmark; bukan frame profiling Flutter",
+  "notes": 20000,
+  "queries": 180,
+  "index_build_us": 11950,
+  "before_us": 779944,
+  "after_us": 443941,
+  "matched_total": 2401140,
+  "rss_bytes_at_end": 88031232
+}

@@ -62,3 +62,17 @@ Usulan menguji refresh JWT ditolak karena alur autentikasi tersebut belum ada. P
 - [`docs/threat-model.md`](docs/threat-model.md): inventaris aset, ancaman, dan kontrol.
 - [`docs/security-review.md`](docs/security-review.md): temuan, dampak, perbaikan, serta verifikasi.
 - [`docs/risk-register.md`](docs/risk-register.md): risiko sisa, keputusan teknis, dan rencana satu sprint.
+
+# Mini Project
+
+Tiga aset utama untuk skenario catatan kampus adalah isi catatan, key layanan, dan signing key. Dua kontrol sebelum distribusi adalah perlindungan data sesuai klasifikasinya serta pemisahan secret layanan dari klien. SQLite biasa untuk data contoh dan batas request per sesi diterima sementara untuk latihan lokal.
+
+## Cara menjalankan
+
+```bash
+flutter pub get
+flutter analyze --fatal-infos
+flutter test --coverage
+flutter test integration_test/app_test.dart -d emulator-5554
+flutter run
+```

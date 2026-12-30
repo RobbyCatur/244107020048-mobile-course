@@ -1,0 +1,16 @@
+{
+  "url": "https://jti-polinema.github.io/flutter-codelab/08-minggu-8-mid-project-review-code-review/index.html",
+  "blocks": [
+    "main      -> selalu rilis, dilindungi\ndevelop   -> integrasi fitur mingguan\nfeature/* -> kerja harian, pendek\nfix/*     -> perbaikan cepat + test",
+    "baik: feat(notes): validasi judul kosong + test\nbaik: fix(auth): refresh token sebelum retry 1x\njelek: fix bug / update / final fix beneran",
+    "issue #42 -> branch fix/42-login-crash\n  -> commit kecil -> PR \"Closes #42\"\n  -> review -> merge -> issue tertutup",
+    "git log --oneline -15\ngit branch -a\ngit status",
+    "git checkout develop\ngit pull origin develop\ngit checkout -b feat/notes-validation\n# kerjakan satu perubahan kecil ...\ngit add -p\ngit commit -m \"feat(notes): validasi judul kosong + test\"\ngit push -u origin feat/notes-validation",
+    "Judul: feat(notes): validasi judul kosong + test\nMasalah: pengguna bisa menyimpan catatan tanpa judul.\nSolusi: validasi di use case + pesan error di UI.\nCara uji: 1) tambah catatan kosong -> error muncul.\n  2) flutter test test/validate_note_test.dart\nCloses #12",
+    "Kurang: \"kode ini jelek, perbaiki\"\nBaik: \"Fungsi build 60 baris + 3 tanggung jawab.\n  Usul: pecah validasi ke core/validate.dart.\n  Alasan: bisa diunit-test tanpa widget.\"",
+    "flutter analyze\ndart format --set-exit-if-changed .\nflutter test",
+    "name: ci\non: [pull_request]\njobs:\n  verify:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: subosito/flutter-action@v2\n      - run: flutter analyze\n      - run: flutter test",
+    "Review PR Flutter ini sebagai senior Flutter dev.\nKonteks: feature-first Clean Architecture (presentation -> domain <- data),\nRiverpod, GoRouter, SQLite + Dio.\nFokus: kebenaran, arsitektur, dan test. Abaikan style.\nBerikan 5 temuan teratas + level (blocker/saran)\n+ alasan + usulan potongan kode perbaikan.",
+    "flutter analyze\nflutter test\n# + langkah manual 5 menit per fitur + screenshot"
+  ]
+}

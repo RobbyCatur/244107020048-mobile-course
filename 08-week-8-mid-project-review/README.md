@@ -153,3 +153,32 @@ Widget test memakai repository tiruan untuk memeriksa pesan kegagalan dan empty 
 
 <img src="screenshots/02-gagal-hapus-widget.png" width="280"> <img src="screenshots/03-hapus-berhasil-widget.png" width="280">
 
+# AI Challenge
+
+## AI Prompt Challenge
+
+```text
+Review PR Flutter ini sebagai senior Flutter dev.
+Konteks: feature-first Clean Architecture (presentation -> domain <- data),
+Riverpod, GoRouter, SQLite + Dio.
+Fokus: kebenaran, arsitektur, dan test. Abaikan style.
+Berikan 5 temuan teratas + level (blocker/saran)
++ alasan + usulan potongan kode perbaikan.
+```
+
+Review diterapkan pada source lokal aplikasi P7 yang menggunakan Navigator named routes.
+
+## Verifikasi usulan AI
+
+| Usulan | Keputusan | Hasil verifikasi |
+|---|---|---|
+| Tampilkan kegagalan hapus | Diterapkan | Widget test gagal menemukan pesan error sebelum perbaikan, lalu lulus setelahnya. |
+| Perbaiki state repository tiruan | Diterapkan | Tes membuktikan data awal hilang setelah penambahan dan operasi hapus tidak mengubah daftar. |
+| Pindahkan wiring repository ke `app/` | Tidak diterapkan | Domain tetap memakai interface dan tidak mengimpor implementasi data; wiring yang ada dipertahankan. |
+| Tambahkan regresi | Diterapkan | Delapan tes baru mencakup fake repository dan alur hapus pada UI. |
+| Pisahkan callback hapus | Diterapkan | Metode `_deleteNote` menangani operasi asinkron dan pesan kegagalan. |
+
+Enam tes pertama dijalankan sebelum perbaikan: lima gagal dan satu lulus. Setelah perbaikan dan penambahan dua tes ID/status sinkron, seluruh suite menghasilkan 35 tes lulus.
+
+Prompt dan output review tersimpan pada [review awal AI](docs/ai-review-awal.md). Bukti penerimaan dan penolakan usulan terdapat pada [verifikasi keputusan](docs/ai-review-vs-keputusan.md).
+

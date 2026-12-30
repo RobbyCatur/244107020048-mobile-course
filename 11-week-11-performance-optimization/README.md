@@ -79,3 +79,16 @@ flutter run --profile
 ```
 
 Stack tetap Flutter, Dart, Riverpod 3, SQLite, SharedPreferences, Dio, HTTP, dan secure storage. Chat tidak memanggil layanan tanpa konfigurasi.
+
+# Refleksi
+
+Indeks judul memiliki dampak yang terukur pada microbenchmark ini karena mengurangi pekerjaan yang berulang. Biayanya adalah penyimpanan string normalisasi tambahan dan kebutuhan membangun ulang indeks ketika data berubah.
+
+Kesetaraan hasil diperiksa melalui test. Pada satu putaran emulator, rata-rata UI meningkat meskipun rata-rata raster dan proporsi frame lambat turun sedikit. Hasil ini belum cukup untuk menyatakan kelancaran UI meningkat secara konsisten. Pengukuran perlu diulang pada perangkat fisik sebelum menarik kesimpulan tersebut.
+
+Optimasi lain ditunda sampai ada bukti masalah. Daftar sudah lazy dan tidak memuat gambar, sehingga menambah cache gambar atau pagination akan menambah pekerjaan yang tidak berkaitan dengan temuan saat ini.
+
+# Referensi
+
+- [Codelab pertemuan](https://jti-polinema.github.io/flutter-codelab/11-minggu-11-performance-optimization/index.html)
+- [Flutter: Pengujian aplikasi](https://docs.flutter.dev/testing/overview)

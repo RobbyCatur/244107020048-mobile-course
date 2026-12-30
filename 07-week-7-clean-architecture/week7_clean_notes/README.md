@@ -428,3 +428,132 @@ Teks yang muncul tetap sama seperti Minggu 5, yaitu "1 belum tersinkron" dan "1 
 
 <img src="../screenshots/praktikum3/10_after_three_notes.png" width="240"> <img src="../screenshots/praktikum3/11_after_deleted_back_to_two.png" width="240">
 
+# Refactoring, testing, dan error umum
+
+## 1. Refactoring Challenge
+
+Pola pemisahan layer juga diterapkan pada fitur posts agar aturan dependensi konsisten.
+`lib/data/sync.dart` yang memegang enam tanggung jawab saya pecah menjadi tujuh file.
+
+| File baru | Isi |
+|---|---|
+| `posts/domain/entities/post.dart` | entity murni `Post(id, title, body, userId)` |
+| `posts/domain/repositories/post_repository.dart` | interface `readCachedPosts()` dan `refreshFromRemote()` |
+| `posts/domain/usecases/get_cached_posts.dart` | baca cache SQLite lewat abstraksi |
+| `posts/domain/usecases/refresh_posts.dart` | throttle 30 detik, `resetThrottle()`, lepas kunci saat gagal |
+| `posts/data/models/post_model.dart` | `toMap`/`fromMap` untuk cache dan `fromJson`/`toJson` untuk kolom `payload` |
+| `posts/data/remote/post_remote_data_source.dart` | satu-satunya tempat `Dio` memanggil `/posts` |
+| `posts/data/repositories/post_repository_impl.dart` | menggabungkan remote dan cache, lalu mengubah `DioException` menjadi `NetworkFailure` |
+
+`RefreshPosts` saya beri clock sendiri supaya throttle 30 detik bisa saya uji dengan jam palsu tanpa menunggu.
+
+```dart
+RefreshPosts(this._repository,
+    {this.minInterval = const Duration(seconds: 30), DateTime Function()? now})
+    : _now = now ?? DateTime.now;
+
+void resetThrottle() => _lastAttemptAt = null;
+```
+
+Badan use case-nya memeriksa mode offline, lalu batas waktu, lalu memanggil repository; kegagalan jaringan saya lepas kunci supaya user masih bisa mencoba lagi.
+
+```dart
+Future<({List<Post> posts, bool skipped, Failure? failure})> call(
+    {bool offlineMode = false}) async {
+  if (offlineMode) return (posts: const <Post>[], skipped: true, failure: null);
+  final now = _now();
+  if (_lastAttemptAt != null && now.difference(_lastAttemptAt!) < minInterval) {
+    return (posts: const <Post>[], skipped: true, failure: null);
+  }
+  _lastAttemptAt = now;
+  final result = await _repository.refreshFromRemote();
+  if (result.failure != null) {
+    _lastAttemptAt = null;
+    return (posts: const <Post>[], skipped: false, failure: result.failure);
+  }
+  return (posts: result.posts, skipped: false, failure: null);
+}
+```
+
+Fitur settings saya refactor dengan cara yang sama: `preferences_repository.dart` di domain, implementasinya di data, dan parsing ISO ke `DateTime?` pindah dari widget ke data layer.
+Butir kedua challenge meminta formatting tanggal dan parsing rute menjadi fungsi murni di `lib/core/format.dart` agar teruji tanpa widget.
+
+```dart
+String formatDateTime(DateTime value) => value.toLocal().toString();
+```
+
+Sebelumnya `notes_list.dart` dan `settings_page.dart` memanggil `.toLocal()` di dalam `build()` masing-masing, dan sekarang keduanya meng-import fungsi ini.
+Parsing rute saya penuhi lewat `lib/routes.dart` dan `lib/app/router.dart`: settings saya buka dengan `Navigator.pushNamed(context, AppRoutes.settings)` dan tidak lagi lewat import widget antar-fitur.
+Butir terakhir memindahkan exception mentah menjadi `Failure` sebelum mencapai UI, dan saya tutup di dua tempat, yaitu `NoteRepositoryImpl` yang mengubah exception sqflite menjadi `LocalFailure` dan `PostRepositoryImpl` yang mengubah `DioException` menjadi `NetworkFailure`.
+
+## 2. Testing: use case dengan repository palsu
+
+Domain saya uji tanpa SQLite, tanpa Dio, dan tanpa Firebase.
+`test/support/fake_note_repository.dart` saya tulis dengan daftar in-memory dan kegagalan yang bisa saya suntikkan, mengikuti pola `FakeNoteRepository` di modul.
+
+```dart
+test('GetNotes meneruskan daftar dari repository', () async {
+  final repo = FakeNoteRepository(items: [
+    Note(title: 'A', updatedAt: DateTime(2026, 9, 27)),
+  ]);
+  final result = await GetNotes(repo).call();
+  expect(result.failure, isNull);
+  expect(result.notes.length, 1);
+});
+```
+
+Test keduanya memeriksa aturan validasi, dan assertion pada `addCalls` yang memastikan repository asli tidak tersentuh sama sekali.
+
+```dart
+test('judul kosong ditolak tanpa menyentuh repository', () async {
+  final repo = FakeNoteRepository();
+  final result = await AddNote(repo).call(title: '   ');
+  expect(result.failure, isA<ValidationFailure>());
+  expect(repo.addCalls, 0);
+});
+```
+
+Pelaksanaan P7 mencatat 27 test yang lulus dengan cakupan berikut.
+
+| File | Jumlah | Isi |
+|---|---|---|
+| `test/features/notes/domain/usecases/get_notes_test.dart` | 2 | daftar diteruskan, failure diteruskan tanpa melempar |
+| `.../add_note_test.dart` | 3 | trim judul, tolak judul kosong tanpa menyentuh repository, failure |
+| `.../sync_notes_test.dart` | 3 | ada dirty maka `markAllSynced` jalan, 0 dirty maka tidak dipanggil, failure |
+| `test/features/posts/domain/usecases/refresh_posts_test.dart` | 7 | cache, failure cache, offline, throttle di bawah 30 detik, di atas 30 detik, `resetThrottle`, lepas kunci saat gagal (pakai `_FakeClock`) |
+| `test/features/notes/data/models/note_model_test.dart` | 4 | `fromMap` tahan field hilang dan `updated_at` rusak, flag `dirty` bertahan, `toEntity` |
+| `test/features/settings/data/repositories/preferences_repository_impl_test.dart` | 3 | dark mode, parsing ISO ke `DateTime`, kegagalan storage menjadi `Failure` |
+| `test/features/notes/presentation/notes_providers_test.dart` | 4 | override `noteRepositoryProvider` dengan fake, pesan error `db locked (simulasi)`, judul kosong menjadi `ValidationFailure` |
+| `test/core/format_test.dart` | 1 | `formatDateTime` memakai zona lokal |
+
+## 3. Error umum dan solusinya
+
+Lima baris pertama adalah risiko yang modul daftarkan, dan kolom terakhir saya isi dengan keadaan project saya setelah refactor.
+
+| Gejala | Penyebab umum | Yang saya lakukan |
+|---|---|---|
+| Import cycle, file saling mengimpor | presentation diimpor domain/data, atau satu fitur mengimpor presentation fitur lain | `HomePage` hanya menyusun tab, settings saya buka lewat `AppRoutes.settings`, dan grep import antar-`features/*/presentation` menghasilkan nol |
+| `The argument type 'NoteModel' can't be assigned to 'Note'` | repository impl mengembalikan model, kontrak meminta entity | `.toEntity()` selalu saya panggil di batas data ke domain, contoh pada baris `rows.map((row) => NoteModel.fromMap(row).toEntity())` |
+| `ref.watch` dipakai di luar widget atau provider | wiring DI ditulis di fungsi biasa atau constructor | seluruh wiring saya kumpulkan di file `*_providers.dart`, dan `main()` hanya memakai `container.read()` sebelum `runApp()` |
+| Test butuh database sungguhan | use case diuji dengan `NoteRepositoryImpl` asli | test domain dan provider saya jalankan dengan fake di `test/support/`, dan tidak ada satu pun test yang memanggil `openDatabase` |
+| Refactor merusak fitur yang sudah jalan | tidak ada snapshot dan tidak ada uji manual per fitur | folder Minggu 5 saya biarkan utuh sebagai rollback, `applicationId` saya samakan supaya data lama ikut teruji, lalu tiap fitur saya uji manual di HP |
+
+Pengerjaan juga menghadapi tiga kendala pada wiring dan pengujian.
+Pertama, provider infrastruktur yang saya taruh di `lib/core/` membuat grep sterilitas domain ikut merah, jadi saya pindahkan semuanya ke `lib/app/`.
+Kedua, `SyncNotes` menunggu satu detik pada simulasi upload sehingga test melambat; saya jadikan durasi itu parameter `uploadDelay` dan test mengirim `Duration.zero`.
+Ketiga, Riverpod 3 menolak `StateProvider` pada `forceOfflineProvider` sampai saya menambah `import 'package:flutter_riverpod/legacy.dart'`, dan saya memilih import itu daripada menulis ulang provider lama.
+
+Pengambilan screenshot menghadapi kendala pada perintah `adb` dan koordinat perangkat.
+Screenshot pertama saya rusak karena saya ambil dengan `adb shell cat` dan barunya tertambah carriage return, jadi header PNG-nya tidak valid; saya ganti ke `adb exec-out screencap -p`.
+Dua tap saya juga sempat jatuh di luar aplikasi karena saya memakai koordinat tampilan `scrcpy` (lebar 900) alih-alih koordinat layar HP (lebar 720), dan satu screenshot saya buang karena yang tertangkap adalah layar launcher, bukan aplikasi.
+
+## 4. Checklist verifikasi mandiri
+
+| Butir modul | Hasil |
+|---|---|
+| Tiga grep sterilitas (presentation dan domain) nol hasil | tercapai, lihat Praktikum 3 bagian 3, plus dua grep tambahan saya sendiri |
+| Interface di domain, implementasi di data, mapping hanya di model | tercapai untuk tiga fitur; `toMap`, `fromMap`, `fromJson` hanya ada di folder `data/models/` |
+| Widget tidak menginstansiasi repository, semua lewat provider | tercapai, satu-satunya `NoteRepositoryImpl(` di luar folder data ada pada file provider |
+| Aplikasi berjalan identik sebelum dan sesudah refactor, terbukti screenshot | tercapai, sepuluh pasang before/after pada perangkat dan data yang sama |
+| `flutter analyze` bersih dan semua test lulus | `No issues found!` dan 27/27 lulus |
+

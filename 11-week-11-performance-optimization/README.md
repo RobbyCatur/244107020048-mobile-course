@@ -47,3 +47,35 @@ class SearchNotes {
   }
 }
 ```
+
+# Praktikum 3: Verifikasi performa dan memori
+
+Satu eksekusi microbenchmark mencatat filter awal 779.944 mikrodetik dan filter berindeks 443.941 mikrodetik untuk 180 query atas 20.000 catatan. Kedua pendekatan menghasilkan jumlah kecocokan yang sama. Nilai ini tidak dipakai sebagai klaim peningkatan FPS.
+
+Analisis bersih dan 59 unit/widget test lulus pada pemeriksaan fitur. Bukti aktual tersimpan dalam [`docs/evidence/analyze-emulator-retry.txt`](docs/evidence/analyze-emulator-retry.txt) dan [`docs/evidence/tests-emulator-retry.txt`](docs/evidence/tests-emulator-retry.txt).
+
+| Pengukuran emulator | P10 sebelum | P11 sesudah |
+|---|---:|---:|
+| Frame terekam | 306 | 297 |
+| Rata-rata UI | 3,119 ms | 3,496 ms |
+| Rata-rata raster | 12,877 ms | 12,601 ms |
+| Frame UI atau raster > 16,67 ms | 50 (16,34%) | 46 (15,49%) |
+
+<img src="screenshots/before-timeline.png" width="720">
+
+<img src="screenshots/after-timeline.png" width="720">
+
+Grafik merupakan visualisasi event `Flutter.Frame` dan rentang timeline VM asli, bukan screenshot DevTools. Data, metode, serta hasil heap snapshot tersedia pada [laporan performa](docs/performance-report.md). Lima kali navigasi pengaturan terverifikasi pada kedua versi. Jumlah `TextEditingController`, `ScrollController`, dan `FocusNode` tetap pada akhir skenario.
+
+## Cara menjalankan
+
+```bash
+cd 11-week-11-performance-optimization
+flutter pub get
+flutter analyze
+flutter test
+dart run tool/search_benchmark.dart
+flutter run --profile
+```
+
+Stack tetap Flutter, Dart, Riverpod 3, SQLite, SharedPreferences, Dio, HTTP, dan secure storage. Chat tidak memanggil layanan tanpa konfigurasi.

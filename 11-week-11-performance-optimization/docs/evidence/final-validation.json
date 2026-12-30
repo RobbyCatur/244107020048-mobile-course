@@ -1,0 +1,11 @@
+{
+  "project": "11-week-11-performance-optimization",
+  "format.txt": 0,
+  "analyze.txt": 0,
+  "tests.txt": 0,
+  "passed_tests": 51,
+  "coverage": {
+    "hit": 297,
+    "found": 379
+  }
+}

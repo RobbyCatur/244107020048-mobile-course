@@ -1,0 +1,26 @@
+{
+  "before": {
+    "frames": 306,
+    "ui_mean_ms": 3.118519607843137,
+    "raster_mean_ms": 12.876535947712417,
+    "slow_ui": 2,
+    "slow_raster": 49,
+    "slow_either": 50,
+    "heap_before_bytes": 11113472,
+    "heap_after_bytes": 11137104,
+    "external_before_bytes": 2112,
+    "external_after_bytes": 1600
+  },
+  "after": {
+    "frames": 297,
+    "ui_mean_ms": 3.4957003367003368,
+    "raster_mean_ms": 12.601437710437711,
+    "slow_ui": 3,
+    "slow_raster": 44,
+    "slow_either": 46,
+    "heap_before_bytes": 11129680,
+    "heap_after_bytes": 11150608,
+    "external_before_bytes": 2112,
+    "external_after_bytes": 1600
+  }
+}

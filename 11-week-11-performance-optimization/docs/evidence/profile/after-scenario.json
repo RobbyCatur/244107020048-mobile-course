@@ -1,0 +1,19 @@
+{
+  "device": "emulator-5554",
+  "avd": "10inch",
+  "mode": "profile",
+  "scrolls": 8,
+  "queries": [
+    "Belanja",
+    "Tugas",
+    "zzz-tak-ada"
+  ],
+  "settings_round_trips": 5,
+  "navigation_checks": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

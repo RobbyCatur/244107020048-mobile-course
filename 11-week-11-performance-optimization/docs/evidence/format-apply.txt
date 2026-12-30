@@ -1,0 +1,7 @@
+Formatted lib\features\notes\presentation\providers\notes_providers.dart
+Formatted lib\features\notes\presentation\widgets\note_tile.dart
+Formatted test\search_index_test.dart
+Formatted tool\search_benchmark.dart
+Formatted 59 files (4 changed) in 0.31 seconds.
+
+EXIT_CODE=0

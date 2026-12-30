@@ -186,3 +186,25 @@ Prompt dan output review tersimpan pada [review awal AI](docs/ai-review-awal.md)
 
 Perbaikan dipisahkan menjadi dua patch: kontrak repository tiruan dan penanganan kegagalan hapus. Masing-masing berada di bawah 300 baris perubahan. Formatter, analyzer, serta test dimasukkan ke workflow agar pemeriksaan yang berulang dapat dijalankan otomatis.
 
+# Refleksi
+
+## 1. Apa beda LGTM buta dengan approve yang bertanggung jawab?
+
+Approve perlu didasarkan pada pembacaan perubahan dan hasil pengujian. Pemanggilan notifier dari tombol hapus terlihat benar, tetapi pemeriksaan alur gagal menunjukkan bahwa pesan error tidak sampai kepada pengguna. Persetujuan tanpa memeriksa alur tersebut dapat meloloskan masalah yang baru terlihat saat database gagal.
+
+## 2. Kapan komentar harus berstatus request changes dan kapan cukup saran?
+
+Masalah yang memengaruhi data, menutupi kegagalan, atau membuat hasil tes menyesatkan perlu diperbaiki sebelum merge. Pemilihan nama atau pemindahan wiring yang masih memenuhi dependency rule dapat disampaikan sebagai saran dengan alasan yang jelas.
+
+## 3. Saran AI apa yang ditolak dan mengapa?
+
+Pemindahan wiring repository dari presentation ke `app/` tidak diterapkan. Provider menjadi titik penyusunan dependensi P7, sedangkan domain tetap memakai interface. Perbaikan difokuskan pada alur hapus dan perilaku repository tiruan yang sudah dibuktikan melalui tes.
+
+## 4. Apa dampak perbaikan setelah review?
+
+Review AI menghasilkan penanganan error hapus yang dapat dilihat pengguna serta fake repository yang mengikuti perubahan data. Lima kegagalan regresi sebelum perbaikan menjadi lulus. Review sejawat belum dilaksanakan.
+
+# Referensi
+
+- [Codelab P8: Mid Project Review & Code Review](https://jti-polinema.github.io/flutter-codelab/08-minggu-8-mid-project-review-code-review/index.html)
+- [Laporan P7: Clean Architecture](../07-week-7-clean-architecture/week7_clean_notes/README.md)

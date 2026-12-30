@@ -1,0 +1,9 @@
+{
+  "url": "https://jti-polinema.github.io/flutter-codelab/14-minggu-14-deployment-monitoring/index.html",
+  "blocks": [
+    "flutter pub get\ndart format --output=none --set-exit-if-changed .\nflutter analyze --fatal-infos\nflutter test\nflutter build appbundle --release",
+    "flutter pub add firebase_crashlytics firebase_analytics\nflutterfire configure",
+    "FlutterError.onError =\n    FirebaseCrashlytics.instance.recordFlutterFatalError;\nPlatformDispatcher.instance.onError = (error, stack) {\n  FirebaseCrashlytics.instance.recordError(\n    error, stack, fatal: true,\n  );\n  return true;\n};",
+    "await FirebaseAnalytics.instance.logEvent(\n  name: 'beta_feedback_sent',\n  parameters: {'screen_name': 'home'},\n);"
+  ]
+}

@@ -27,3 +27,9 @@ bool isValidTaskTitle(String value) {
   return value.trim().isNotEmpty;
 }
 ```
+
+# Praktikum 2: Fake repository
+
+`FakeNoteRepository` menggantikan SQLite pada pengujian domain dan UI. Test baru menemukan kelemahan pada fake lama: penambahan pertama dapat mengabaikan data awal, sedangkan penghapusan terakhir dapat membuat data awal muncul kembali. Fake sekarang memakai satu daftar internal dan mengembalikan salinannya.
+
+Test regresi menambahkan catatan di atas daftar awal, menghapus catatan baru, lalu menghapus catatan terakhir. Hasil akhirnya harus benar-benar kosong. Perubahan ini memperbaiki alat uji; tidak diklaim sebagai perbaikan database aplikasi.

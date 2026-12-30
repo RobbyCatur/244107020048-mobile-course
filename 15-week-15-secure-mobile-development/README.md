@@ -46,3 +46,7 @@ APK/AAB dan simbol tersimpan di direktori `build/`; hash serta ukuran tercatat p
 <img src="screenshots/03-query-tidak-cocok-widget.png" width="240"> <img src="screenshots/05-monitoring-lokal-widget.png" width="240">
 
 Gambar berasal dari render widget dengan data sintetis. Verifikasi flag layar Android dicatat pada bukti perangkat, tanpa melewati pembatasan screenshot.
+
+# AI Prompt Challenge
+
+Review AI memetakan source ke OWASP Mobile Top 10 (2024). Temuan backup, exception mentah, dan validasi input diperiksa melalui perbandingan source lalu diperbaiki. Prompt, koreksi atas hasil review, bukti sebelum/sesudah, dan status setiap temuan ada pada [`docs/security-review.md`](docs/security-review.md).

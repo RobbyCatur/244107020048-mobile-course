@@ -1,0 +1,19 @@
+COMMAND: flutter build apk --release --no-pub
+Upgrading gradle.properties
+Upgrading gradle.properties
+Running Gradle task 'assembleRelease'...                        
+Running Gradle task 'assembleRelease'...                           30.5s
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+java.io.IOException: Unable to establish loopback connection
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+Gradle task assembleRelease failed with exit code 1
+
+EXIT_CODE=1

@@ -1,0 +1,55 @@
+{
+  "project": "13-week-13-ci-cd-automation",
+  "source_head": "938e9181e73e72b8b271eff85cd7b28ead3f61d7",
+  "source_state": "working tree, not committed",
+  "commands": [
+    {
+      "label": "integration-10inch",
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "test",
+        "integration_test/app_test.dart",
+        "-d",
+        "emulator-5554",
+        "--reporter",
+        "expanded"
+      ],
+      "exit_code": 0,
+      "seconds": 156.86
+    },
+    {
+      "label": "release-apk",
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "build",
+        "apk",
+        "--release"
+      ],
+      "exit_code": 0,
+      "seconds": 43.79
+    },
+    {
+      "label": "release-aab",
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "build",
+        "appbundle",
+        "--release"
+      ],
+      "exit_code": 0,
+      "seconds": 55.55
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "build/app/outputs/flutter-apk/app-release.apk",
+      "bytes": 53583314,
+      "sha256": "2d67c2aa0c1391f173f12be32ccf2cce8a0ccacd67ede1e3dddb17e5204cdf76"
+    },
+    {
+      "path": "build/app/outputs/bundle/release/app-release.aab",
+      "bytes": 52759170,
+      "sha256": "6ebf6db0c51eb472264651ee7cde5fc5391389f2a6a2e8c7b964e287e56c0d00"
+    }
+  ]
+}

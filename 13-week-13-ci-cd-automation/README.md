@@ -24,3 +24,19 @@ Script [`tool/check-local.ps1`](tool/check-local.ps1) menjalankan urutan lokal d
 Versi kandidat P13 adalah `1.1.0+13`. Token privat, password, dan keystore tidak dimasukkan ke workflow. Nama model merupakan konfigurasi publik, sedangkan nilai `--dart-define` tetap ikut terkompilasi ke aplikasi.
 
 Kandidat memakai debug signing untuk pengujian lokal. Riwayat Git folder P13 mencatat perubahan source; tag rilis serta artefak GitHub Actions belum dibuat.
+
+# Tugas: Hasil pemeriksaan
+
+Analisis bersih, 63 unit/widget test lulus, dan 1 integration test lulus pada emulator `10inch` (Pixel Tablet, Android 15, API 35). Coverage: 308/381 baris (80,84%). APK dan AAB release berhasil dibuat. Alur tambah-cari-hapus juga lulus pada APK release yang dipasang di emulator.
+
+Bukti dan penyesuaian workflow tercatat di [`docs/ci-report.md`](docs/ci-report.md). Workflow sudah diperiksa strukturnya secara lokal. Run GitHub Actions dan unduhan artefak remote belum dilakukan. Workflow dapat dijalankan melalui pemicu manual atau pull request ke main.
+
+<img src="screenshots/06-catatan-release-10inch.png" width="280">
+
+Bukti tampilan berasal dari APK release pada emulator.
+
+## Cara menjalankan
+
+```powershell
+./tool/check-local.ps1
+```

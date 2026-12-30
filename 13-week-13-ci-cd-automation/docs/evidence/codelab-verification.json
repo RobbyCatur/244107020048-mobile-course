@@ -1,0 +1,11 @@
+{
+  "source_url": "https://jti-polinema.github.io/flutter-codelab/13-minggu-13-ci-cd-automation/index.html",
+  "source_blocks": 2,
+  "checks": [],
+  "adaptations": [
+    "Project matrix and working-directory for the monorepo",
+    "Java 17 setup for Android",
+    "Per-project artifact names and paths",
+    "P15 credential-pattern scan and obfuscated builds with separate symbol artifact"
+  ]
+}

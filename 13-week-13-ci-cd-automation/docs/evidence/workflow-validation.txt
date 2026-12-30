@@ -1,0 +1,2 @@
+YAML parsed. Three project matrix; source-only format/analyze/test precede APK/AAB; failures are not ignored; project artifacts and P15 symbols; contents read only.
+Static validation only; no remote Actions run.

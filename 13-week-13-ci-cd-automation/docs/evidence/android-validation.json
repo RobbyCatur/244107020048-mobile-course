@@ -1,0 +1,76 @@
+{
+  "project": "13-week-13-ci-cd-automation",
+  "commands": [
+    {
+      "label": "pub-get",
+      "exit_code": 0,
+      "seconds": 4.31,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "pub",
+        "get"
+      ]
+    },
+    {
+      "label": "format",
+      "exit_code": 0,
+      "seconds": 1.86,
+      "command": [
+        "D:/new/flutter/bin/dart.bat",
+        "format",
+        "--output=none",
+        "--set-exit-if-changed",
+        "."
+      ]
+    },
+    {
+      "label": "analyze",
+      "exit_code": 0,
+      "seconds": 17.6,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "analyze",
+        "--fatal-infos"
+      ]
+    },
+    {
+      "label": "tests",
+      "exit_code": 0,
+      "seconds": 38.97,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "test",
+        "--coverage",
+        "--reporter",
+        "expanded"
+      ]
+    },
+    {
+      "label": "final-format",
+      "exit_code": 0,
+      "command": [
+        "D:/new/flutter/bin/dart.bat",
+        "format",
+        "--output=none",
+        "--set-exit-if-changed",
+        "lib",
+        "test",
+        "integration_test"
+      ]
+    },
+    {
+      "label": "final-analyze",
+      "exit_code": 0,
+      "command": [
+        "D:/new/flutter/bin/flutter.bat",
+        "analyze",
+        "--fatal-infos"
+      ]
+    }
+  ],
+  "coverage": {
+    "hit": 308,
+    "found": 381,
+    "percent": 80.84
+  }
+}

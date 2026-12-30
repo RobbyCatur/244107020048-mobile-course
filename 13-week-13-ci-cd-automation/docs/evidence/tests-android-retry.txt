@@ -1,0 +1,118 @@
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 93.0.0 (112.0.0 available)
+  analyzer 10.0.1 (14.8.0 available)
+  clock 1.1.2 (1.1.3 available)
+  coverage 1.15.1 (1.16.2 available)
+  crypto 3.0.7 (3.0.8 available)
+  cupertino_icons 1.0.9 (2.0.0 available)
+  dio 5.11.1 (5.12.0 available)
+  dio_web_adapter 2.2.2 (2.2.3 available)
+  flutter_riverpod 3.3.2 (3.5.0 available)
+  flutter_secure_storage 9.2.4 (11.2.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.1 available)
+  flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+  frontend_server_client 4.0.0 (4.2.0 available)
+  http_multi_server 3.2.2 (3.2.3 available)
+  http_parser 4.1.2 (4.1.3 available)
+  js 0.6.7 (0.7.2 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  package_config 2.2.0 (3.0.0 available)
+  path_provider_linux 2.2.2 (2.2.3 available)
+  path_provider_windows 2.3.0 (2.3.1 available)
+  platform 3.1.6 (3.2.0 available)
+  riverpod 3.3.2 (3.5.0 available)
+  shared_preferences 2.5.5 (2.5.6 available)
+  shared_preferences_android 2.4.23 (2.5.5 available)
+  shared_preferences_foundation 2.5.7 (2.6.2 available)
+  shelf 1.4.2 (1.4.3 available)
+  shelf_packages_handler 3.0.2 (3.0.3 available)
+  shelf_static 1.1.3 (1.2.1 available)
+  sqflite 2.4.2+1 (2.4.8 available)
+  sqflite_android 2.4.2+3 (2.4.8 available)
+  sqflite_common 2.5.8 (2.5.19 available)
+  sqflite_darwin 2.4.2 (2.4.6 available)
+  sqflite_platform_interface 2.4.0 (2.4.4+1 available)
+  stack_trace 1.12.1 (1.12.2 available)
+  synchronized 3.4.0+1 (3.6.1+3 available)
+  test 1.31.1 (1.34.0 available)
+  test_api 0.7.12 (0.7.16 available)
+  test_core 0.6.18 (0.6.22 available)
+  uuid 4.6.0 (4.7.0 available)
+  vm_service 15.3.0 (15.4.0 available)
+  web 1.1.1 (1.1.2 available)
+  win32 5.15.0 (6.4.0 available)
+Got dependencies!
+45 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/chat_test.dart
+00:00 +0: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/core/format_test.dart: formatDateTime memakai zona lokal
+00:00 +1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/chat_test.dart: SSE mengirim prompt sistem, key di header, dan menggabungkan chunk
+00:00 +2: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/chat_test.dart: tanpa key tidak ada panggilan HTTP
+00:00 +3: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/chat_test.dart: tanpa model tidak ada panggilan HTTP
+00:00 +4: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/chat_test.dart: HTTP 401 menghasilkan pesan ramah tanpa payload
+00:00 +5: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/chat_test.dart: HTTP 403 menghasilkan pesan ramah tanpa payload
+00:00 +6: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/chat_test.dart: HTTP 404 menghasilkan pesan ramah tanpa payload
+00:00 +7: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/chat_test.dart: HTTP 429 menghasilkan pesan ramah tanpa payload
+00:00 +8: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/chat_test.dart: HTTP 500 menghasilkan pesan ramah tanpa payload
+00:00 +9: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/chat_test.dart: respons rusak tidak membocorkan exception teknis
+00:00 +10: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/chat_test.dart: cache mencegah request ulang, input kosong ditolak
+00:00 +11: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/chat_test.dart: batas sesi menolak request kesebelas
+00:00 +12: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/chat_test.dart: dialog key menyamarkan input dan menutup tanpa controller disposed
+00:04 +13: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/chat_test.dart: chat memerlukan persetujuan dan merender jawaban stream
+00:05 +13 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/chat_test.dart: chat memerlukan persetujuan dan merender jawaban stream
+00:05 +14 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/data/models/note_model_test.dart: fromMap aman terhadap field yang hilang
+00:05 +15 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/data/models/note_model_test.dart: fromMap tidak crash saat updated_at tidak valid
+00:05 +16 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/data/models/note_model_test.dart: flag dirty bertahan pada serialisasi
+00:05 +17 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/data/models/note_model_test.dart: toEntity menghasilkan entity tanpa mapping SQLite
+00:06 +18 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/domain/usecases/add_note_test.dart: AddNote memotong spasi dan menyimpan judul bersih
+00:06 +19 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/domain/usecases/add_note_test.dart: AddNote menolak judul kosong tanpa menyentuh repository
+00:06 +20 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/domain/usecases/add_note_test.dart: AddNote meneruskan failure dari repository
+00:06 +21 ~1: loading D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/domain/usecases/get_notes_test.dart
+00:08 +21 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/domain/usecases/get_notes_test.dart: GetNotes meneruskan daftar dari repository
+00:08 +22 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/domain/usecases/get_notes_test.dart: GetNotes meneruskan failure tanpa melempar
+00:08 +23 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/domain/usecases/sync_notes_test.dart: SyncNotes menandai bersih saat ada catatan dirty
+00:09 +24 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/domain/usecases/sync_notes_test.dart: SyncNotes tidak menyentuh markAllSynced saat tidak ada yang dirty
+00:09 +25 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/domain/usecases/sync_notes_test.dart: SyncNotes meneruskan failure tanpa melempar
+00:09 +26 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_providers_test.dart: DI: notesProvider memakai repository palsu tanpa SQLite
+00:09 +27 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_providers_test.dart: Failure dari repository tampil sebagai message di state error
+00:09 +28 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_providers_test.dart: notifier menambah catatan lalu memuat ulang daftar
+00:09 +29 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_providers_test.dart: notifier mengembalikan pesan validasi untuk judul kosong
+00:09 +30 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_review_test.dart: delete failure shows feedback and retains the note
+00:11 +31 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_review_test.dart: delete failure shows feedback and retains the note
+00:11 +32 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_review_test.dart: delete failure shows feedback and retains the note
+00:11 +33 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_review_test.dart: delete failure shows feedback and retains the note
+00:11 +34 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_review_test.dart: delete failure shows feedback and retains the note
+00:11 +35 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_review_test.dart: delete failure shows feedback and retains the note
+00:11 +36 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_review_test.dart: delete failure shows feedback and retains the note
+00:11 +37 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_review_test.dart: delete failure shows feedback and retains the note
+00:12 +38 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_review_test.dart: delete failure shows feedback and retains the note
+00:12 +39 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_review_test.dart: delete failure shows feedback and retains the note
+00:12 +40 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_review_test.dart: delete failure shows feedback and retains the note
+00:13 +41 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_review_test.dart: delete failure shows feedback and retains the note
+00:13 +42 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_review_test.dart: delete failure shows feedback and retains the note
+00:13 +43 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/features/notes/presentation/notes_review_test.dart: successful deletion reloads the empty state
+00:13 +44 ~1: loading D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/notes_flow_test.dart
+00:15 +44 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/notes_flow_test.dart: fake mempertahankan catatan lama saat tambah dan hapus terakhir
+00:15 +45 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/notes_flow_test.dart: kegagalan hapus tampil tanpa menghilangkan baris
+00:15 +46 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/notes_flow_test.dart: kegagalan hapus tampil tanpa menghilangkan baris
+00:15 +47 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/notes_flow_test.dart: kegagalan hapus tampil tanpa menghilangkan baris
+00:15 +48 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/notes_flow_test.dart: kegagalan hapus tampil tanpa menghilangkan baris
+00:15 +49 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/notes_flow_test.dart: kegagalan hapus tampil tanpa menghilangkan baris
+00:15 +50 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/notes_flow_test.dart: kegagalan hapus tampil tanpa menghilangkan baris
+00:15 +51 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/notes_flow_test.dart: kegagalan hapus tampil tanpa menghilangkan baris
+00:16 +52 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/notes_flow_test.dart: kegagalan hapus tampil tanpa menghilangkan baris
+00:17 +53 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/search_widget_test.dart: query cocok, tidak cocok, dan clear memperbarui UI
+00:18 +54 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/search_widget_test.dart: query cocok, tidak cocok, dan clear memperbarui UI
+00:18 +55 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/search_widget_test.dart: query cocok, tidak cocok, dan clear memperbarui UI
+00:18 +56 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/search_widget_test.dart: query cocok, tidak cocok, dan clear memperbarui UI
+00:18 +57 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/search_widget_test.dart: query cocok, tidak cocok, dan clear memperbarui UI
+00:18 +58 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/search_widget_test.dart: query cocok, tidak cocok, dan clear memperbarui UI
+00:18 +59 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/search_widget_test.dart: query cocok, tidak cocok, dan clear memperbarui UI
+00:18 +60 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/search_widget_test.dart: database kosong dibedakan dari hasil pencarian kosong
+00:18 +61 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/search_widget_test.dart: error tidak tersamarkan sebagai hasil pencarian kosong
+00:20 +62 ~1: D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/13-week-13-ci-cd-automation/test/search_widget_test.dart: query tidak mengubah sumber dan badge dirty seluruh daftar
+00:20 +63 ~1: All tests passed!

@@ -557,10 +557,51 @@ Dua tap saya juga sempat jatuh di luar aplikasi karena saya memakai koordinat ta
 | Aplikasi berjalan identik sebelum dan sesudah refactor, terbukti screenshot | tercapai, sepuluh pasang before/after pada perangkat dan data yang sama |
 | `flutter analyze` bersih dan semua test lulus | `No issues found!` dan 27/27 lulus |
 
+# Diagram layer dan arah dependensi
+
+Diagram berikut merangkum arah dependensi antarlayer.
+
+```text
+            ┌──────────────────────────────────────────────┐
+            │  PRESENTATION  pages / widgets / providers   │  ConsumerWidget, AsyncNotifier
+            └───────────────┬──────────────────────────────┘
+                            │ watches  (hanya state & Failure)
+                            ▼
+   ┌────────────────────────────────────────────────────────────┐
+   │  DOMAIN  entities · repositories(interface) · usecases     │  ← pusat, pure Dart
+   └───────────────▲────────────────────────▲───────────────────┘
+                   │ implements             │ dipanggil lewat abstraksi
+                   │                        │
+   ┌───────────────┴──────────────┐   ┌─────┴────────────────────────────┐
+   │  DATA  models · repo impl    │   │  INFRASTRUKTUR (lib/app)         │
+   │  sqflite · shared_preferences│   │  openAppDatabase() · httpClient()│
+   │  Dio (remote data source)    │   │  Database · Dio · SharedPreferences
+   └──────────────────────────────┘   └──────────────────────────────────┘
+```
+
+Arah panah selalu ke dalam, yaitu presentation ke domain dan data ke domain.
+Domain tidak mengenal Flutter, sqflite, dio, maupun shared_preferences, dan klaim itu saya dasarkan pada grep (2) yang memindai `lib/features/*/domain` serta `lib/core` dengan hasil nol import framework.
+
 # AI Challenge
 
 Sesuai permintaan AI Challenge, saya kirim satu prompt ke AI coding assistant untuk mengusulkan reorganisasi folder, lalu saya bandingkan usulannya dengan keputusan saya sendiri.
 Prompt, output awal AI, checklist verifikasi, dan tabel usulan versus keputusan final saya catat di [`docs/ai-challenge-week7.md`](docs/ai-challenge-week7.md).
 Empat usulan AI saya buang: `injectable` beserta codegen, `fpdart Either`, dua belas use case yang saya pangkas menjadi lima, dan provider `Dio` serta `openDatabase` yang AI taruh di `lib/core/`.
 Provider itu saya pindah ke `lib/app/` karena ia membuat grep sterilitas domain saya selalu merah.
+
+# Tugas
+
+| Ketentuan modul | Status | Bukti |
+|---|---|---|
+| Minimal 1 fitur penuh terpisah menjadi domain, data, presentation | Terpenuhi | `notes` lengkap, dan `posts` serta `settings` saya ikutkan mengikuti pola yang sama |
+| Entity dan model terpisah | Terpenuhi | `Note` tanpa import, `NoteModel` memegang `toMap`/`fromMap`/`toEntity` |
+| Interface repository di domain, implementasi di data | Terpenuhi | `note_repository.dart` (abstract) dan `note_repository_impl.dart` |
+| Use case, Failure, kontrak repository | Terpenuhi | `sealed Failure` plus records `({T, Failure?})`; 5 use case |
+| DI terpusat dengan Riverpod tanpa package DI tambahan | Terpenuhi | `*_providers.dart`; `main()` memakai `ProviderContainer` |
+| Halaman hanya membaca state | Terpenuhi | `state.when(...)` tanpa SQL, Dio, JSON, dan format mentah |
+| Dependency rule terbukti, hasil tiga grep disertakan di README | Terpenuhi | lihat Praktikum 3 bagian 3 |
+| Behavior identik, screenshot before/after tiap fitur | Terpenuhi | `screenshots/praktikum1/` lawan `screenshots/praktikum3/` pada perangkat dan data yang sama |
+| Minimal 2 test yang lulus | Terpenuhi | 27/27 lulus, `test/support/fake_*_repository.dart` |
+| AI Challenge didokumentasikan di `docs/` | Terpenuhi | `docs/ai-challenge-week7.md` |
+| Struktur `lib/`, `test/`, `docs/`, `README.md`, `screenshots/` di folder minggu | Terpenuhi | folder `week7_clean_notes/` dan `screenshots/` di level minggu |
 

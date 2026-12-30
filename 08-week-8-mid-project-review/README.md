@@ -182,3 +182,7 @@ Enam tes pertama dijalankan sebelum perbaikan: lima gagal dan satu lulus. Setela
 
 Prompt dan output review tersimpan pada [review awal AI](docs/ai-review-awal.md). Bukti penerimaan dan penolakan usulan terdapat pada [verifikasi keputusan](docs/ai-review-vs-keputusan.md).
 
+# Refactoring Challenge
+
+Perbaikan dipisahkan menjadi dua patch: kontrak repository tiruan dan penanganan kegagalan hapus. Masing-masing berada di bawah 300 baris perubahan. Formatter, analyzer, serta test dimasukkan ke workflow agar pemeriksaan yang berulang dapat dijalankan otomatis.
+

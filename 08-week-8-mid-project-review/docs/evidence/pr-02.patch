@@ -1,0 +1,79 @@
+--- a/07-week-7-clean-architecture/week7_clean_notes/lib/features/notes/presentation/widgets/notes_list.dart
++++ b/07-week-7-clean-architecture/week7_clean_notes/lib/features/notes/presentation/widgets/notes_list.dart
+@@ -9,6 +9,15 @@
+   const NotesList(this.notes, {super.key});
+ 
+   final List<Note> notes;
++
++  Future<void> _deleteNote(BuildContext context, WidgetRef ref, int id) async {
++    final failure = await ref.read(notesProvider.notifier).delete(id);
++    if (failure != null && context.mounted) {
++      ScaffoldMessenger.of(
++        context,
++      ).showSnackBar(SnackBar(content: Text(failure.message)));
++    }
++  }
+ 
+   @override
+   Widget build(BuildContext context, WidgetRef ref) {
+@@ -28,7 +37,7 @@
+             icon: const Icon(Icons.delete_outline),
+             onPressed: note.id == null
+                 ? null
+-                : () => ref.read(notesProvider.notifier).delete(note.id!),
++                : () => _deleteNote(context, ref, note.id!),
+           ),
+         );
+       },
+--- /dev/null
++++ b/07-week-7-clean-architecture/week7_clean_notes/test/features/notes/presentation/notes_review_test.dart
+@@ -0,0 +1,49 @@
++import 'package:flutter/material.dart';
++import 'package:flutter_riverpod/flutter_riverpod.dart';
++import 'package:flutter_test/flutter_test.dart';
++import 'package:week7_clean_notes/core/failures.dart';
++import 'package:week7_clean_notes/features/notes/domain/entities/note.dart';
++import 'package:week7_clean_notes/features/notes/presentation/pages/notes_page.dart';
++import 'package:week7_clean_notes/features/notes/presentation/providers/notes_providers.dart';
++
++import '../../../support/fake_note_repository.dart';
++
++Note note(int id, String title) =>
++    Note(id: id, title: title, updatedAt: DateTime(2026, 10, 9));
++
++void main() {
++  Future<void> showNotes(WidgetTester tester, FakeNoteRepository repo) async {
++    await tester.pumpWidget(
++      ProviderScope(
++        overrides: [noteRepositoryProvider.overrideWithValue(repo)],
++        child: const MaterialApp(home: Scaffold(body: NotesPage())),
++      ),
++    );
++    await tester.pumpAndSettle();
++  }
++
++  testWidgets('delete failure shows feedback and retains the note', (
++    tester,
++  ) async {
++    await showNotes(
++      tester,
++      FakeNoteRepository(
++        items: [note(1, 'Lama')],
++        deleteFailure: const LocalFailure('Gagal menghapus (simulasi)'),
++      ),
++    );
++    await tester.tap(find.byIcon(Icons.delete_outline));
++    await tester.pumpAndSettle();
++    expect(find.text('Lama'), findsOneWidget);
++    expect(find.text('Gagal menghapus (simulasi)'), findsOneWidget);
++    expect(tester.takeException(), isNull);
++  });
++
++  testWidgets('successful deletion reloads the empty state', (tester) async {
++    await showNotes(tester, FakeNoteRepository(items: [note(1, 'Lama')]));
++    await tester.tap(find.byIcon(Icons.delete_outline));
++    await tester.pumpAndSettle();
++    expect(find.text('Lama'), findsNothing);
++    expect(find.text('Belum ada catatan.'), findsOneWidget);
++  });
++}

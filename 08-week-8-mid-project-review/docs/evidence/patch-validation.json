@@ -1,0 +1,12 @@
+{
+  "pr-01.patch": {
+    "changed_lines": 108,
+    "apply_check_exit": 0,
+    "output": ""
+  },
+  "pr-02.patch": {
+    "changed_lines": 60,
+    "apply_check_exit": 0,
+    "output": ""
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "url": "https://jti-polinema.github.io/flutter-codelab/12-minggu-12-testing-quality-assurance/index.html",
+  "blocks": [
+    "bool isValidTaskTitle(String value) {\n  return value.trim().isNotEmpty;\n}\n",
+    "import 'package:flutter_test/flutter_test.dart';\nimport 'package:testing_lab/is_valid_task_title.dart';\n\nvoid main() {\n  group('isValidTaskTitle', () {\n    test('menerima judul yang berisi teks', () {\n      expect(isValidTaskTitle('Belajar Flutter'), isTrue);\n    });\n\n    test('menolak teks kosong atau hanya spasi', () {\n      expect(isValidTaskTitle(''), isFalse);\n      expect(isValidTaskTitle('   '), isFalse);\n    });\n  });\n}\n",
+    "abstract interface class TaskRepository {\n  Future<List<String>> getTasks();\n}\n\nclass TaskService {\n  TaskService(this._repository);\n\n  final TaskRepository _repository;\n\n  Future<List<String>> loadTasks() {\n    return _repository.getTasks();\n  }\n}\n",
+    "class FakeTaskRepository implements TaskRepository {\n  FakeTaskRepository({this.tasks = const [], this.error});\n\n  final List<String> tasks;\n  final Exception? error;\n\n  @override\n  Future<List<String>> getTasks() async {\n    if (error != null) throw error!;\n    return tasks;\n  }\n}\n\ntest('meneruskan data dari repository', () async {\n  final service = TaskService(\n    FakeTaskRepository(tasks: ['Baca materi']),\n  );\n\n  expect(await service.loadTasks(), ['Baca materi']);\n});\n",
+    "testWidgets('menampilkan judul halaman tugas', (tester) async {\n  await tester.pumpWidget(\n    const MaterialApp(\n      home: Scaffold(\n        body: Text('Daftar tugas'),\n      ),\n    ),\n  );\n\n  expect(find.text('Daftar tugas'), findsOneWidget);\n});\n",
+    "await tester.enterText(\n  find.byKey(const Key('task-title-field')),\n  'Baca materi',\n);\nawait tester.tap(find.byKey(const Key('save-task-button')));\nawait tester.pumpAndSettle();\n\nexpect(find.text('Baca materi'), findsOneWidget);\n",
+    "dev_dependencies:\n  integration_test:\n    sdk: flutter\n",
+    "import 'package:flutter_test/flutter_test.dart';\nimport 'package:integration_test/integration_test.dart';\nimport 'package:testing_lab/main.dart' as app;\n\nvoid main() {\n  IntegrationTestWidgetsFlutterBinding.ensureInitialized();\n\n  testWidgets('pengguna dapat menambahkan tugas', (tester) async {\n    app.main();\n    await tester.pumpAndSettle();\n\n    await tester.enterText(\n      find.byKey(const Key('task-title-field')),\n      'Baca materi',\n    );\n    await tester.tap(find.byKey(const Key('save-task-button')));\n    await tester.pumpAndSettle();\n\n    expect(find.text('Baca materi'), findsOneWidget);\n  });\n}\n",
+    "flutter test integration_test/app_test.dart -d <device_id>\n",
+    "flutter test --coverage\n"
+  ]
+}

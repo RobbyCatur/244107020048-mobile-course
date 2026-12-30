@@ -50,3 +50,9 @@ Gambar berasal dari render widget dengan data sintetis. Verifikasi flag layar An
 # AI Prompt Challenge
 
 Review AI memetakan source ke OWASP Mobile Top 10 (2024). Temuan backup, exception mentah, dan validasi input diperiksa melalui perbandingan source lalu diperbaiki. Prompt, koreksi atas hasil review, bukti sebelum/sesudah, dan status setiap temuan ada pada [`docs/security-review.md`](docs/security-review.md).
+
+# Refactoring Challenge
+
+Perbaikan backup, pesan error, validasi input, dan permission ditelusuri melalui [`docs/evidence/hardening-diff.txt`](docs/evidence/hardening-diff.txt). Hasil pengujian tetap mencakup regresi fitur catatan.
+
+Usulan menguji refresh JWT ditolak karena alur autentikasi tersebut belum ada. Pinning domain pihak ketiga juga tidak diterapkan karena rotasi sertifikatnya berada di luar kendali proyek.

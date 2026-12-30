@@ -1,0 +1,178 @@
+--- P14/android/app/src/main/AndroidManifest.xml
++++ P15/android/app/src/main/AndroidManifest.xml
+@@ -1,6 +1,14 @@
+-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
++<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++    xmlns:tools="http://schemas.android.com/tools">
+     <uses-permission android:name="android.permission.INTERNET" />
++    <uses-permission android:name="com.google.android.gms.permission.AD_ID" tools:node="remove" />
++    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" tools:node="remove" />
++    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" tools:node="remove" />
++    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" tools:node="remove" />
+     <application
++        android:allowBackup="false"
++        android:usesCleartextTraffic="false"
++        android:networkSecurityConfig="@xml/network_security_config"
+         android:label="week5_offline_notes"
+         android:name="${applicationName}"
+         android:icon="@mipmap/ic_launcher">
+--- P14/android/app/src/main/kotlin/com/example/week5_offline_notes/MainActivity.kt
++++ P15/android/app/src/main/kotlin/com/example/week5_offline_notes/MainActivity.kt
+@@ -1,5 +1,15 @@
+ package com.example.week5_offline_notes
+ 
+ import io.flutter.embedding.android.FlutterActivity
++import android.os.Bundle
++import android.view.WindowManager
+ 
+-class MainActivity : FlutterActivity()
++class MainActivity : FlutterActivity() {
++    override fun onCreate(savedInstanceState: Bundle?) {
++        super.onCreate(savedInstanceState)
++        window.setFlags(
++            WindowManager.LayoutParams.FLAG_SECURE,
++            WindowManager.LayoutParams.FLAG_SECURE
++        )
++    }
++}
+--- P14/lib/app/monitoring/firebase_monitoring.dart
++++ P15/lib/app/monitoring/firebase_monitoring.dart
+@@ -18,10 +18,19 @@
+     try {
+       await Firebase.initializeApp();
+       await FirebaseCrashlytics.instance.setCrashlyticsCollectionEnabled(true);
+-      FlutterError.onError =
+-          FirebaseCrashlytics.instance.recordFlutterFatalError;
++      FlutterError.onError = (details) {
++        FirebaseCrashlytics.instance.recordError(
++          StateError('flutter_error_redacted'),
++          details.stack ?? StackTrace.current,
++          fatal: true,
++        );
++      };
+       PlatformDispatcher.instance.onError = (error, stack) {
+-        FirebaseCrashlytics.instance.recordError(error, stack, fatal: true);
++        FirebaseCrashlytics.instance.recordError(
++          StateError('unhandled_error_redacted'),
++          stack,
++          fatal: true,
++        );
+         return true;
+       };
+       return FirebaseMonitoring();
+--- P14/lib/features/notes/data/repositories/note_repository_impl.dart
++++ P15/lib/features/notes/data/repositories/note_repository_impl.dart
+@@ -21,10 +21,10 @@
+         notes: rows.map((row) => NoteModel.fromMap(row).toEntity()).toList(),
+         failure: null,
+       );
+-    } catch (e) {
++    } catch (_) {
+       return (
+         notes: const <Note>[],
+-        failure: LocalFailure('Gagal membaca catatan: $e'),
++        failure: LocalFailure('Gagal membaca catatan. Coba lagi.'),
+       );
+     }
+   }
+@@ -45,8 +45,11 @@
+       );
+       final id = await db.insert('notes', note.toMap());
+       return (note: note.withId(id).toEntity(), failure: null);
+-    } catch (e) {
+-      return (note: null, failure: LocalFailure('Gagal menyimpan catatan: $e'));
++    } catch (_) {
++      return (
++        note: null,
++        failure: LocalFailure('Gagal menyimpan catatan. Coba lagi.'),
++      );
+     }
+   }
+ 
+@@ -56,8 +59,8 @@
+       final db = await _openDb();
+       await db.delete('notes', where: 'id = ?', whereArgs: [id]);
+       return (failure: null);
+-    } catch (e) {
+-      return (failure: LocalFailure('Gagal menghapus catatan: $e'));
++    } catch (_) {
++      return (failure: LocalFailure('Gagal menghapus catatan. Coba lagi.'));
+     }
+   }
+ 
+@@ -69,8 +72,11 @@
+         'SELECT COUNT(*) AS c FROM notes WHERE dirty = 1',
+       );
+       return (count: (rows.first['c'] as num?)?.toInt() ?? 0, failure: null);
+-    } catch (e) {
+-      return (count: 0, failure: LocalFailure('Gagal memeriksa catatan: $e'));
++    } catch (_) {
++      return (
++        count: 0,
++        failure: LocalFailure('Gagal memeriksa catatan. Coba lagi.'),
++      );
+     }
+   }
+ 
+@@ -80,8 +86,10 @@
+       final db = await _openDb();
+       await db.update('notes', {'dirty': 0}, where: 'dirty = 1');
+       return (failure: null);
+-    } catch (e) {
+-      return (failure: LocalFailure('Gagal menandai catatan tersinkron: $e'));
++    } catch (_) {
++      return (
++        failure: LocalFailure('Gagal menandai catatan tersinkron. Coba lagi.'),
++      );
+     }
+   }
+ }
+--- P14/lib/features/chat/domain/ask_ai.dart
++++ P15/lib/features/chat/domain/ask_ai.dart
+@@ -1,4 +1,5 @@
+ import 'chat_repository.dart';
++import '../../../core/security/input_policy.dart';
+ 
+ const chatSystemPrompt =
+     'Kamu asisten belajar Flutter. Jawab dalam Bahasa Indonesia, '
+@@ -15,6 +16,11 @@
+     final question = input.trim();
+     if (question.isEmpty || question.length > 1000) {
+       throw const ChatException('Isi pertanyaan sepanjang 1–1000 karakter.');
++    }
++    if (!isPublicStudyQuestion(question)) {
++      throw const ChatException(
++        'Hapus email, nomor identitas, atau token dari pertanyaan.',
++      );
+     }
+     if (_cache.containsKey(question)) {
+       yield _cache[question]!;
+--- P14/.gitignore
++++ P15/.gitignore
+@@ -32,6 +32,15 @@
+ .pub/
+ /build/
+ /coverage/
++*.jks
++*.keystore
++key.properties
++.env
++.env.*
++!.env.example
++google-services.json
++GoogleService-Info.plist
++lib/firebase_options.dart
+ 
+ # Symbolication related
+ app.*.symbols
+--- P14/android/app/src/main/res/xml/network_security_config.xml
++++ P15/android/app/src/main/res/xml/network_security_config.xml
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="utf-8"?>
++<network-security-config>
++    <base-config cleartextTrafficPermitted="false">
++        <trust-anchors>
++            <certificates src="system" />
++        </trust-anchors>
++    </base-config>
++</network-security-config>

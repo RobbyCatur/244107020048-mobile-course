@@ -45,3 +45,15 @@ flutter run
 ```
 
 Setelah konfigurasi FlutterFire tersedia, gunakan `flutter run --dart-define=ENABLE_FIREBASE=true` untuk menguji adapter layanan.
+
+# Refleksi
+
+Sebelum memperluas beta, diperlukan kandidat yang dapat ditelusuri, hasil uji perangkat, umpan balik tester, serta event/error yang sudah cocok dengan versi pada dashboard. Distribusi ditahan selama signing dan konfigurasi layanan belum siap.
+
+Isi catatan, pertanyaan, key, email, serta pengenal pengguna tidak diperlukan untuk event beta ini. Review AI memakai konteks sintetis dan diperiksa melalui source serta test.
+
+# Referensi
+
+- [Codelab pertemuan](https://jti-polinema.github.io/flutter-codelab/14-minggu-14-deployment-monitoring/index.html)
+- [FlutterFire setup](https://firebase.google.com/docs/flutter/setup)
+- [Firebase Crashlytics](https://firebase.google.com/docs/crashlytics/flutter/get-started)

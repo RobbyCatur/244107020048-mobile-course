@@ -10,6 +10,15 @@ class NotesList extends ConsumerWidget {
 
   final List<Note> notes;
 
+  Future<void> _deleteNote(BuildContext context, WidgetRef ref, int id) async {
+    final failure = await ref.read(notesProvider.notifier).delete(id);
+    if (failure != null && context.mounted) {
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(SnackBar(content: Text(failure.message)));
+    }
+  }
+
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     return ListView.separated(
@@ -28,7 +37,7 @@ class NotesList extends ConsumerWidget {
             icon: const Icon(Icons.delete_outline),
             onPressed: note.id == null
                 ? null
-                : () => ref.read(notesProvider.notifier).delete(note.id!),
+                : () => _deleteNote(context, ref, note.id!),
           ),
         );
       },

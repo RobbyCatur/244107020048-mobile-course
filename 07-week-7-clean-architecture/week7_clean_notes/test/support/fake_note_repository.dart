@@ -11,7 +11,11 @@ class FakeNoteRepository implements NoteRepository {
     this.deleteFailure,
     this.dirtyCount,
     this.markFailure,
-  });
+  }) : _stored = List<Note>.of(items) {
+    for (final note in _stored) {
+      if (note.id != null && note.id! >= _nextId) _nextId = note.id! + 1;
+    }
+  }
 
   final List<Note> items;
   final Failure? fetchFailure;
@@ -20,18 +24,17 @@ class FakeNoteRepository implements NoteRepository {
   final int? dirtyCount;
   final Failure? markFailure;
 
-  final List<Note> _stored = <Note>[];
+  final List<Note> _stored;
+  int _nextId = 1;
 
   int addCalls = 0;
   int markAllSyncedCalls = 0;
 
   @override
   Future<({List<Note> notes, Failure? failure})> fetchNotes() async => (
-        notes: fetchFailure == null
-            ? (_stored.isEmpty ? items : _stored)
-            : const <Note>[],
-        failure: fetchFailure,
-      );
+    notes: fetchFailure == null ? List<Note>.of(_stored) : const <Note>[],
+    failure: fetchFailure,
+  );
 
   @override
   Future<({Note? note, Failure? failure})> addNote({
@@ -41,7 +44,7 @@ class FakeNoteRepository implements NoteRepository {
     addCalls++;
     if (addFailure != null) return (note: null, failure: addFailure);
     final note = Note(
-      id: _stored.length + 1,
+      id: _nextId++,
       title: title,
       body: body,
       updatedAt: DateTime(2026, 10, 9),
@@ -52,18 +55,32 @@ class FakeNoteRepository implements NoteRepository {
   }
 
   @override
-  Future<({Failure? failure})> deleteNote(int id) async =>
-      (failure: deleteFailure);
+  Future<({Failure? failure})> deleteNote(int id) async {
+    if (deleteFailure != null) return (failure: deleteFailure);
+    _stored.removeWhere((note) => note.id == id);
+    return (failure: null);
+  }
 
   @override
   Future<({int count, Failure? failure})> countDirty() async => (
-        count: dirtyCount ?? items.where((note) => note.dirty).length,
-        failure: null,
-      );
+    count: dirtyCount ?? _stored.where((note) => note.dirty).length,
+    failure: null,
+  );
 
   @override
   Future<({Failure? failure})> markAllSynced() async {
     markAllSyncedCalls++;
-    return (failure: markFailure);
+    if (markFailure != null) return (failure: markFailure);
+    for (var i = 0; i < _stored.length; i++) {
+      final note = _stored[i];
+      _stored[i] = Note(
+        id: note.id,
+        title: note.title,
+        body: note.body,
+        updatedAt: note.updatedAt,
+        dirty: false,
+      );
+    }
+    return (failure: null);
   }
 }

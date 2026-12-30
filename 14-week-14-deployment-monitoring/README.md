@@ -30,3 +30,18 @@ Analisis bersih, 65 unit/widget test lulus, dan 1 integration test lulus pada em
 <img src="screenshots/06-catatan-release-10inch.png" width="240"> <img src="screenshots/07-monitoring-release-10inch.png" width="240">
 
 Bukti berasal dari APK release yang dipasang pada emulator. Halaman beta menunjukkan kolektor lokal.
+
+# Tugas: Laporan rilis
+
+[`docs/release-report.md`](docs/release-report.md) mencatat identitas kandidat, hasil uji, temuan, dampak, keputusan, dan penggunaan AI. Dashboard Crashlytics/Analytics serta distribusi belum diuji karena proyek Firebase dan akses distribusi belum tersedia. Kolektor lokal menjadi demonstrasi alternatif sesuai ketentuan codelab.
+
+## Cara menjalankan
+
+```bash
+flutter pub get
+flutter analyze --fatal-infos
+flutter test --coverage
+flutter run
+```
+
+Setelah konfigurasi FlutterFire tersedia, gunakan `flutter run --dart-define=ENABLE_FIREBASE=true` untuk menguji adapter layanan.

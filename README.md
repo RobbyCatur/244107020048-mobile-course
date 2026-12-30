@@ -32,7 +32,7 @@ Repository ini berisi rencana dan dokumentasi pembelajaran **Pemrograman Mobile*
 
 ## Struktur Repository
 
-Laporan praktikum yang tersedia mencakup P1-P5 dan P7-P12. P8 mereview aplikasi P7; review sejawat dan PR remote belum dilaksanakan. P6 dan P16 belum dikerjakan dalam sesi lanjutan ini. P9-P12 dilengkapi implementasi, laporan, dan bukti pengujian.
+Laporan praktikum yang tersedia mencakup P1-P5 dan P7-P15. P8 mereview aplikasi P7; review sejawat dan PR remote belum dilaksanakan. P6 dan P16 belum dikerjakan dalam sesi lanjutan ini. Hasil P7-P15 tersedia pada branch `feature/p8-mid-project-review`.
 
 | Pertemuan | Laporan | Isi utama |
 |---|---|---|
@@ -42,8 +42,11 @@ Laporan praktikum yang tersedia mencakup P1-P5 dan P7-P12. P8 mereview aplikasi 
 | P10 | [Integrasi Fitur AI](10-week-10-ai-feature-integration/README.md) | Chat stream, secure storage, fallback, pengujian mock |
 | P11 | [Optimasi Performa](11-week-11-performance-optimization/README.md) | Indeks pencarian, select provider, microbenchmark dan profiling emulator |
 | P12 | [Testing dan QA](12-week-12-testing-quality-assurance/README.md) | Unit/widget test, coverage, integration test |
+| P13 | [CI/CD](13-week-13-ci-cd-automation/README.md) | Workflow format, analyze, test, APK/AAB |
+| P14 | [Deployment dan Monitoring](14-week-14-deployment-monitoring/README.md) | Kandidat beta lokal, adapter Firebase, kolektor lokal |
+| P15 | [Secure Mobile Development](15-week-15-secure-mobile-development/README.md) | Threat model, hardening Android, privasi, risk register |
 
-Uji Gemini P10 berhasil pada emulator `10inch` menggunakan `gemini-3.5-flash-lite`. Uji Firebase dan distribusi belum dilakukan karena konfigurasi layanan tersebut belum tersedia. Pengujian ulang P7/P8 pada HP berhasil setelah lokasi socket sementara Java disesuaikan untuk proses build. P9 berhasil dibangun dan dijalankan pada emulator `10inch`; P10 dan P11 juga berhasil dijalankan dalam mode profile dengan penyesuaian proses yang sama. Integration test P12 lulus pada emulator tersebut. Setiap laporan membedakan pemeriksaan yang berhasil, bukti render widget, dan pekerjaan perangkat/layanan yang masih terbuka.
+Uji Gemini P10 berhasil pada emulator `10inch` menggunakan `gemini-3.5-flash-lite`. Uji Firebase dan distribusi belum dilakukan karena konfigurasi layanan tersebut belum tersedia. Pengujian ulang P7/P8 pada HP berhasil setelah lokasi socket sementara Java disesuaikan untuk proses build. P9 berhasil dibangun dan dijalankan pada emulator `10inch`; P10 dan P11 juga berhasil dijalankan dalam mode profile dengan penyesuaian proses yang sama. Integration test P12 lulus pada emulator tersebut. P13–P15 lulus analisis, unit/widget test, integration test, build APK/AAB release, dan uji alur utama release pada emulator yang sama. P15 juga menjalankan uji secure storage native serta pemeriksaan FLAG_SECURE. Workflow Actions, konfigurasi Firebase, signing produksi, dan distribusi eksternal masih menunggu tindak lanjut.
 
 ```
 .

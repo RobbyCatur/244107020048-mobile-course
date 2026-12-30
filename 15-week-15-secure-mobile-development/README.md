@@ -76,3 +76,15 @@ flutter test --coverage
 flutter test integration_test/app_test.dart -d emulator-5554
 flutter run
 ```
+
+# Refleksi
+
+Isi catatan pada SQLite biasa dan penggunaan key langsung di klien menjadi risiko utama bila aplikasi didistribusikan. Penggunaan data contoh membatasi ruang lingkup latihan, sedangkan penggunaan nyata memerlukan keputusan penyimpanan dan backend perantara.
+
+Filter input membantu menahan beberapa pengiriman yang tidak disengaja, tetapi tidak mengenali seluruh data pribadi. Keputusan menerima risiko perlu ditinjau ulang saat aplikasi digunakan orang lain. Hasil test dan hardening yang tersedia tidak membuktikan seluruh risiko telah tertutup.
+
+# Referensi
+
+- [Codelab pertemuan](https://jti-polinema.github.io/flutter-codelab/15-minggu-15-secure-mobile-development/index.html)
+- [OWASP Mobile Top 10](https://owasp.org/www-project-mobile-top-10/)
+- [Flutter: Obfuscation](https://docs.flutter.dev/deployment/obfuscate)

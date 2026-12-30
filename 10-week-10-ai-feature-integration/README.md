@@ -53,3 +53,17 @@ class AiService {
   }
 }
 ```
+
+# Praktikum 2: Service dan arsitektur
+
+| Bagian | Tanggung jawab |
+|------|-----------------------|
+| `features/chat/domain/chat_repository.dart` | Kontrak stream jawaban dan penyimpanan key |
+| `features/chat/domain/ask_ai.dart` | Validasi input, batas 10 permintaan per sesi, cache memori |
+| `features/chat/data/gemini_chat_repository.dart` | HTTPS, secure storage, decoding SSE, timeout dan pemetaan error |
+| `features/chat/presentation/chat_providers.dart` | State jawaban, indikator proses, dan error |
+| `features/chat/presentation/chat_page.dart` | Input, persetujuan, dan tampilan jawaban |
+
+Model dipilih melalui konfigurasi publik `AI_MODEL`; tidak ada model yang diasumsikan tersedia pada akun. Key dimasukkan melalui dialog tersembunyi dan disimpan oleh secure storage. Menghapus key juga membersihkan cache jawaban.
+
+Adapter memakai pola Interactions API dari [dokumentasi Gemini](https://ai.google.dev/gemini-api/docs/text-generation). Model dan hak akses harus diperiksa kembali pada akun sebelum uji layanan. Pada adapter chat yang digunakan layar aplikasi, API key dibaca dari secure storage dan dikirim melalui header HTTPS. Cuplikan `AiService` sumber tetap memakai parameter URL sesuai codelab dan tidak dipanggil oleh layar chat.

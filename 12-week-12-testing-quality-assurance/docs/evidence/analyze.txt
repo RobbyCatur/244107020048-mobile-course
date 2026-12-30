@@ -1,0 +1,4 @@
+Analyzing 12-week-12-testing-quality-assurance...               
+No issues found! (ran in 18.4s)
+
+EXIT_CODE=0

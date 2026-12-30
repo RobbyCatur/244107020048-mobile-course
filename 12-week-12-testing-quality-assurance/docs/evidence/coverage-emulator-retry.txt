@@ -1,0 +1,2 @@
+Line coverage: 308/381 (80.84%)
+Scope: unit/widget tests.

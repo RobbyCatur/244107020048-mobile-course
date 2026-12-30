@@ -1,0 +1,11 @@
+{
+  "project": "12-week-12-testing-quality-assurance",
+  "format.txt": 0,
+  "analyze.txt": 0,
+  "tests.txt": 0,
+  "passed_tests": 55,
+  "coverage": {
+    "hit": 307,
+    "found": 381
+  }
+}

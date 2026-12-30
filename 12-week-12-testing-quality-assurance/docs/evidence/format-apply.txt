@@ -1,0 +1,6 @@
+Formatted integration_test\app_test.dart
+Formatted test\notes_flow_test.dart
+Formatted test\support\fake_note_repository.dart
+Formatted 62 files (3 changed) in 0.40 seconds.
+
+EXIT_CODE=0

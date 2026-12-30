@@ -1,0 +1,37 @@
+00:00 +0: loading D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/12-week-12-testing-quality-assurance/integration_test/app_test.dart
+Upgrading gradle.properties
+Upgrading gradle.properties
+Running Gradle task 'assembleDebug'...                          
+Running Gradle task 'assembleDebug'...                             16.4s
+00:00 +0 -1: loading D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/12-week-12-testing-quality-assurance/integration_test/app_test.dart [E]
+  Failed to load "D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/12-week-12-testing-quality-assurance/integration_test/app_test.dart": Gradle task assembleDebug failed with exit code 1
+  package:flutter_tools/src/base/common.dart 34:3                    throwToolExit
+  package:flutter_tools/src/android/gradle.dart 653:7                AndroidGradleBuilder.buildGradleApp
+  ===== asynchronous gap ===========================
+  package:flutter_tools/src/android/gradle.dart 246:5                AndroidGradleBuilder.buildApk
+  ===== asynchronous gap ===========================
+  package:flutter_tools/src/android/android_device.dart 571:7        AndroidDevice.startApp
+  ===== asynchronous gap ===========================
+  package:flutter_tools/src/test/integration_test_device.dart 59:39  IntegrationTestTestDevice.start
+  ===== asynchronous gap ===========================
+  package:flutter_tools/src/test/flutter_platform.dart 679:51        FlutterPlatform._startTest.<fn>
+  ===== asynchronous gap ===========================
+  package:flutter_tools/src/base/async_guard.dart 108:24             asyncGuard.<fn>
+  
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/12-week-12-testing-quality-assurance/integration_test/app_test.dart: loading D:/Kuliah/Semester 5/Project/Pemrograman Mobile/244107020048-mobile-course/12-week-12-testing-quality-assurance/integration_test/app_test.dart
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+java.io.IOException: Unable to establish loopback connection
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+EXIT_CODE=1

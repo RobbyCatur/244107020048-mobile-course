@@ -1,0 +1,8 @@
+{
+  "device": "emulator-5554",
+  "avd": "10inch",
+  "android_api": 35,
+  "exit_code": 0,
+  "passed_tests": 1,
+  "scenario": "insert unique note, verify SQLite, search, delete, verify SQLite empty"
+}

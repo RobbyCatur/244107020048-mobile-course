@@ -1,0 +1,28 @@
+95ddf73 feat: AI Challenge
+ .../screenshots/ai_challenge/first_page_full.jpeg  | Bin 0 -> 49751 bytes
+ .../ai_challenge/first_page_loaded.jpeg            | Bin 0 -> 41286 bytes
+ .../screenshots/ai_challenge/full_page_loaded.jpeg | Bin 0 -> 53207 bytes
+ .../screenshots/ai_challenge/prompt.png            | Bin 0 -> 167395 bytes
+ 04-week-4-networking-rest-api/week4_api/README.md  |  42 ++++++-
+ .../week4_api/docs/evidence/verify_01_initial.png  | Bin 0 -> 133811 bytes
+ .../week4_api/docs/evidence/verify_03_now.png      | Bin 0 -> 133147 bytes
+ .../week4_api/docs/evidence/verify_04_autoload.png | Bin 0 -> 161334 bytes
+ .../docs/evidence/verify_05_manual_scroll.png      | Bin 0 -> 175608 bytes
+ .../week4_api/docs/verifikasi-ai-week4.md          |  93 ++++++++++++++
+ .../week4_api/lib/data/models/comment.dart         |  55 ++++++++
+ .../week4_api/lib/data/paged_posts.dart            |  24 +++-
+ .../week4_api/lib/data/providers.dart              |  41 +++++-
+ .../lib/data/repositories/comment_repository.dart  |  39 ++++++
+ .../week4_api/lib/pages/paged_post_page.dart       |  86 +++++++++++--
+ .../week4_api/test/comment_model_test.dart         |  41 ++++++
+ .../week4_api/test/error_message_test.dart         |  57 +++++++++
+ .../week4_api/test/widget_test.dart                | 138 ++++++++++++++++++---
+ 18 files changed, 583 insertions(+), 33 deletions(-)
+
+35d48e8 feat: Tugas, refleksi, dan referensi
+ 04-week-4-networking-rest-api/week4_api/README.md | 41 ++++++++++++++++++++++-
+ 1 file changed, 40 insertions(+), 1 deletion(-)
+
+27f81d5 refactor: wrong NIM
+ README.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)

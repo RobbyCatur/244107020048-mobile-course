@@ -1,0 +1,15 @@
+ae44989 feat: add reflections and references for Week 5 local storage and offline first practices
+aee1322 feat: add AI challenge documentation and storage comparison analysis
+02312af feat: add settings page with dark mode toggle and last opened timestamp
+35d48e8 feat: Tugas, refleksi, dan referensi
+c6fb0d4 feat: Refactoring dan Testing
+dc9e38f refactor: extract PostTile, split network_errors, add /post/:id detail via GoRouter
+95ddf73 feat: AI Challenge
+3f0b9d2 feat: do all task on Praktikum 3 and run the app on Mobile Devices
+f3ea58d remove all unused file on 05 beacuse current is week 4
+07b31d2 feat: do all task and aswer all question on Praktikum 2
+5c06098 feat: do all task on Praktikum 1
+11df3de docs(week3): jawab refleksi minggu 3 + konsistensi README/kode
+3d214bc feat(week3): StatsPage AsyncValue challenge + refactor TodoTile/filter/GoRouter
+b0c8481 Merge branch 'main' of https://github.com/RobbyCatur/244107020048-mobile-course
+27f81d5 refactor: wrong NIM

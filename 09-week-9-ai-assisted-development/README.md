@@ -89,3 +89,16 @@ flutter run
 ```
 
 Stack: Flutter, Dart, Riverpod 3, sqflite, shared_preferences, dan Dio. Tidak ada dependency baru untuk search. Data disimpan dalam SQLite; sinkronisasi catatan masih simulasi seperti pada P7.
+
+# Refleksi
+
+Bug yang ditemukan berupa normalisasi query yang tidak lengkap. Dua test sumber codelab tetap lulus pada draft tersebut, sehingga kasus tepi tambahan diperlukan untuk menangkap input dengan spasi.
+
+Prompt dengan batas satu fitur membantu menjaga perubahan tetap kecil. Konteks provider daftar dan aturan dependensi membuat filter dapat diuji tanpa database atau widget. Refactor yang paling berguna adalah memisahkan filter dari tampilan, sehingga kegagalan dapat dibuktikan langsung melalui unit test.
+
+Keputusan menolak query SQL bergantung pada ukuran dan cara pemuatan data saat ini. Ketika notes dipaginasi atau jumlahnya besar, pencarian perlu berpindah ke repository agar tidak hanya menyaring data yang kebetulan sudah dimuat.
+
+# Referensi
+
+- [Codelab pertemuan](https://jti-polinema.github.io/flutter-codelab/09-minggu-9-ai-assisted-development-vibe-coding/index.html)
+- [Flutter: Pengujian aplikasi](https://docs.flutter.dev/testing/overview)
